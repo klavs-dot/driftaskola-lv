@@ -1,0 +1,149 @@
+{
+  "hero": {
+    "heading": "Drifts. Attīstība. Iespējas.",
+    "subheading": "Apgūsti drifta mākslu drošā un iedvesmojošā vidē — neatkarīgi no vecuma vai iespējām",
+    "description": "Mēs esam Latvijas drifta skolas asociācija, kas veltīta drifta mākslas mācīšanai un attīstībai visiem. Neatkarīgi no tā, vai tu esi bērns, jaunietis vai pieaugušais, mēs nodrošinām drošu, profesionālu un iedvesmojošu vidē, kur ikviens var iemācīties kontrolēt savu automašīnu un attīstīt savas iemaņas. Mūsu speciālie programmi ir pieejami arī cilvēkiem ar īpašām vajadzībām, lai visi varētu piedzīvot drifta adrenalīnu un prieku.",
+    "ctaPrimary": "Uzzini vairāk",
+    "ctaSecondary": "Sazinies ar mums"
+  },
+  "about": {
+    "sectionTitle": "Par biedrību «Iespēju Sabiedrība»",
+    "whoWeAre": {
+      "title": "Kas mēs esam",
+      "text1": "Mēs esam biedrība, kas veltīta aktīvas atpūtas, sporta un tehniskas domāšanas popularizēšanai. Mūsu mērķis ir veicināt jauniešu iesaisti un personīgo izaugsmi autosporta un drifta virzienā. Caur inovatīviem mācību programmu un praksi ar reāliem simulatoriem, mēs atveram durvis pasaulei, kurā kombinējas vienkārši sākotnējie principi ar augstu tehnisko prasmi.",
+      "text2": "Biedrības darbību spēkpilnā komanda organizē un īsteno visus mūsu projektus, nodrošinot drošu, vērtīgu un iedvesmojošu vidi katram dalībniekam. Mēs ticam, ka autosports var mainīt dzīves un veidot nākotnes līderus."
+    },
+    "whyCreated": {
+      "title": "Kāpēc mēs izveidoti",
+      "text": "Biedrība «Iespēju Sabiedrība» tika dibināta ar skaidru mērķi — dotu iespēju bērniem, jauniešiem un cilvēkiem ar invaliditāti piedzīvot autosporta pasauli vienlīdzīgi. Mēs ticam, ka talants un skaistums nav atkarīgs no vecuma vai fiziskajām iespējām.",
+      "audienceTitle": "Kam mēs strādājam:",
+      "audiences": [
+        "Bērniem no 1. klases",
+        "Jauniešiem un jauniem pieaugušajiem",
+        "Cilvēkiem ratiņkrēslos un ar invaliditāti",
+        "Visiem interesentiem, kas meklē jaunas izaicinājumus"
+      ]
+    },
+    "whatWeGive": {
+      "title": "Ko mēs vēlamies dot",
+      "text": "Driftošana un autosports nav tikai par braukšanu. Tas ir par attīstību, pašatklāšanu un iespēju gūšanu. Mēs cenšamies dot mūsu dalībniekiem:",
+      "items": [
+        { "bold": "Pārliecību par sevi", "text": "— katrs dalībnieks ir vērtīgs un spējīgs" },
+        { "bold": "Disciplīnu un atbildību", "text": "— pamatīgas un nepieciešamas rīcības prasmes" },
+        { "bold": "Koordināciju un prasmes", "text": "— reālas, nozīmīgas tehniskās iemaņas" },
+        { "bold": "Prieku un motivāciju", "text": "— to, kas padara dzīvi jēgpilnu" }
+      ]
+    },
+    "whyDrift": {
+      "title": "Kāpēc drifts",
+      "text1": "Drifts un autosporta simulācijas ir ne tikai pievilcīgs izaicinājums — tās ir mērķtiecīgs instruments personīgai un intelektuālai izaugsmei. Simulators nodrošina drošu, kontrolētu vidi, kur katrs var mācīties bez riska, eksperimentēt bez bailēm un attīstīties ar katru sesiju.",
+      "text2": "Caur tehniskajām prasībām, stratēģiskajām lēmuma pieņemšanas prasmēm un disciplīnētajiem vingrinājumiem, drifts kļūst par skolu dzīvei. Tas iemāca saskaņu starp prātu, ķermeni un aprīkojumu — principus, kas pārnēsājas uz jebkuru dzīves aspektu."
+    }
+  },
+  "mission": {
+    "sectionTitle": "Mūsu misija, vīzija un vērtības",
+    "mission": {
+      "title": "Misija",
+      "text": "Dot iespēju ikvienam — neatkarīgi no vecuma, fiziskajām spējām vai pieredzes — iepazīt autosporta pasauli, apgūt drifta prasmes un attīstīties drošā, motivējošā un izglītojošā vidē."
+    },
+    "vision": {
+      "title": "Vīzija",
+      "text": "Kļūt par vadošo iekļaujošo autosporta izglītības platformu Latvijā, kur drifts ir instruments jauniešu attīstībai, motivācijai un sociālai integrācijai."
+    },
+    "values": {
+      "title": "Vērtības",
+      "text": "Principi, kas vieno mūsu kopienu un vada mūsu lēmumus:",
+      "items": ["Iespējas", "Iekļaušana", "Drošība", "Attīstība", "Motivācija", "Tehniskā izglītība", "Kustība un veselīgs dzīvesveids"]
+    },
+    "bottomText": "Mūsu biedrība ir veidota uz spēcīgu vērtību pamata, kuru mēs dzīvojam katru dienu. Katrs dalībnieks ir svarīgs, un mēs uzņemamies pienākumu nodrošināt drošu, iekļaujošu un motivējošu vidi izaugsmei un attīstībai."
+  },
+  "activities": {
+    "sectionTitle": "Ko mēs darām",
+    "items": [
+      { "title": "Drifta apmācība bērniem un jauniešiem", "description": "Mācām driftu saprotamā, aizraujošā un drošā veidā. Bērni var sākt apgūt drifta pamatus jau no 1. klases vecuma posma — soli pa solim, ar individuālu pieeju un profesionālu vadību." },
+      { "title": "Drifta tricikli — pirmie soļi", "description": "Drifta tricikli ir ideāls veids, kā bērniem iepazīt sānu slidināšanas sajūtu. Tie attīsta līdzsvaru, koordināciju un sajūsmu par kustību — viss notiek drošā un kontrolētā vidē." },
+      { "title": "Drifta simulators", "description": "Mūsu simulators ir izveidots kā īsta automašīna — ar stūri, pedāļiem un reālistisku vizuālo pieredzi. Tas palīdz saprast trajektorijas, reakciju un auto kontroli pirms izkāpšanas reālā trasē." },
+      { "title": "Teorētiskās nodarbības", "description": "Sniedzam teorētiskās zināšanas par drifta tehniku, transportlīdzekļa kontroli, drošību, trajektorijām un mehānismu izpratni. Teorija un prakse iet roku rokā." },
+      { "title": "Jauniešu motivēšana", "description": "Iedvesmojam jauniešus sasniegt vairāk — gan autosportā, gan dzīvē. Attīstām disciplīnu, mērķtiecību, pašpārliecinātību un komandas garu." },
+      { "title": "Pieejamība cilvēkiem ratiņkrēslos", "description": "Esam radījuši iespēju driftēt arī cilvēkiem ar kustību ierobežojumiem. Ikvienam ir tiesības piedzīvot autosporta emocijas un adrenaīnu." },
+      { "title": "Pasākumi un demonstrācijas", "description": "Organizējam publiskus pasākumus, demonstrācijas braucienus un iepazīšanās nodarbības, lai autosporta prieku varētu piedzīvot ikviens." },
+      { "title": "Droša vide", "description": "Drošība ir mūsu prioritāte. Visas aktivitātes notiek kontrolētā vidē ar profesionālu aprīkojumu un pieredzējušu instruktoru vadībā." }
+    ]
+  },
+  "whyMatters": {
+    "sectionTitle": "Kāpēc tas ir svarīgi",
+    "points": [
+      "Bērniem un jauniešiem vajag aizraujošas un jēgpilnas aktivitātes, kas rada interesi, motivāciju un piederības sajūtu. Drifts ir tieši tāda aktivitāte — dinamiska, aizraujoša un attīstoša.",
+      "Drifts pareizā vidē attīsta disciplīnu, koordināciju, reakciju, tehnisko domāšanu un pašpārliecinātību. Tās ir prasmes, kas noderēs jebkurā dzīves jomā.",
+      "Simulatori un tehnika rada interesi par inženieriju, fiziku un kustību — tas ir tilts starp aizraušanos un izglītību.",
+      "Pieejamība cilvēkiem ar kustību ierobežojumiem rada patiesi vērtīgas iespējas — iespēju būt daļai no kaut kā lielāka, iespēju pārvarēt šķēršļus un sajust brīvību.",
+      "Autosports var būt ne tikai izklaide, bet arī izglītība, motivācija un sociāla integrācija. Mēs ticam, ka ikvienam ir tiesības uz šīm iespējām."
+    ]
+  },
+  "inclusive": {
+    "heading": "Drifts ir pieejams ikvienam",
+    "subheading": "Iekļaušana un pieejamība ir mūsu pamatvērtības",
+    "paragraphs": [
+      "Biedrība \"Iespēju Sabiedrība\" ir radījusi iespēju piedzīvot drifta emocijas arī cilvēkiem ratiņkrēslos. Tas nav tikai sapnis — tas ir realitāte, kas mēs izveidojam katru dienu.",
+      "Mēs ticam, ka fiziskas barjeras nedrīkst liegt iespēju sajust ātrumu, adrenalīnu un autosporta prieku. Katra persona ir vērta tāda pieredzes, neatkarīgi no tā, kāds viņu ķermenis ir vai kas tas var darīt.",
+      "Ar pielāgotu aprīkojumu un individuālu pieeju mēs nodrošinām, ka ikviens var kļūt par daļu no drifta pasaules. Mūsu komanda darbojas, lai katram atrastu viņa ceļu uz šo neparasto sporta nozari.",
+      "Tas nav tikai par braukšanu — tas ir par brīvību, drosmi, pašpārliecinātību un piederību. Tas ir par sajūtu \"es varu\" un \"es esmu daļa no kaut kā lielāka\".",
+      "Mēs veidojam vidi, kurā katrs cilvēks tiek novērtēts un atbalstīts. Šeit tu nesi tikai drifti — tu esi apsveikts, tu esi svarīgs, tu esi mūsu komandas daļa."
+    ]
+  },
+  "youth": {
+    "sectionTitle": "Nodarbības bērniem un jauniešiem",
+    "subtitle": "Speciāli izstrādāta programma, kas iedvesmo un attīsta jaunas paaudzes drifta entuziastus",
+    "contentBlocks": [
+      { "title": "No kāda vecuma", "description": "Drifta pamatus var sākt apgūt jau no 1. klases vecuma posma (~7 gadi). Katram bērnam tiek nodrošināta individuāla pieeja atbilstoši viņa vecumam un prasmju līmenim." },
+      { "title": "Ko apgūst", "description": "Drifta pamattehniku, transportlīdzekļa kontroli, trajektoriju izpratni, drošības principus un tehnisko domāšanu." },
+      { "title": "Kādas prasmes attīsta", "description": "Koordināciju, reakcijas ātrumu, disciplīnu, mērķtiecību, pašpārliecinātību, komandas darbu un tehnisko izpratni." }
+    ],
+    "additionalBlocks": [
+      { "title": "Kā notiek soli pa solim", "description": "Sākam ar teoriju un simulatoru, turpinām ar drifta tricikliem un pakāpeniski pārejam uz reālu drifta pieredzi. Katrs solis ir pārdomāts un drošs." },
+      { "title": "Teorija + prakse", "description": "Teorētiskās zināšanas par fiziku, mehāniku un kustību tiek savienotas ar praktisku pieredzi — tā radot dziļāku izpratni un patiesu interesi." },
+      { "title": "Motivācija un raksturs", "description": "Drifta apguve māca nepadoties, pieņemt izaicinājumus un ticēt saviem spēkiem — tās ir vērtības, kas noderēs visā dzīvē." }
+    ]
+  },
+  "simulator": {
+    "sectionTitle": "Drifta simulators",
+    "subtitle": "Reālistiska pieredze, kurā sākas jaunas paaudzes drifta talanti",
+    "features": [
+      { "title": "Reālistiska aprīkojuma", "description": "Sporta stūris, pedāļi, ātrumkārba un vizuālā pieredze, kas maksimāli pietuvināta reālai braukšanai" },
+      { "title": "Dinamikas izpratne", "description": "Apgūt pareizas trajektorijas, trenēt reakciju un izjust auto kontroli drošos apstākļos" },
+      { "title": "Ideāls sākumam", "description": "Tiek atvēdīta drifta pasaule gan pieredzējušiem, gan pilnīgiem iesācējiem — mācīties no kļūdām bez jebkāda riska" },
+      { "title": "Vieta sapņiem sākt", "description": "Piemērots mācībām, iepazīšanai un aizrautībai — simulators ir vieta, kur sākas sapņi par driftu" }
+    ],
+    "bottomText": "Mūsu drifta simulators ir izveidots kā īsta automašīna — ar sporta stūri, pedāļiem, ātrumkārbu un reālistisku vizuālo pieredzi, kas maksimāli pietuvināta reālai braukšanai. Tas ir ideāls veids, kā ieiet drifta pasaulē drošos apstākļos un veidot pamatu turpmākajai izaugsmei."
+  },
+  "tricycles": {
+    "sectionTitle": "Drifta tricikli",
+    "subtitle": "Pirmais solis driftā — aizraujošs, drošs un pilns prieka",
+    "introText": "Drifta tricikli ir aizraujošs un saprotams veils, kā bērniem pirmo reizi iepazīt drifta sajūtu. Tie ir speciāli izstrādāti, lai aizmugurējie riteņi ļautu viegli uzsākt sānu slidināšanu. Tricikli palīdz attīstīt izpratni par transportlīdzekļa uzvedību un ir ideāla sākumpunkta drifta skolas programmā.",
+    "highlights": [
+      { "title": "Aizraujoša iepazīšanās", "description": "Speciāli izstrādāti drifta tricikli, kas ļauj bērniem pirmo reizi izjust drifta sajūtu drošos un kontrollētos apstākļos" },
+      { "title": "Drošums un kontrole", "description": "Tricikli ir droši, viegli vadāmi un piemēroti pat vismazākajiem — tie palīdz attīstīt līdzsvara sajūtu un kustību koordināciju" },
+      { "title": "Prieks un motivācija", "description": "Braukšana ar drifta tricikliem rada milzīgu entuziasmu — tā ir motivācija turpināt, mācīties un sasniegt vairāk drifta pasaulē" },
+      { "title": "Pamats turpmākai izaugsmei", "description": "Šī ir ideāla pirmā pieredze, kas veido pamatu turpmākajai izaugsmei un sekmīgai pārejai uz sarežģītākiem drifta līmeņiem" }
+    ],
+    "bottomHeading": "Drifta tricikli — iesākums lielu sapņu driftā",
+    "bottomText": "Izvēlieties pieredzi, kas iedvesmo un motivēs jūsu bērnu. Drifta tricikli ir sākumpunkts tam, lai iepazītu kustības dinamiku, izjautu kontroli un gūtu pārliecību transportlīdzekļa vadības mākstniecībā."
+  },
+  "callToAction": {
+    "heading": "Esi daļa no mūsu stāsta",
+    "subheading": "Iesaisties, atbalsti vai sadarbojies ar mums",
+    "cards": [
+      { "title": "Pieteikt bērnus un jauniešus", "description": "Ja tev vai tavam bērnam interesē drifts, simulatori un autosports — sazinies ar mums. Mēs palīdzēsim atrast piemērotāko programmu un sākuma punktu." },
+      { "title": "Atbalstīt biedrības iniciatīvas", "description": "Ikviens atbalsts — gan finansiāls, gan materiāls — palīdz mums turpināt darbu, attīstīt infrastruktūru un nodrošināt pieejamību arvien plašākam cilvēku lokam." },
+      { "title": "Sadarboties", "description": "Aicinām skolas, pašvaldības, uzņēmumus un organizācijas sadarboties kopīgu projektu veidošanā. Kopā mēs varam vairāk." }
+    ]
+  },
+  "contact": {
+    "heading": "Sazinies ar mums",
+    "orgName": "Biedrība \"Iespēju Sabiedrība\"",
+    "regNumber": "40008341122",
+    "address": "Ganību iela 197/205\nLiepāja, LV-3407",
+    "email": "info@driftaskola.lv",
+    "description": "Mēs aktīvi palīdzam jauniešiem atrast savu ceļu, attīstīt prasmes un iespējas autosporta un drifta pasaulē. Jūsu jautājumi un ierosinājumi ir svarīgi mums."
+  }
+}
