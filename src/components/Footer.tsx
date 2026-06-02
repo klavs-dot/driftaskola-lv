@@ -7,11 +7,7 @@ export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   const navigationLinks = [
-    { label: 'Par mums', href: '#par-mums' },
-    { label: 'Aktivitātes', href: '#aktivitates' },
-    { label: 'Nodarbības', href: '#nodarbibas' },
-    { label: 'Simulators', href: '#simulators' },
-    { label: 'Iekļaušana', href: '#inkluzivitate' },
+    { label: 'Programmas', href: '#programmas' },
     { label: 'Kontakti', href: '#kontakti' },
   ];
 

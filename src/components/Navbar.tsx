@@ -7,12 +7,7 @@ export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
 
   const navLinks = [
-    { label: 'Par mums', href: '#par-mums' },
-    { label: 'Misija', href: '#misija' },
-    { label: 'Aktivitātes', href: '#aktivitates' },
-    { label: 'Nodarbības', href: '#nodarbibas' },
-    { label: 'Simulators', href: '#simulators' },
-    { label: 'Iekļaušana', href: '#ieklausana' },
+    { label: 'Programmas', href: '#programmas' },
     { label: 'Kontakti', href: '#kontakti' },
   ];
 

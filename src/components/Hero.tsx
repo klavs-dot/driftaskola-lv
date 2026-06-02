@@ -49,21 +49,21 @@ export default function Hero() {
         {/* Subheading */}
         <div className="animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
           <p className="text-xl sm:text-2xl text-cyan-300 text-center max-w-3xl mb-8 font-light">
-            {c?.subheading || "Apgūsti drifta mākslu drošā un iedvesmojošā vidē — neatkarīgi no vecuma vai iespējām"}
+            {c?.subheading || "Droša un iekļaujoša vide, kur apgūt driftu, tehniku un kustību neatkarīgi no vecuma vai iespējām."}
           </p>
         </div>
 
         {/* Descriptive paragraph */}
         <div className="animate-fade-in-up max-w-2xl mb-10" style={{ animationDelay: '0.4s' }}>
           <p className="text-base sm:text-lg text-gray-300 text-center leading-relaxed">
-            {c?.description || "Mēs esam Latvijas drifta skolas asociācija, kas veltīta drifta mākslas mācīšanai un attīstībai visiem. Neatkarīgi no tā, vai tu esi bērns, jaunietis vai pieaugušais, mēs nodrošinām drošu, profesionālu un iedvesmojošu vidē, kur ikviens var iemācīties kontrolēt savu automašīnu un attīstīt savas iemaņas. Mūsu speciālie programmi ir pieejami arī cilvēkiem ar īpašām vajadzībām, lai visi varētu piedzīvot drifta adrenalīnu un prieku."}
+            {c?.description || "Biedrība “Iespēju Sabiedrība” attīsta driftu, aktīvu atpūtu un motoru sportu bērniem, jauniešiem, pieaugušajiem un cilvēkiem ar invaliditāti. Mēs organizējam nodarbības ar “Wolftrike” drifta kartingiem, drifta simulatoriem un īstām automašīnām drošā, slēgtā vidē, lai interese par ātrumu un tehniku pārtaptu prasmēs, disciplīnā un pārliecībā."}
           </p>
         </div>
 
         {/* CTA Buttons */}
         <div className="animate-fade-in-up flex flex-col sm:flex-row gap-4 mb-12" style={{ animationDelay: '0.6s' }}>
           <a
-            href="#aktivitates"
+            href="#programmas"
             className="px-8 py-4 bg-orange-600 hover:bg-orange-700 text-white font-bold text-lg rounded-lg transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-orange-500/50"
           >
             {c?.ctaPrimary || "Uzzini vairāk"}
