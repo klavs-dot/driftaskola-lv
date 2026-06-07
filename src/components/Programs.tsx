@@ -1,7 +1,8 @@
 'use client';
 
+import Image from 'next/image';
 import { useEffect, useRef, useState } from 'react';
-import { Gauge, Car, Gamepad2, Wrench, ImageIcon, ArrowRight } from 'lucide-react';
+import { Gauge, Car, Gamepad2, Wrench, ArrowRight } from 'lucide-react';
 import { useContent } from '@/components/ContentProvider';
 
 interface ProgramItem {
@@ -10,6 +11,12 @@ interface ProgramItem {
 }
 
 const icons = [Gauge, Car, Gamepad2, Wrench];
+const programImages = [
+  '/images/drift-karting.png',
+  '/images/real-car.png',
+  '/images/sim-cockpit.png',
+  '/images/mechanics.png',
+];
 
 const defaultPrograms: ProgramItem[] = [
   {
@@ -68,22 +75,22 @@ export default function Programs() {
   return (
     <section
       id="programmas"
-      className="relative py-16 md:py-24 lg:py-32 section-gradient overflow-hidden"
+      className="relative py-16 md:py-24 lg:py-32 vi-section overflow-hidden"
     >
       {/* Decorative background glow */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        <div className="absolute top-32 -left-20 w-72 h-72 bg-orange-500 rounded-full mix-blend-screen filter blur-3xl opacity-10" />
-        <div className="absolute bottom-32 -right-20 w-96 h-96 bg-cyan-400 rounded-full mix-blend-screen filter blur-3xl opacity-10" />
+        <div className="absolute top-32 -left-20 w-72 h-72 bg-vi-pink rounded-full mix-blend-screen filter blur-[120px] opacity-15" />
+        <div className="absolute bottom-32 -right-20 w-96 h-96 bg-vi-purple rounded-full mix-blend-screen filter blur-[120px] opacity-15" />
       </div>
 
       <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section heading */}
         <div className="text-center mb-16 md:mb-20 lg:mb-24">
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-4 gradient-text inline-block">
+          <span className="text-xs font-bold text-vi-pink-light tracking-[0.3em] uppercase">Programmas</span>
+          <h2 className="mt-3 text-4xl md:text-5xl lg:text-6xl font-extrabold mb-5 vi-gradient-text inline-block tracking-tight text-balance">
             {c?.sectionTitle || 'Ko mēs piedāvājam'}
           </h2>
-          <div className="h-1 w-20 bg-gradient-to-r from-orange-500 to-cyan-400 mx-auto rounded-full mb-6" />
-          <p className="text-lg text-gray-300 max-w-2xl mx-auto">
+          <p className="text-lg text-vi-muted max-w-2xl mx-auto text-pretty">
             {c?.subtitle ||
               'Drošas, iekļaujošas un izglītojošas aktivitātes — no pirmā pieskāriena driftam līdz tehniskām prasmēm.'}
           </p>
@@ -106,21 +113,18 @@ export default function Programs() {
                   isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
                 }`}
               >
-                {/* Image placeholder */}
+                {/* Image */}
                 <div className={isReversed ? 'md:order-2' : 'md:order-1'}>
-                  <div className="group relative aspect-[4/3] rounded-2xl overflow-hidden glass-card border border-white/10 orange-glow">
-                    <div className="absolute inset-0 bg-gradient-to-br from-orange-500/10 via-transparent to-cyan-400/10" />
-                    <div className="absolute top-4 left-5 text-7xl font-black text-white/5 select-none">
+                  <div className="group relative aspect-[4/3] rounded-3xl overflow-hidden vi-panel vi-glow-pink">
+                    <Image
+                      src={programImages[index % programImages.length]}
+                      alt={item.title}
+                      fill
+                      className="object-cover transition-transform duration-700 group-hover:scale-105"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-vi-bg-deep/80 via-transparent to-transparent" />
+                    <div className="absolute top-4 left-6 text-7xl font-extrabold text-vi-cream/15 select-none">
                       {String(index + 1).padStart(2, '0')}
-                    </div>
-                    <div className="absolute inset-0 flex flex-col items-center justify-center gap-4 text-gray-500">
-                      <div className="inline-flex items-center justify-center w-20 h-20 rounded-2xl bg-gradient-to-br from-orange-500/20 to-cyan-400/10 text-orange-500 group-hover:scale-110 transition-transform duration-300">
-                        <Icon className="w-10 h-10" />
-                      </div>
-                      <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em]">
-                        <ImageIcon className="w-4 h-4" />
-                        <span>Attēls drīzumā</span>
-                      </div>
                     </div>
                   </div>
                 </div>
@@ -128,26 +132,26 @@ export default function Programs() {
                 {/* Text */}
                 <div className={isReversed ? 'md:order-1' : 'md:order-2'}>
                   <div className="flex items-center gap-3 mb-5">
-                    <span className="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-gradient-to-br from-orange-500/20 to-orange-400/10 text-orange-500">
+                    <span className="inline-flex items-center justify-center w-12 h-12 rounded-2xl bg-gradient-to-br from-vi-pink/25 to-vi-purple/15 text-vi-pink-light">
                       <Icon className="w-6 h-6" />
                     </span>
-                    <span className="text-sm font-bold text-cyan-400 tracking-[0.2em]">
+                    <span className="text-sm font-bold text-vi-pink-light tracking-[0.2em]">
                       {String(index + 1).padStart(2, '0')} / {String(items.length).padStart(2, '0')}
                     </span>
                   </div>
-                  <h3 className="text-2xl md:text-3xl font-bold text-white mb-5 leading-tight">
+                  <h3 className="text-2xl md:text-3xl font-extrabold text-vi-cream mb-5 leading-tight tracking-tight text-balance">
                     {item.title}
                   </h3>
                   <div className="space-y-4">
                     {(item.paragraphs || []).map((p, i) => (
-                      <p key={i} className="text-base md:text-lg text-gray-300 leading-relaxed">
+                      <p key={i} className="text-base md:text-lg text-vi-muted leading-relaxed text-pretty">
                         {p}
                       </p>
                     ))}
                   </div>
                   <a
                     href="#kontakti"
-                    className="mt-7 inline-flex items-center gap-2 text-orange-500 font-semibold hover:text-orange-400 transition-colors group"
+                    className="mt-7 inline-flex items-center gap-2 text-vi-pink-light font-bold hover:text-vi-pink transition-colors group"
                   >
                     Pieteikties
                     <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />

@@ -49,12 +49,16 @@ export default function Contact() {
     <section
       id="kontakti"
       ref={sectionRef}
-      className="relative opacity-0 transition-opacity duration-1000 py-20 px-4 md:px-8 lg:px-12 section-gradient"
+      className="relative opacity-0 transition-opacity duration-1000 py-20 px-4 md:px-8 lg:px-12 vi-section overflow-hidden"
     >
-      <div className="max-w-7xl mx-auto">
+      <div className="absolute inset-0 overflow-hidden pointer-events-none">
+        <div className="absolute -top-20 right-1/4 w-80 h-80 bg-vi-purple rounded-full mix-blend-screen filter blur-[120px] opacity-15" />
+      </div>
+      <div className="relative max-w-7xl mx-auto">
         {/* Heading */}
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold mb-4 text-white">
+          <span className="text-xs font-bold text-vi-pink-light tracking-[0.3em] uppercase">Kontakti</span>
+          <h2 className="mt-3 text-4xl md:text-6xl font-extrabold mb-4 vi-gradient-text tracking-tight text-balance">
             {c?.heading || "Sazinies ar mums"}
           </h2>
         </div>
@@ -62,8 +66,8 @@ export default function Contact() {
         {/* Two Column Layout */}
         <div className="grid md:grid-cols-2 gap-8">
           {/* Left Column - Info */}
-          <div className="glass-card border border-white/10 backdrop-blur-md rounded-2xl p-8 bg-gradient-to-br from-white/5 to-transparent">
-            <h3 className="text-2xl font-bold text-white mb-8">
+          <div className="vi-panel rounded-3xl p-8">
+            <h3 className="text-2xl font-extrabold text-vi-cream mb-8 tracking-tight">
               {c?.orgName || "Biedrība \"Iespēju Sabiedrība\""}
             </h3>
 
@@ -71,23 +75,23 @@ export default function Contact() {
             <div className="space-y-8">
               {/* Registration */}
               <div className="flex items-start gap-4">
-                <div className="p-3 bg-gradient-to-br from-[#ff6b00] to-[#00d4ff] rounded-xl flex-shrink-0">
+                <div className="p-3 bg-gradient-to-br from-vi-pink to-vi-purple rounded-2xl flex-shrink-0">
                   <Building size={24} className="text-white" />
                 </div>
                 <div>
-                  <p className="text-gray-400 text-sm mb-1">Reģistrācijas numurs</p>
-                  <p className="text-white font-semibold">{c?.regNumber || "40008341122"}</p>
+                  <p className="text-vi-muted text-sm mb-1">Reģistrācijas numurs</p>
+                  <p className="text-vi-cream font-semibold">{c?.regNumber || "40008341122"}</p>
                 </div>
               </div>
 
               {/* Address */}
               <div className="flex items-start gap-4">
-                <div className="p-3 bg-gradient-to-br from-[#ff6b00] to-[#00d4ff] rounded-xl flex-shrink-0">
+                <div className="p-3 bg-gradient-to-br from-vi-pink to-vi-purple rounded-2xl flex-shrink-0">
                   <MapPin size={24} className="text-white" />
                 </div>
                 <div>
-                  <p className="text-gray-400 text-sm mb-1">Juridiskā adrese</p>
-                  <p className="text-white font-semibold">
+                  <p className="text-vi-muted text-sm mb-1">Juridiskā adrese</p>
+                  <p className="text-vi-cream font-semibold">
                     {c?.address ? c.address.split('\n').map((line: string, idx: number) => (
                       <span key={idx}>
                         {line}
@@ -106,14 +110,14 @@ export default function Contact() {
 
               {/* Email */}
               <div className="flex items-start gap-4">
-                <div className="p-3 bg-gradient-to-br from-[#ff6b00] to-[#00d4ff] rounded-xl flex-shrink-0">
+                <div className="p-3 bg-gradient-to-br from-vi-pink to-vi-purple rounded-2xl flex-shrink-0">
                   <Mail size={24} className="text-white" />
                 </div>
                 <div>
-                  <p className="text-gray-400 text-sm mb-1">E-pasts</p>
+                  <p className="text-vi-muted text-sm mb-1">E-pasts</p>
                   <a
                     href={`mailto:${c?.email || "info@driftaskola.lv"}`}
-                    className="text-[#00d4ff] hover:text-[#00d4ff]/80 font-semibold transition-colors"
+                    className="text-vi-pink-light hover:text-vi-pink font-semibold transition-colors"
                   >
                     {c?.email || "info@driftaskola.lv"}
                   </a>
@@ -122,21 +126,21 @@ export default function Contact() {
             </div>
 
             {/* Description */}
-            <div className="mt-8 pt-8 border-t border-white/10">
-              <p className="text-gray-300 leading-relaxed">
+            <div className="mt-8 pt-8 border-t border-vi-pink/10">
+              <p className="text-vi-muted leading-relaxed text-pretty">
                 {c?.description || "Mēs aktīvi palīdzam jauniešiem atrast savu ceļu, attīstīt prasmes un iespējas autosporta un drifta pasaulē. Jūsu jautājumi un ierosinājumi ir svarīgi mums."}
               </p>
             </div>
           </div>
 
           {/* Right Column - Contact Form */}
-          <div className="glass-card border border-white/10 backdrop-blur-md rounded-2xl p-8 bg-gradient-to-br from-white/5 to-transparent">
-            <h3 className="text-2xl font-bold text-white mb-8">Kontakta forma</h3>
+          <div className="vi-panel rounded-3xl p-8">
+            <h3 className="text-2xl font-extrabold text-vi-cream mb-8 tracking-tight">Kontakta forma</h3>
 
             <form onSubmit={handleSubmit} className="space-y-6">
               {/* Name Input */}
               <div>
-                <label className="block text-white font-semibold mb-3">
+                <label className="block text-vi-cream font-semibold mb-3">
                   Vārds
                 </label>
                 <input
@@ -146,13 +150,13 @@ export default function Contact() {
                   onChange={handleChange}
                   required
                   placeholder="Jūsu vārds"
-                  className="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-[#00d4ff] focus:ring-2 focus:ring-[#00d4ff]/20 transition-all duration-300"
+                  className="w-full px-4 py-3 bg-vi-bg-deep/60 border border-vi-pink/15 rounded-xl text-vi-cream placeholder-vi-muted focus:outline-none focus:border-vi-pink focus:ring-2 focus:ring-vi-pink/20 transition-all duration-300"
                 />
               </div>
 
               {/* Email Input */}
               <div>
-                <label className="block text-white font-semibold mb-3">
+                <label className="block text-vi-cream font-semibold mb-3">
                   E-pasts
                 </label>
                 <input
@@ -162,13 +166,13 @@ export default function Contact() {
                   onChange={handleChange}
                   required
                   placeholder="Jūsu e-pasts"
-                  className="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-[#00d4ff] focus:ring-2 focus:ring-[#00d4ff]/20 transition-all duration-300"
+                  className="w-full px-4 py-3 bg-vi-bg-deep/60 border border-vi-pink/15 rounded-xl text-vi-cream placeholder-vi-muted focus:outline-none focus:border-vi-pink focus:ring-2 focus:ring-vi-pink/20 transition-all duration-300"
                 />
               </div>
 
               {/* Message Textarea */}
               <div>
-                <label className="block text-white font-semibold mb-3">
+                <label className="block text-vi-cream font-semibold mb-3">
                   Ziņojums
                 </label>
                 <textarea
@@ -178,14 +182,14 @@ export default function Contact() {
                   required
                   placeholder="Jūsu ziņojums..."
                   rows={5}
-                  className="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-[#00d4ff] focus:ring-2 focus:ring-[#00d4ff]/20 transition-all duration-300 resize-none"
+                  className="w-full px-4 py-3 bg-vi-bg-deep/60 border border-vi-pink/15 rounded-xl text-vi-cream placeholder-vi-muted focus:outline-none focus:border-vi-pink focus:ring-2 focus:ring-vi-pink/20 transition-all duration-300 resize-none"
                 />
               </div>
 
               {/* Submit Button */}
               <button
                 type="submit"
-                className="w-full py-4 bg-gradient-to-r from-[#ff6b00] to-[#ff6b00]/80 hover:from-[#ff6b00]/90 hover:to-[#ff6b00]/70 text-white font-semibold rounded-lg transition-all duration-300 hover:shadow-lg hover:shadow-[#ff6b00]/50 active:scale-95"
+                className="w-full py-4 rounded-xl bg-gradient-to-r from-vi-pink to-vi-magenta text-white font-bold transition-all duration-300 hover:shadow-lg hover:shadow-vi-pink/40 active:scale-95"
               >
                 Nosūtīt ziņu
               </button>

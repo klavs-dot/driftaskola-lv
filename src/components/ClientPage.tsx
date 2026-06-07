@@ -4,6 +4,7 @@ import { ContentProvider } from "@/components/ContentProvider";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import Programs from "@/components/Programs";
+import InclusiveSpotlight from "@/components/InclusiveSpotlight";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 
@@ -15,6 +16,7 @@ export default function ClientPage({ initialContent }: { initialContent: Record<
         <Navbar />
         <Hero />
         <Programs />
+        <InclusiveSpotlight />
         <Contact />
         <Footer />
       </main>

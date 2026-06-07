@@ -1,41 +1,44 @@
 @import "tailwindcss";
 
 @theme {
-  --color-brand-orange: #ff6b00;
-  --color-brand-orange-light: #ff8a33;
-  --color-brand-orange-dark: #cc5500;
-  --color-brand-dark: #0a0a0f;
-  --color-brand-darker: #050508;
-  --color-brand-gray: #1a1a2e;
-  --color-brand-gray-light: #2a2a3e;
-  --color-brand-accent: #00d4ff;
-  --font-heading: 'Inter', system-ui, sans-serif;
-  --font-body: 'Inter', system-ui, sans-serif;
+  /* GTA VI inspired Miami-vice palette */
+  --color-vi-bg: #0d0814;
+  --color-vi-bg-deep: #070410;
+  --color-vi-panel: #160d22;
+  --color-vi-pink: #ff2d95;
+  --color-vi-pink-light: #ff77b6;
+  --color-vi-magenta: #c026d3;
+  --color-vi-purple: #7c3aed;
+  --color-vi-gold: #ffd27d;
+  --color-vi-cream: #f7e9c8;
+  --color-vi-text: #ede6f5;
+  --color-vi-muted: #a99bbd;
+
+  --font-heading: 'Sora', system-ui, sans-serif;
+  --font-body: 'Sora', system-ui, sans-serif;
 }
 
 html {
   scroll-behavior: smooth;
+  background-color: var(--color-vi-bg-deep);
 }
 
 body {
   font-family: var(--font-body);
-  background-color: var(--color-brand-darker);
-  color: #e0e0e0;
+  background-color: var(--color-vi-bg-deep);
+  color: var(--color-vi-text);
 }
 
 /* Custom scrollbar */
 ::-webkit-scrollbar {
-  width: 8px;
+  width: 10px;
 }
 ::-webkit-scrollbar-track {
-  background: #0a0a0f;
+  background: #070410;
 }
 ::-webkit-scrollbar-thumb {
-  background: #333;
-  border-radius: 4px;
-}
-::-webkit-scrollbar-thumb:hover {
-  background: #555;
+  background: linear-gradient(180deg, #ff2d95, #7c3aed);
+  border-radius: 5px;
 }
 
 /* Animations */
@@ -55,125 +58,96 @@ body {
   to { opacity: 1; }
 }
 
-@keyframes slideInLeft {
-  from {
-    opacity: 0;
-    transform: translateX(-60px);
-  }
-  to {
-    opacity: 1;
-    transform: translateX(0);
-  }
-}
-
-@keyframes slideInRight {
-  from {
-    opacity: 0;
-    transform: translateX(60px);
-  }
-  to {
-    opacity: 1;
-    transform: translateX(0);
-  }
-}
-
-@keyframes scaleIn {
-  from {
-    opacity: 0;
-    transform: scale(0.9);
-  }
-  to {
-    opacity: 1;
-    transform: scale(1);
-  }
-}
-
-@keyframes pulse-glow {
-  0%, 100% {
-    box-shadow: 0 0 20px rgba(255, 107, 0, 0.3);
-  }
-  50% {
-    box-shadow: 0 0 40px rgba(255, 107, 0, 0.6);
-  }
-}
-
 @keyframes gradient-shift {
   0% { background-position: 0% 50%; }
   50% { background-position: 100% 50%; }
   100% { background-position: 0% 50%; }
 }
 
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 30px rgba(255, 45, 149, 0.25); }
+  50% { box-shadow: 0 0 60px rgba(255, 45, 149, 0.5); }
+}
+
 .animate-fade-in-up {
-  animation: fadeInUp 0.8s ease-out forwards;
+  animation: fadeInUp 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  opacity: 0;
 }
 
 .animate-fade-in {
-  animation: fadeIn 0.6s ease-out forwards;
+  animation: fadeIn 0.8s ease-out forwards;
 }
 
-.animate-slide-left {
-  animation: slideInLeft 0.8s ease-out forwards;
-}
-
-.animate-slide-right {
-  animation: slideInRight 0.8s ease-out forwards;
-}
-
-.animate-scale-in {
-  animation: scaleIn 0.6s ease-out forwards;
+.animate-float {
+  animation: float 7s ease-in-out infinite;
 }
 
 .animate-pulse-glow {
-  animation: pulse-glow 3s ease-in-out infinite;
+  animation: pulse-glow 3.5s ease-in-out infinite;
 }
 
-.gradient-text {
-  background: linear-gradient(135deg, #ff6b00, #ff8a33, #00d4ff);
+/* Vibrant GTA VI gradient text */
+.vi-gradient-text {
+  background: linear-gradient(105deg, #ffd27d 0%, #ff77b6 35%, #ff2d95 60%, #7c3aed 100%);
   background-size: 200% 200%;
-  animation: gradient-shift 4s ease infinite;
+  animation: gradient-shift 6s ease infinite;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
 
-.glass-card {
-  background: rgba(26, 26, 46, 0.6);
+.vi-gradient-pink {
+  background: linear-gradient(105deg, #ff77b6 0%, #ff2d95 50%, #c026d3 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Panels / glass */
+.vi-panel {
+  background: rgba(22, 13, 34, 0.7);
   backdrop-filter: blur(20px);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 119, 182, 0.12);
 }
 
-.glass-card:hover {
-  background: rgba(26, 26, 46, 0.8);
-  border-color: rgba(255, 107, 0, 0.3);
+.vi-panel:hover {
+  border-color: rgba(255, 45, 149, 0.4);
 }
 
-.hero-gradient {
-  background: radial-gradient(ellipse at 20% 50%, rgba(255, 107, 0, 0.15) 0%, transparent 50%),
-              radial-gradient(ellipse at 80% 50%, rgba(0, 212, 255, 0.08) 0%, transparent 50%),
-              linear-gradient(180deg, #050508 0%, #0a0a0f 100%);
+/* Backgrounds */
+.vi-bg-radial {
+  background:
+    radial-gradient(ellipse 80% 50% at 15% 0%, rgba(255, 45, 149, 0.18) 0%, transparent 55%),
+    radial-gradient(ellipse 70% 50% at 85% 30%, rgba(124, 58, 237, 0.18) 0%, transparent 55%),
+    radial-gradient(ellipse 60% 50% at 50% 100%, rgba(192, 38, 211, 0.12) 0%, transparent 55%),
+    linear-gradient(180deg, #070410 0%, #0d0814 100%);
 }
 
-.section-gradient {
-  background: linear-gradient(180deg, #0a0a0f 0%, #0f0f1a 50%, #0a0a0f 100%);
+.vi-section {
+  background:
+    radial-gradient(ellipse 60% 50% at 100% 0%, rgba(124, 58, 237, 0.10) 0%, transparent 50%),
+    radial-gradient(ellipse 60% 50% at 0% 100%, rgba(255, 45, 149, 0.08) 0%, transparent 50%),
+    #0d0814;
 }
 
-.section-gradient-alt {
-  background: linear-gradient(180deg, #0a0a0f 0%, #0d0d18 50%, #0a0a0f 100%);
+.vi-glow-pink {
+  box-shadow: 0 0 40px rgba(255, 45, 149, 0.25), 0 0 80px rgba(124, 58, 237, 0.15);
 }
 
-.orange-glow {
-  box-shadow: 0 0 30px rgba(255, 107, 0, 0.2), 0 0 60px rgba(255, 107, 0, 0.1);
+.text-shadow-vi {
+  text-shadow: 0 4px 30px rgba(0, 0, 0, 0.6);
 }
 
-.text-shadow {
-  text-shadow: 0 2px 20px rgba(0, 0, 0, 0.5);
-}
-
-/* Intersection Observer animation triggers */
+/* Intersection Observer reveal */
 .reveal {
   opacity: 0;
-  transform: translateY(30px);
-  transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+  transform: translateY(40px);
+  transition: all 0.9s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .reveal.visible {
