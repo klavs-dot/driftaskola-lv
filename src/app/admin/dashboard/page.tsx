@@ -1,7 +1,8 @@
 'use client';
 
-import { useState, useEffect, useCallback } from 'react';
+import { useState, useEffect, useCallback, useRef } from 'react';
 import { useRouter } from 'next/navigation';
+import { defaultArrayItem } from '@/lib/content-schema';
 import {
   LogOut,
   Save,
@@ -26,6 +27,7 @@ interface ContentData {
 
 const SECTIONS = {
   hero: 'Hero sekcija',
+  programs: 'Programmas',
   about: 'Par biedrību',
   mission: 'Misija un vērtības',
   activities: 'Aktivitātes',
@@ -47,6 +49,15 @@ export default function AdminDashboard() {
   const [sidebarOpen, setSidebarOpen] = useState(true);
   const [toasts, setToasts] = useState<Toast[]>([]);
   const [hasUnsavedChanges, setHasUnsavedChanges] = useState(false);
+  const editVersion = useRef(0);
+
+  const addToast = useCallback((message: string, type: 'success' | 'error') => {
+    const id = Date.now().toString();
+    setToasts((prev) => [...prev, { id, type, message }]);
+    setTimeout(() => {
+      setToasts((prev) => prev.filter((t) => t.id !== id));
+    }, 4000);
+  }, []);
 
   // Check auth and load content on mount
   useEffect(() => {
@@ -76,15 +87,7 @@ export default function AdminDashboard() {
     };
 
     initializeDashboard();
-  }, [router]);
-
-  const addToast = useCallback((message: string, type: 'success' | 'error') => {
-    const id = Date.now().toString();
-    setToasts((prev) => [...prev, { id, type, message }]);
-    setTimeout(() => {
-      setToasts((prev) => prev.filter((t) => t.id !== id));
-    }, 4000);
-  }, []);
+  }, [router, addToast]);
 
   const handleLogout = async () => {
     try {
@@ -100,6 +103,7 @@ export default function AdminDashboard() {
   };
 
   const handleSave = async () => {
+    const saveVersion = editVersion.current;
     setIsSaving(true);
     try {
       const response = await fetch('/api/content', {
@@ -110,9 +114,12 @@ export default function AdminDashboard() {
 
       if (response.ok) {
         addToast('Saturs veiksmīgi saglabāts!', 'success');
-        setHasUnsavedChanges(false);
+        if (editVersion.current === saveVersion) setHasUnsavedChanges(false);
+      } else if (response.status === 401) {
+        addToast('Sesija ir beigusies. Piesakieties no jauna citā cilnē un mēģiniet vēlreiz.', 'error');
       } else {
-        addToast('Kļūda saglabājot saturu', 'error');
+        const result = await response.json().catch(() => null);
+        addToast(result?.error || 'Kļūda saglabājot saturu', 'error');
       }
     } catch (error) {
       addToast('Savienojuma kļūda', 'error');
@@ -132,6 +139,7 @@ export default function AdminDashboard() {
 
       current[path[path.length - 1]] = value;
       setContent(newContent);
+      editVersion.current += 1;
       setHasUnsavedChanges(true);
     },
     [content]
@@ -152,6 +160,7 @@ export default function AdminDashboard() {
 
       current[path[path.length - 1]].push(template);
       setContent(newContent);
+      editVersion.current += 1;
       setHasUnsavedChanges(true);
     },
     [content]
@@ -172,6 +181,7 @@ export default function AdminDashboard() {
       }
 
       setContent(newContent);
+      editVersion.current += 1;
       setHasUnsavedChanges(true);
     },
     [content]
@@ -182,10 +192,11 @@ export default function AdminDashboard() {
       if (typeof value === 'string') {
         return (
           <div key={path.join('.')} className="mb-4">
-            <label className="block text-sm font-semibold text-orange-400 mb-2">
+            <label htmlFor={path.join('.')} className="block text-sm font-semibold text-orange-400 mb-2">
               {label}
             </label>
             <textarea
+              id={path.join('.')}
               value={value}
               onChange={(e) => updateContent(path, e.target.value)}
               className="w-full bg-white/5 border border-white/10 rounded-lg text-white placeholder-white/40 p-3 focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-transparent resize-none"
@@ -196,113 +207,34 @@ export default function AdminDashboard() {
       }
 
       if (Array.isArray(value)) {
-        if (value.length === 0) {
-          return null;
-        }
-
-        if (typeof value[0] === 'string') {
-          return (
-            <div key={path.join('.')} className="mb-4">
-              <div className="flex items-center justify-between mb-2">
-                <label className="block text-sm font-semibold text-orange-400">
-                  {label}
-                </label>
-                <button
-                  onClick={() => addArrayItem(path, '')}
-                  className="flex items-center gap-1 text-orange-400 hover:text-orange-300 text-sm"
-                >
-                  <Plus size={16} /> Pievienot
-                </button>
-              </div>
-              <div className="space-y-2">
-                {value.map((item: string, index: number) => (
-                  <div key={index} className="flex gap-2">
-                    <textarea
-                      value={item}
-                      onChange={(e) =>
-                        updateContent(
-                          path,
-                          value.map((v: string, i: number) =>
-                            i === index ? e.target.value : v
-                          )
-                        )
-                      }
-                      className="flex-1 bg-white/5 border border-white/10 rounded-lg text-white placeholder-white/40 p-3 focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-transparent resize-none"
-                      rows={2}
-                    />
+        return (
+          <fieldset key={path.join('.')} className="mb-4">
+            <legend className="mb-2 text-sm font-semibold text-orange-400">{label}</legend>
+            <button
+              onClick={() => addArrayItem(path, defaultArrayItem(path))}
+              className="mb-3 flex items-center gap-1 text-sm text-orange-400 hover:text-orange-300"
+            >
+              <Plus size={16} /> Pievienot
+            </button>
+            <div className="space-y-3">
+              {value.map((item, index) => (
+                <div key={index} className="rounded-lg border border-white/10 bg-white/5 p-4">
+                  <div className="mb-3 flex items-start justify-between">
+                    <span className="text-sm text-white/60">Pozīcija {index + 1}</span>
                     <button
                       onClick={() => removeArrayItem(path, index)}
-                      className="p-2 text-red-400 hover:text-red-300 hover:bg-red-400/10 rounded-lg transition-colors"
+                      aria-label={`Dzēst ${label.toLowerCase()} pozīciju ${index + 1}`}
+                      className="rounded p-1 text-red-400 hover:bg-red-400/10 hover:text-red-300"
                     >
-                      <Trash2 size={18} />
+                      <Trash2 size={16} />
                     </button>
                   </div>
-                ))}
-              </div>
+                  {renderField(item, [...path, String(index)], label)}
+                </div>
+              ))}
             </div>
-          );
-        }
-
-        if (typeof value[0] === 'object' && value[0] !== null) {
-          return (
-            <div key={path.join('.')} className="mb-4">
-              <div className="flex items-center justify-between mb-3">
-                <label className="block text-sm font-semibold text-orange-400">
-                  {label}
-                </label>
-                <button
-                  onClick={() => {
-                    const firstItem = value[0];
-                    const template = Object.keys(firstItem).reduce(
-                      (acc, key) => {
-                        acc[key] = '';
-                        return acc;
-                      },
-                      {} as any
-                    );
-                    addArrayItem(path, template);
-                  }}
-                  className="flex items-center gap-1 text-orange-400 hover:text-orange-300 text-sm"
-                >
-                  <Plus size={16} /> Pievienot
-                </button>
-              </div>
-              <div className="space-y-3">
-                {value.map((item: any, index: number) => (
-                  <div
-                    key={index}
-                    className="bg-white/5 border border-white/10 rounded-lg p-4"
-                  >
-                    <div className="flex justify-between items-start mb-3">
-                      <span className="text-white/60 text-sm">
-                        Pozīcija {index + 1}
-                      </span>
-                      <button
-                        onClick={() => removeArrayItem(path, index)}
-                        className="p-1 text-red-400 hover:text-red-300 hover:bg-red-400/10 rounded transition-colors"
-                      >
-                        <Trash2 size={16} />
-                      </button>
-                    </div>
-                    <div className="space-y-3">
-                      {Object.entries(item).map(([key, val]) =>
-                        renderField(
-                          val,
-                          [...path, index.toString(), key],
-                          key.charAt(0).toUpperCase() +
-                            key
-                              .slice(1)
-                              .replace(/([A-Z])/g, ' $1')
-                              .trim()
-                        )
-                      )}
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
-          );
-        }
+          </fieldset>
+        );
       }
 
       if (typeof value === 'object' && value !== null && !Array.isArray(value)) {
