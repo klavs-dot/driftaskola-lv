@@ -57,9 +57,9 @@ export default function Navbar() {
               <button
                 onClick={() => setIsOpen(!isOpen)}
                 className="inline-flex items-center justify-center p-2 rounded-md text-gray-300 hover:text-orange-600 transition-colors duration-300 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-orange-600"
-                aria-expanded="false"
+                aria-expanded={isOpen}
               >
-                <span className="sr-only">Open main menu</span>
+                <span className="sr-only">Atvērt galveno izvēlni</span>
                 {isOpen ? (
                   <X className="block h-6 w-6" aria-hidden="true" />
                 ) : (
