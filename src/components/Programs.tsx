@@ -45,7 +45,7 @@ const defaultPrograms: ProgramItem[] = [
 export default function Programs() {
   const { content } = useContent();
   const c = content?.programs;
-  const items: ProgramItem[] = c?.items?.length ? c.items : defaultPrograms;
+  const items: ProgramItem[] = c?.items ?? defaultPrograms;
   const [visible, setVisible] = useState<Set<number>>(new Set());
   const rowRefs = useRef<Map<number, HTMLDivElement>>(new Map());
 
