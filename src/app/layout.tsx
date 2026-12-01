@@ -1,12 +1,6 @@
 import type { Metadata } from "next";
-import { Sora } from "next/font/google";
+import "@fontsource-variable/sora";
 import "./globals.css";
-
-const sora = Sora({
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700", "800"],
-  display: "swap",
-});
 
 export const metadata: Metadata = {
   title: "DriftaSkola.lv — Biedrība «Iespēju Sabiedrība» | Drifta apmācība bērniem, jauniešiem un ikvienam",
@@ -57,7 +51,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="lv" className={`scroll-smooth bg-vi-bg-deep ${sora.className}`}>
+    <html lang="lv" className="scroll-smooth bg-vi-bg-deep">
       <body className="antialiased">{children}</body>
     </html>
   );
