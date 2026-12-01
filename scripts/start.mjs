@@ -1,6 +1,7 @@
 import { cp, mkdir } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { resolve } from "node:path";
+import { pathToFileURL } from "node:url";
 
 const standalone = resolve(".next/standalone");
 const server = resolve(standalone, "server.js");
@@ -16,4 +17,4 @@ if (existsSync("public")) {
 }
 
 process.env.HOSTNAME ||= "0.0.0.0";
-await import(server);
+await import(pathToFileURL(server).href);
