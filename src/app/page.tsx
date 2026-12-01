@@ -1,17 +1,11 @@
-import fs from "fs/promises";
-import path from "path";
 import ClientPage from "@/components/ClientPage";
+import { defaultContent } from "@/lib/content-schema";
+import { readContent } from "@/lib/content-store";
 
 export const dynamic = "force-dynamic";
 
-async function getContent() {
-  const filePath = path.join(process.cwd(), "src/data/content.json");
-  const data = await fs.readFile(filePath, "utf-8");
-  return JSON.parse(data);
-}
-
 export default async function Home() {
-  const content = await getContent();
+  const content = await readContent().catch(() => defaultContent);
 
   return <ClientPage initialContent={content} />;
 }
