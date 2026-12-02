@@ -665,7 +665,8 @@
       "programDrive": "Važiavimai",
       "calLoading": "Įkeliamas kalendorius",
       "paymentReturnTitle": "Ačiū! Tikriname tavo mokėjimą.",
-      "paymentReturnText": "Jei apmokėjimas pavyko, per kelias minutes paraiškoje nurodytu el. pašto adresu atsiųsime kvitą ir bilietą su QR kodu — registruotis dar kartą nereikia. Jei laiškas neatkeliauja, patikrink šlamšto aplanką arba susisiek su mumis. Jei mokėjimą nutraukei arba jis nepavyko, gali registruotis dar kartą."
+      "paymentReturnText": "Jei apmokėjimas pavyko, per kelias minutes paraiškoje nurodytu el. pašto adresu atsiųsime kvitą ir bilietą su QR kodu — registruotis dar kartą nereikia. Jei laiškas neatkeliauja, patikrink šlamšto aplanką arba susisiek su mumis. Jei mokėjimą nutraukei arba jis nepavyko, gali registruotis dar kartą.",
+      "carFull": "Visos vietos su automobiliu šiai treniruotei jau užimtos. Gali registruotis kaip palydovas arba pasirinkti kitą datą."
     },
     "meta": {
       "home": {

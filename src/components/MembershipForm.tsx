@@ -6,6 +6,7 @@ import { CircleCheckBig, TriangleAlert } from 'lucide-react';
 import { useContent } from '@/components/ContentProvider';
 import LegalConsent from '@/components/LegalConsent';
 import PayMethodIcons from '@/components/PayMethodIcons';
+import Honeypot from '@/components/Honeypot';
 import { localizedHref } from '@/i18n/config';
 
 // Standalone "Kļūt par biedru" page form (replaces the old pop-up modal).
@@ -65,6 +66,7 @@ export default function MembershipForm() {
   const fee = Number(content?.members?.membershipFee ?? 0) || 0;
 
   const [form, setForm] = useState(emptyForm);
+  const [hp, setHp] = useState('');
   const [submitted, setSubmitted] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -88,6 +90,7 @@ export default function MembershipForm() {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           type: form.type,
+          locale,
           vards: form.vards,
           uzvards: form.uzvards,
           deklaretaAdrese: form.deklaretaAdrese,
@@ -103,6 +106,7 @@ export default function MembershipForm() {
           publicity: form.publicity,
           consent: form.consent,
           consentLegal: form.consentLegal,
+          hp,
         }),
       });
       const data = await res.json();
@@ -159,6 +163,7 @@ export default function MembershipForm() {
         ) : (
           <div className="glass-card rounded-2xl border border-white/10 bg-[#0a0a0f]/60 p-6 md:p-8">
             <form onSubmit={handleSubmit} className="space-y-6">
+              <Honeypot value={hp} onChange={setHp} />
               {/* Pieteikuma veids */}
               <fieldset>
                 <legend className="text-white font-semibold mb-3">{t.typeLegend ?? 'Pieteikuma veids'}</legend>

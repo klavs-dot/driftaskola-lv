@@ -665,7 +665,8 @@
       "programDrive": "Sõidud",
       "calLoading": "Kalendri laadimine",
       "paymentReturnTitle": "Aitäh! Kontrollime sinu makset.",
-      "paymentReturnText": "Kui makse õnnestus, saadame kviitungi ja QR-koodiga pileti mõne minuti jooksul avalduses märgitud e-posti aadressile — uuesti registreeruda ei ole vaja. Kui kiri ei saabu, kontrolli rämpsposti kausta või võta meiega ühendust. Kui katkestasid makse või see ebaõnnestus, võid uuesti registreeruda."
+      "paymentReturnText": "Kui makse õnnestus, saadame kviitungi ja QR-koodiga pileti mõne minuti jooksul avalduses märgitud e-posti aadressile — uuesti registreeruda ei ole vaja. Kui kiri ei saabu, kontrolli rämpsposti kausta või võta meiega ühendust. Kui katkestasid makse või see ebaõnnestus, võid uuesti registreeruda.",
+      "carFull": "Kõik autokohad sellel treeningul on täis. Saad registreeruda kaaslasena või valida muu kuupäeva."
     },
     "meta": {
       "home": {

@@ -181,3 +181,14 @@ export async function getOrCreateCreditNoteNumber(ref: InvoiceRef): Promise<stri
   }
   throw new Error('Neizdevās piešķirt kredītrēķina numuru.');
 }
+
+/** The stored invoice row for a number (its recipient snapshot is the accounting record). */
+export async function getInvoiceByNumber(number: string) {
+  const db = getDb();
+  const [row] = await db
+    .select()
+    .from(schema.invoices)
+    .where(eq(schema.invoices.number, number))
+    .limit(1);
+  return row ?? null;
+}

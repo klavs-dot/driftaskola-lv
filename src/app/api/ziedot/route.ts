@@ -6,10 +6,14 @@ import { isSebConfigured, createSebPayment } from '@/lib/seb';
 import {
   FIELD_LIMITS,
   FormInputError,
+  HONEYPOT_ERROR,
+  isHoneypotFilled,
   isSingleEmail,
   readFormBody,
   textField,
 } from '@/lib/formInput';
+import { paymentReturnUrl, requestLocale } from '@/lib/paymentReturn';
+import { DONATION_LIMIT, clientIp, consumeRateLimit, tooManyRequests } from '@/lib/rateLimit';
 
 /**
  * Donation flow. Creates a donation record + (when SEB is configured) a hosted
@@ -19,8 +23,6 @@ import {
 
 export const dynamic = 'force-dynamic';
 
-const SITE_URL = (process.env.SITE_URL || 'https://www.driftaskola.lv').replace(/\/$/, '');
-
 export async function POST(request: NextRequest) {
   if (!isDbConfigured()) {
     return NextResponse.json(
@@ -29,6 +31,9 @@ export async function POST(request: NextRequest) {
     );
   }
 
+  const retryAfter = consumeRateLimit(DONATION_LIMIT, clientIp(request));
+  if (retryAfter) return tooManyRequests(retryAfter, { ok: false });
+
   // Public endpoint: bounded body, typed fields and length limits.
   let body: Record<string, unknown>;
   let email: string;
@@ -36,6 +41,9 @@ export async function POST(request: NextRequest) {
   let messageInput: string;
   try {
     body = await readFormBody(request);
+    if (isHoneypotFilled(body)) {
+      return NextResponse.json({ ok: false, error: HONEYPOT_ERROR }, { status: 400 });
+    }
     email = textField(body.email, FIELD_LIMITS.email);
     donorNameInput = textField(body.donorName, FIELD_LIMITS.name);
     messageInput = textField(body.message, FIELD_LIMITS.message);
@@ -94,9 +102,9 @@ export async function POST(request: NextRequest) {
           reference: pay.id,
           amountCents: cents,
           email,
-          customerUrl: `${SITE_URL}/ziedot?status=return`,
+          customerUrl: paymentReturnUrl('/ziedot', requestLocale(body.locale)),
           customerIp,
-          locale: 'lv',
+          locale: requestLocale(body.locale),
         });
 
         await db

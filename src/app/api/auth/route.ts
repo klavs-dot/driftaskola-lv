@@ -8,6 +8,13 @@ import {
   setAdminSession,
 } from "@/lib/adminAccess";
 import { HttpInputError, readJson } from "@/lib/read-json";
+import {
+  ADMIN_LOGIN_LIMIT,
+  clientIp,
+  rateLimitRetryAfter,
+  recordRateLimitHit,
+  tooManyRequests,
+} from "@/lib/rateLimit";
 
 const headers = { "Cache-Control": "no-store" };
 
@@ -23,6 +30,10 @@ export async function POST(request: Request) {
     );
   }
 
+  const ip = clientIp(request);
+  const retryAfter = rateLimitRetryAfter(ADMIN_LOGIN_LIMIT, ip);
+  if (retryAfter) return tooManyRequests(retryAfter);
+
   try {
     const expectedBytes = Buffer.byteLength(JSON.stringify({ password: config.password }));
     const body = await readJson(request, Math.max(4096, expectedBytes));
@@ -35,6 +46,7 @@ export async function POST(request: Request) {
       throw new HttpInputError(400);
     }
     if (!matchesAdminPassword(body.password, config.password)) {
+      recordRateLimitHit(ADMIN_LOGIN_LIMIT, ip);
       return NextResponse.json(
         { error: "Nepareiza parole." },
         { status: 401, headers }

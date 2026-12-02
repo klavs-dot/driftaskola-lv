@@ -4,7 +4,8 @@ import { PDFDocument } from 'pdf-lib';
 import { getDb, isDbConfigured, schema } from '@/lib/db';
 import { isAdminAuthenticated } from '@/lib/adminAccess';
 import { generateInvoicePdf } from '@/lib/invoice/generateInvoice';
-import { getOrCreateInvoiceNumber } from '@/lib/invoice/numbering';
+import { getInvoiceByNumber, getOrCreateInvoiceNumber } from '@/lib/invoice/numbering';
+import { isAnonymizedMember } from '@/lib/members';
 import type { InvoiceData, InvoiceLineItem } from '@/lib/invoice/types';
 import content from '@/data/content.json';
 import { rigaDateISO, rigaDayStart, rigaNextDayStart } from '@/lib/rigaDate';
@@ -13,6 +14,10 @@ import { rigaDateISO, rigaDayStart, rigaNextDayStart } from '@/lib/rigaDate';
  * Admin: download ALL paid invoices/receipts in a calendar period as ONE merged
  * PDF, for submitting to accounting. Driven by the PAID payments in the range
  * (the actual money events); each payment's receipt is generated and merged.
+ *
+ * `basis` chooses which payment date the period applies to:
+ *   - `created` (default, the original behaviour) — when the payment was started;
+ *   - `paid` — when the payment was confirmed (`paidAt`).
  */
 
 const MEMBER_FEE_EUR =
@@ -83,12 +88,14 @@ async function receiptForMember(mem: Member, pay: Payment): Promise<Uint8Array> 
     amountCents: feeCents,
     paid: true,
   });
+  // Anonymised member: use the recipient recorded on the issued invoice.
+  const issued = isAnonymizedMember(mem) ? await getInvoiceByNumber(number) : null;
   const data: InvoiceData = {
     docType: 'receipt',
     number,
     dateISO: rigaDateISO(),
-    recipientName,
-    recipientEmail: mem.email || undefined,
+    recipientName: issued?.recipientName || recipientName,
+    recipientEmail: (issued ? issued.recipientEmail : mem.email) || undefined,
     items: [{ description: `Biedra nauda par ${year}. gadu`, qty: 1, unitPriceCents: feeCents, sumCents: feeCents }],
     totalCents: feeCents,
     paidNote: 'Apmaksāts',
@@ -131,6 +138,12 @@ export async function GET(request: NextRequest) {
   const sp = request.nextUrl.searchParams;
   const fromStr = sp.get('from');
   const toStr = sp.get('to');
+  const basisParam = sp.get('basis') ?? 'created';
+  if (basisParam !== 'created' && basisParam !== 'paid') {
+    return NextResponse.json({ error: 'Nederīgs atlases veids.' }, { status: 400 });
+  }
+  const basis = basisParam;
+  const dateColumn = basis === 'paid' ? schema.payments.paidAt : schema.payments.createdAt;
   // Period days are Riga calendar days (the server runs in UTC).
   const fromDate = fromStr ? rigaDayStart(fromStr) : new Date(0);
   const toExclusive = toStr ? rigaNextDayStart(toStr) : new Date(Date.now() + 1);
@@ -146,11 +159,11 @@ export async function GET(request: NextRequest) {
       .where(
         and(
           eq(schema.payments.status, 'paid'),
-          gte(schema.payments.createdAt, fromDate),
-          lt(schema.payments.createdAt, toExclusive)
+          gte(dateColumn, fromDate),
+          lt(dateColumn, toExclusive)
         )
       )
-      .orderBy(asc(schema.payments.createdAt));
+      .orderBy(asc(dateColumn), asc(schema.payments.createdAt));
 
     const merged = await PDFDocument.create();
     let count = 0;
@@ -183,7 +196,8 @@ export async function GET(request: NextRequest) {
     }
 
     const out = await merged.save();
-    const fname = `apmaksatie-rekini-${fromStr || 'sakums'}_${toStr || 'beigas'}.pdf`;
+    const basisLabel = basis === 'paid' ? 'pec-apmaksas' : 'pec-izveides';
+    const fname = `apmaksatie-rekini-${basisLabel}-${fromStr || 'sakums'}_${toStr || 'beigas'}.pdf`;
     return new NextResponse(Buffer.from(out), {
       status: 200,
       headers: {
@@ -191,6 +205,7 @@ export async function GET(request: NextRequest) {
         'Content-Disposition': `attachment; filename="${fname}"`,
         'Cache-Control': 'no-store',
         'X-Invoice-Count': String(count),
+        'X-Export-Basis': basis,
       },
     });
   } catch (err) {

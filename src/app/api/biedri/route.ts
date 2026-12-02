@@ -7,15 +7,16 @@ import content from '@/data/content.json';
 import {
   FIELD_LIMITS,
   FormInputError,
+  HONEYPOT_ERROR,
+  isHoneypotFilled,
   isSingleEmail,
   readFormBody,
   textField,
 } from '@/lib/formInput';
+import { paymentReturnUrl, requestLocale } from '@/lib/paymentReturn';
+import { MEMBERSHIP_LIMIT, clientIp, consumeRateLimit, tooManyRequests } from '@/lib/rateLimit';
 
 export const dynamic = 'force-dynamic';
-
-// Public origin used for the SEB (EveryPay) customer return URL.
-const SITE_URL = (process.env.SITE_URL || 'https://www.driftaskola.lv').replace(/\/$/, '');
 
 // Membership fee comes from content.json (source of truth). 0 = no online fee
 // yet → the application is just saved as `pending` (admin approves it later).
@@ -31,6 +32,9 @@ export async function POST(request: NextRequest) {
       { status: 503 }
     );
   }
+
+  const retryAfter = consumeRateLimit(MEMBERSHIP_LIMIT, clientIp(request));
+  if (retryAfter) return tooManyRequests(retryAfter, { ok: false });
 
   // Public endpoint: bounded body, typed fields and length limits.
   let body: Record<string, unknown>;
@@ -51,6 +55,9 @@ export async function POST(request: NextRequest) {
   >;
   try {
     body = await readFormBody(request);
+    if (isHoneypotFilled(body)) {
+      return NextResponse.json({ ok: false, error: HONEYPOT_ERROR }, { status: 400 });
+    }
     f = {
       vards: textField(body.vards, FIELD_LIMITS.name),
       uzvards: textField(body.uzvards, FIELD_LIMITS.name),
@@ -186,9 +193,9 @@ export async function POST(request: NextRequest) {
           reference: pay.id,
           amountCents,
           email,
-          customerUrl: `${SITE_URL}/biedri?status=return`,
+          customerUrl: paymentReturnUrl('/biedri', requestLocale(body.locale)),
           customerIp,
-          locale: 'lv',
+          locale: requestLocale(body.locale),
         });
 
         await db

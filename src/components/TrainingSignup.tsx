@@ -20,6 +20,7 @@ import {
 import { useContent } from '@/components/ContentProvider';
 import LegalConsent from '@/components/LegalConsent';
 import PayMethodIcons from '@/components/PayMethodIcons';
+import Honeypot from '@/components/Honeypot';
 import { format, localizedHref } from '@/i18n/config';
 
 interface TrainingDate {
@@ -30,6 +31,7 @@ interface TrainingDate {
   location?: string;
   capacity?: number;
   past?: boolean; // finished training — shown greyed-out, not clickable
+  full?: boolean; // all paid car places taken — companions can still sign up
 }
 
 interface TrainingConfig {
@@ -700,6 +702,7 @@ function CarForm({ ts, dateId }: { ts: TrainingConfig; dateId: string }) {
   const [agreeRules, setAgreeRules] = useState(false);
   const [agreeData, setAgreeData] = useState(false);
   const [agreeLegal, setAgreeLegal] = useState(false);
+  const [hp, setHp] = useState('');
   const [submitted, setSubmitted] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -725,6 +728,7 @@ function CarForm({ ts, dateId }: { ts: TrainingConfig; dateId: string }) {
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({
               type: 'car',
+              locale,
               driverName,
               carModel,
               email,
@@ -735,6 +739,7 @@ function CarForm({ ts, dateId }: { ts: TrainingConfig; dateId: string }) {
               agreeRules,
               agreeData,
               agreeLegal,
+              hp,
             }),
           });
           const data = await res.json();
@@ -756,6 +761,7 @@ function CarForm({ ts, dateId }: { ts: TrainingConfig; dateId: string }) {
       }}
       className="space-y-7"
     >
+      <Honeypot value={hp} onChange={setHp} />
       {/* Header card */}
       <div className="rounded-xl border border-white/10 bg-gradient-to-br from-orange-500/10 to-transparent p-5">
         <h3 className="text-xl font-bold text-white">{ts.withCar.title}</h3>
@@ -850,7 +856,7 @@ function CarForm({ ts, dateId }: { ts: TrainingConfig; dateId: string }) {
 }
 
 function VisitorForm({ ts, dateId }: { ts: TrainingConfig; dateId: string }) {
-  const { tr } = useTraining();
+  const { tr, locale } = useTraining();
   const [ownName, setOwnName] = useState('');
   const [companionOf, setCompanionOf] = useState('');
   const [email, setEmail] = useState('');
@@ -861,6 +867,7 @@ function VisitorForm({ ts, dateId }: { ts: TrainingConfig; dateId: string }) {
   const [agreeRules, setAgreeRules] = useState(false);
   const [agreeData, setAgreeData] = useState(false);
   const [agreeLegal, setAgreeLegal] = useState(false);
+  const [hp, setHp] = useState('');
   const [submitted, setSubmitted] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -885,6 +892,7 @@ function VisitorForm({ ts, dateId }: { ts: TrainingConfig; dateId: string }) {
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({
               type: 'visitor',
+              locale,
               companionOf,
               email,
               phone,
@@ -893,6 +901,7 @@ function VisitorForm({ ts, dateId }: { ts: TrainingConfig; dateId: string }) {
               agreeRules,
               agreeData,
               agreeLegal,
+              hp,
             }),
           });
           const data = await res.json();
@@ -914,6 +923,7 @@ function VisitorForm({ ts, dateId }: { ts: TrainingConfig; dateId: string }) {
       }}
       className="space-y-7"
     >
+      <Honeypot value={hp} onChange={setHp} />
       {/* Header card */}
       <div className="rounded-xl border border-white/10 bg-gradient-to-br from-cyan-400/10 to-transparent p-5">
         <h3 className="text-xl font-bold text-white">{ts.asVisitor.title}</h3>
@@ -1022,6 +1032,7 @@ export default function TrainingSignup() {
 
   const hasUpcoming = (dates || []).some((d) => !d.past);
   const selected = (dates || []).find((d) => d.id === dateId) || null;
+  const carFull = Boolean(selected?.full);
 
   // Back from the SEB checkout (?status=return; EveryPay also appends
   // payment_reference / order_reference). Clear the query so a refresh does
@@ -1146,19 +1157,37 @@ export default function TrainingSignup() {
               <button
                 type="button"
                 onClick={() => setMode('car')}
-                className="group glass-card rounded-2xl p-8 border border-white/10 bg-gradient-to-br from-orange-500/10 to-transparent text-left transition-all duration-300 hover:border-orange-500/40 hover:-translate-y-1"
+                disabled={carFull}
+                aria-describedby={carFull ? 'car-full-note' : undefined}
+                className={`group glass-card rounded-2xl p-8 border border-white/10 bg-gradient-to-br from-orange-500/10 to-transparent text-left transition-all duration-300 ${
+                  carFull ? 'cursor-not-allowed' : 'hover:border-orange-500/40 hover:-translate-y-1'
+                }`}
               >
-                <span className="inline-flex items-center justify-center w-14 h-14 rounded-xl bg-gradient-to-br from-orange-500/25 to-cyan-400/10 text-orange-500 mb-5 group-hover:scale-110 transition-transform">
+                {/* Only the option itself is dimmed when full — the note below stays readable. */}
+                <span
+                  className={`inline-flex items-center justify-center w-14 h-14 rounded-xl bg-gradient-to-br from-orange-500/25 to-cyan-400/10 text-orange-500 mb-5 transition-transform ${
+                    carFull ? 'opacity-50' : 'group-hover:scale-110'
+                  }`}
+                >
                   <Car className="w-7 h-7" />
                 </span>
-                <h2 className="text-2xl font-bold text-white mb-2">{tr.chooseCarTitle ?? 'Ar automašīnu'}</h2>
-                <p className="text-gray-400 text-sm leading-relaxed">
+                <h2 className={`text-2xl font-bold text-white mb-2 ${carFull ? 'opacity-50' : ''}`}>
+                  {tr.chooseCarTitle ?? 'Ar automašīnu'}
+                </h2>
+                <p className={`text-gray-400 text-sm leading-relaxed ${carFull ? 'opacity-50' : ''}`}>
                   {format(
                     tr.chooseCarText ??
                       'Drifta treniņš — automašīna + vadītājs. Biedram {member} €, citiem {nonMember} €.',
                     { member: ts.withCar.memberPrice, nonMember: ts.withCar.nonMemberPrice }
                   )}
                 </p>
+                {carFull && (
+                  <p id="car-full-note" className="mt-4 flex items-start gap-2 text-sm font-medium text-[#ff6b00]">
+                    <TriangleAlert className="w-4 h-4 flex-shrink-0 mt-0.5" />
+                    {tr.carFull ??
+                      'Visas vietas ar automašīnu šim treniņam ir aizņemtas. Vari pieteikties kā līdzbraucējs vai izvēlēties citu datumu.'}
+                  </p>
+                )}
               </button>
 
               <button

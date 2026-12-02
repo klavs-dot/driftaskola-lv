@@ -10,6 +10,7 @@ import {
   isSebCancelled,
 } from '@/lib/seb';
 import { issueDocumentsForPaidPayment } from '@/lib/invoice/issue';
+import { ANONYMIZED_MEMBER_NAME } from '@/lib/members';
 
 export const dynamic = 'force-dynamic';
 
@@ -88,12 +89,17 @@ async function handle(request: NextRequest): Promise<NextResponse> {
             .where(eq(registrations.id, transitioned.registrationId));
         }
         // Membership payment → approve the member so they appear in the public
-        // "Atbalsta biedri" list.
+        // "Atbalsta biedri" list (never an anonymised member).
         if (transitioned.memberId) {
           await db
             .update(members)
             .set({ status: 'supporter', updatedAt: now })
-            .where(eq(members.id, transitioned.memberId));
+            .where(
+              and(
+                eq(members.id, transitioned.memberId),
+                ne(members.fullName, ANONYMIZED_MEMBER_NAME)
+              )
+            );
         }
         // Donation → mark it paid (the receipt is e-mailed below).
         if (transitioned.donationId) {

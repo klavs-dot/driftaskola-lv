@@ -8,14 +8,18 @@ import { namesMatch, emailsMatch, phonesMatch } from '@/lib/members';
 import {
   FIELD_LIMITS,
   FormInputError,
+  HONEYPOT_ERROR,
   MAX_VISITORS,
+  isHoneypotFilled,
   isSingleEmail,
   isUuid,
   readFormBody,
   textField,
   textList,
 } from '@/lib/formInput';
-import { isTrainingUpcoming } from '@/lib/trainingEvents';
+import { isTrainingFull, isTrainingUpcoming, paidCarPlaces } from '@/lib/trainingEvents';
+import { paymentReturnUrl, requestLocale } from '@/lib/paymentReturn';
+import { SIGNUP_LIMIT, clientIp, consumeRateLimit, tooManyRequests } from '@/lib/rateLimit';
 import content from '@/data/content.json';
 
 export const dynamic = 'force-dynamic';
@@ -49,6 +53,9 @@ export async function POST(request: NextRequest) {
     );
   }
 
+  const retryAfter = consumeRateLimit(SIGNUP_LIMIT, clientIp(request));
+  if (retryAfter) return tooManyRequests(retryAfter, { ok: false });
+
   // Public endpoint: bounded body, typed fields and length limits.
   let type: 'car' | 'visitor';
   let email: string;
@@ -60,6 +67,9 @@ export async function POST(request: NextRequest) {
   let body: Record<string, unknown>;
   try {
     body = await readFormBody(request);
+    if (isHoneypotFilled(body)) {
+      return NextResponse.json({ ok: false, error: HONEYPOT_ERROR }, { status: 400 });
+    }
     if (body.type !== 'car' && body.type !== 'visitor') {
       return NextResponse.json({ ok: false, error: 'Nederīgs pieteikuma veids.' }, { status: 400 });
     }
@@ -109,6 +119,7 @@ export async function POST(request: NextRequest) {
   let driverName: string | null = null;
   let carModel: string | null = null;
   const isMember = body.isMember === true;
+  const locale = requestLocale(body.locale);
 
   if (type === 'car') {
     driverName = driverNameInput;
@@ -180,6 +191,24 @@ export async function POST(request: NextRequest) {
     }
     const eventId = ev.id;
     const eventLabel = ev.label;
+
+    // --- Capacity ------------------------------------------------------------
+    // Only PAID car registrations take a place. Pending sign-ups do not reserve
+    // one, so several people may pay for the last place at the same time; a
+    // completed payment is never rejected afterwards.
+    if (type === 'car' && ev.capacity) {
+      const taken = (await paidCarPlaces([eventId])).get(eventId) ?? 0;
+      if (isTrainingFull(ev.capacity, taken)) {
+        return NextResponse.json(
+          {
+            ok: false,
+            error:
+              'Visas vietas ar automašīnu šim treniņam jau ir aizņemtas. Vari pieteikties kā līdzbraucējs vai izvēlēties citu datumu.',
+          },
+          { status: 409 }
+        );
+      }
+    }
 
     // --- Member-price verification -----------------------------------------
     // If the "Esmu biedrs" box is ticked, the discounted price only applies
@@ -274,9 +303,9 @@ export async function POST(request: NextRequest) {
           reference: pay.id,
           amountCents: totalCents,
           email,
-          customerUrl: `${SITE_URL}/pieteikties-treninam?status=return`,
+          customerUrl: paymentReturnUrl('/pieteikties-treninam', locale),
           customerIp,
-          locale: 'lv',
+          locale,
         });
 
         await db

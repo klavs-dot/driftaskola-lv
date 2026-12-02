@@ -4,6 +4,7 @@ import { useState, useEffect } from 'react';
 import { Heart, CheckCircle2 } from 'lucide-react';
 import { useContent } from '@/components/ContentProvider';
 import PayMethodIcons from '@/components/PayMethodIcons';
+import Honeypot from '@/components/Honeypot';
 import { localizedHref } from '@/i18n/config';
 
 const D = {
@@ -39,6 +40,7 @@ export default function DonateForm() {
   const [email, setEmail] = useState('');
   const [name, setName] = useState('');
   const [message, setMessage] = useState('');
+  const [hp, setHp] = useState('');
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState('');
   const [thanks, setThanks] = useState(false);
@@ -74,9 +76,11 @@ export default function DonateForm() {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           amountCents: Math.round(amountNum * 100),
+          locale,
           email: email.trim(),
           donorName: name.trim(),
           message: message.trim(),
+          hp,
         }),
       });
       const data = await res.json().catch(() => ({}));
@@ -127,6 +131,7 @@ export default function DonateForm() {
             onSubmit={submit}
             className="glass-card border border-white/10 rounded-2xl p-6 md:p-8 bg-gradient-to-br from-white/5 to-transparent space-y-6"
           >
+            <Honeypot value={hp} onChange={setHp} />
             {/* Amount — free input on top (no default), quick-amount chips below */}
             <div>
               <label className="block text-sm font-semibold text-orange-400 mb-2">{t('amountLabel')}</label>

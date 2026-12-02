@@ -3,7 +3,8 @@ import { eq, desc } from 'drizzle-orm';
 import { getDb, isDbConfigured, schema } from '@/lib/db';
 import { isAdminAuthenticated } from '@/lib/adminAccess';
 import { generateInvoicePdf } from '@/lib/invoice/generateInvoice';
-import { getOrCreateInvoiceNumber } from '@/lib/invoice/numbering';
+import { getInvoiceByNumber, getOrCreateInvoiceNumber } from '@/lib/invoice/numbering';
+import { isAnonymizedMember } from '@/lib/members';
 import type { InvoiceData, InvoiceLineItem } from '@/lib/invoice/types';
 import content from '@/data/content.json';
 import { rigaDateISO } from '@/lib/rigaDate';
@@ -131,13 +132,16 @@ export async function POST(request: NextRequest) {
         amountCents: feeCents,
         paid: isPaid,
       });
+      // An anonymised member's documents keep the recipient recorded on the
+      // issued invoice (accounting record), not the erased member fields.
+      const issued = isAnonymizedMember(mem) ? await getInvoiceByNumber(number) : null;
 
       const data: InvoiceData = {
         docType,
         number,
         dateISO: rigaDateISO(),
-        recipientName,
-        recipientEmail: mem.email || undefined,
+        recipientName: issued?.recipientName || recipientName,
+        recipientEmail: (issued ? issued.recipientEmail : mem.email) || undefined,
         items: [
           {
             description: `Biedra nauda par ${year}. gadu`,

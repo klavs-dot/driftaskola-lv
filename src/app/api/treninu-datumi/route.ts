@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server';
 import { asc } from 'drizzle-orm';
 import { getDb, isDbConfigured, schema } from '@/lib/db';
-import { isTrainingUpcoming } from '@/lib/trainingEvents';
+import { isTrainingFull, isTrainingUpcoming, paidCarPlaces } from '@/lib/trainingEvents';
 
 /**
  * PUBLIC: upcoming training dates for the signup form.
@@ -25,12 +25,16 @@ export async function GET() {
       .orderBy(asc(schema.trainingEvents.eventDate), asc(schema.trainingEvents.createdAt));
 
     const now = new Date();
+    const published = rows.filter((e) => e.published);
+    // Paid car places — pending sign-ups do not reserve a place.
+    const taken = await paidCarPlaces(
+      published.filter((e) => e.capacity && isTrainingUpcoming(e, now)).map((e) => e.id)
+    );
     // Published events, both upcoming and already-finished — the calendar in
     // the signup form shows past trainings greyed-out (not clickable) and
     // upcoming ones orange/clickable. Only upcoming ones can be registered
     // for (the signup API re-validates independently).
-    const dates = rows
-      .filter((e) => e.published)
+    const dates = published
       .map((e) => ({
         id: e.id,
         label: e.label,
@@ -39,6 +43,8 @@ export async function GET() {
         location: e.location || undefined,
         capacity: e.capacity || undefined,
         past: !isTrainingUpcoming(e, now) || undefined,
+        // No more car places (companions can still sign up).
+        full: isTrainingFull(e.capacity, taken.get(e.id) ?? 0) || undefined,
       }));
 
     return NextResponse.json(

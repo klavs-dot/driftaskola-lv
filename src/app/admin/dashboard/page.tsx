@@ -263,7 +263,7 @@ function MemberRow({
   const inp =
     'w-full mt-1 px-2 py-1.5 bg-white/5 border border-white/10 rounded text-white text-sm focus:outline-none focus:border-orange-500/60';
 
-  const post = async (payload: any, okMsg: string) => {
+  const post = async (payload: any, okMsg: string | ((json: any) => string)) => {
     setBusy(true);
     try {
       const res = await fetch('/api/admin/member', {
@@ -273,7 +273,7 @@ function MemberRow({
       });
       const json = await res.json().catch(() => ({}));
       if (res.ok && json.ok) {
-        onToast(okMsg, 'success');
+        onToast(typeof okMsg === 'function' ? okMsg(json) : okMsg, 'success');
         onReload();
       } else {
         onToast(json.error || 'Darbība neizdevās', 'error');
@@ -384,8 +384,18 @@ function MemberRow({
     );
 
   const del = () => {
-    if (confirm('Dzēst šo biedru? Šī darbība ir neatgriezeniska.')) {
-      post({ action: 'delete' }, 'Dzēsts');
+    if (
+      confirm(
+        'Dzēst šī biedra personas datus?\n\n' +
+          'Ja biedram ir rēķini vai maksājumi, tie paliek grāmatvedībai, bet vārds, kontakti, personas kods un adreses tiek anonimizēti. ' +
+          'Ja to nav, ieraksts tiek dzēsts pilnībā. Darbība ir neatgriezeniska.'
+      )
+    ) {
+      post({ action: 'delete' }, (json) =>
+        json.result === 'anonymized'
+          ? 'Personas dati anonimizēti; rēķini saglabāti'
+          : 'Biedrs dzēsts'
+      );
     }
   };
 
@@ -515,7 +525,7 @@ function MemberRow({
                 disabled={busy}
                 className="px-3 py-1.5 text-sm rounded-lg bg-red-600/80 hover:bg-red-600 text-white font-medium disabled:opacity-50"
               >
-                Dzēst
+                Dzēst datus
               </button>
             </div>
           </td>
@@ -1357,6 +1367,7 @@ function MaksajumiView({
 }) {
   const [exportFrom, setExportFrom] = useState('');
   const [exportTo, setExportTo] = useState('');
+  const [exportBasis, setExportBasis] = useState<'created' | 'paid'>('created');
   const [exporting, setExporting] = useState(false);
 
   const doExport = async () => {
@@ -1365,6 +1376,7 @@ function MaksajumiView({
       const params = new URLSearchParams();
       if (exportFrom) params.set('from', exportFrom);
       if (exportTo) params.set('to', exportTo);
+      params.set('basis', exportBasis);
       const res = await fetch(`/api/admin/invoices-export?${params.toString()}`, { cache: 'no-store' });
       if (!res.ok) {
         const j = await res.json().catch(() => ({}));
@@ -1440,6 +1452,7 @@ function MaksajumiView({
         </div>
         <p className="text-white/40 text-sm mb-3">
           Lejupielādē visus apmaksātos rēķinus/kvītis par izvēlēto periodu kā vienu PDF (iesniegšanai grāmatvedībai).
+          Periodu var attiecināt uz maksājuma izveides vai apmaksas datumu (Rīgas laikā).
         </p>
         <div className="flex flex-wrap items-end gap-3">
           <label className="block">
@@ -1459,6 +1472,17 @@ function MaksajumiView({
               onChange={(e) => setExportTo(e.target.value)}
               className="block mt-1 px-2 py-1.5 bg-white/5 border border-white/10 rounded text-white text-sm focus:outline-none focus:border-orange-500/60 [color-scheme:dark]"
             />
+          </label>
+          <label className="block">
+            <span className="text-white/50 text-xs">Periods pēc</span>
+            <select
+              value={exportBasis}
+              onChange={(e) => setExportBasis(e.target.value === 'paid' ? 'paid' : 'created')}
+              className="block mt-1 px-2 py-1.5 bg-white/5 border border-white/10 rounded text-white text-sm focus:outline-none focus:border-orange-500/60 [color-scheme:dark]"
+            >
+              <option value="created">maksājuma izveides datuma</option>
+              <option value="paid">apmaksas datuma</option>
+            </select>
           </label>
           <button
             onClick={doExport}

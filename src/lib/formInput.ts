@@ -85,3 +85,14 @@ const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 export function isUuid(value: unknown): value is string {
   return typeof value === 'string' && UUID.test(value);
 }
+
+/**
+ * Honeypot: the public forms render a hidden `hp` text field that people never
+ * see or fill in. Automated form fillers usually do, and such a request is
+ * refused before anything is stored.
+ */
+export function isHoneypotFilled(body: Record<string, unknown>): boolean {
+  return typeof body.hp === 'string' && body.hp.trim().length > 0;
+}
+
+export const HONEYPOT_ERROR = 'Pieprasījumu neizdevās apstrādāt. Pārlādē lapu un mēģini vēlreiz.';

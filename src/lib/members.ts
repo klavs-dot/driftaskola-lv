@@ -87,3 +87,22 @@ export function memberDisplayName(m: {
   if (!name) return '';
   return m.publicityMode === 'publicet' ? name : censorName(name);
 }
+
+/**
+ * Anonymised member (personal data erased, accounting records kept).
+ * Admin "delete" anonymises a member who has payments or invoices, because
+ * issued invoices/receipts must be retained for accounting. The marker name is
+ * what the admin list shows; detection also requires the identifiers to be gone.
+ */
+export const ANONYMIZED_MEMBER_NAME = 'Anonimizēts biedrs';
+
+export function isAnonymizedMember(m: {
+  fullName?: string | null;
+  email?: string | null;
+  personalCode?: string | null;
+  repPersonalCode?: string | null;
+}): boolean {
+  return (
+    m.fullName === ANONYMIZED_MEMBER_NAME && !m.email && !m.personalCode && !m.repPersonalCode
+  );
+}

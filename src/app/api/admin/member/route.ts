@@ -2,17 +2,22 @@ import { NextRequest, NextResponse } from 'next/server';
 import { eq } from 'drizzle-orm';
 import { getDb, isDbConfigured, schema } from '@/lib/db';
 import { isAdminAuthenticated } from '@/lib/adminAccess';
+import { ANONYMIZED_MEMBER_NAME } from '@/lib/members';
+import { rigaDateISO } from '@/lib/rigaDate';
 
 /**
- * LOCAL-ONLY admin mutations on a member (biedrs).
- *
- * Same guard pattern as the other admin routes: never runs on Vercel (403),
- * Authenticated administrator actions:
+ * Admin mutations on a member (biedrs). Requires a signed administrator
+ * session (same guard as the other admin routes). Actions:
  *   - setStatus → pending | active | supporter | rejected
  *               (status 'supporter'/'active' makes the member appear in the
  *                public "Atbalsta biedri" list)
  *   - update    → edit member fields (only provided string fields change)
- *   - delete    → remove the member (and its payment/invoice rows)
+ *   - delete    → without payments or invoices: remove the member row.
+ *                 With them: anonymise the member instead. Issued invoices and
+ *                 payments are accounting records and stay untouched (their
+ *                 recipient snapshot is kept for the legally required period);
+ *                 every personal field on the member row is erased and the
+ *                 member leaves the public list and member-price matching.
  */
 
 
@@ -102,10 +107,43 @@ export async function POST(request: NextRequest) {
         })
         .where(eq(schema.members.id, id));
     } else if (action === 'delete') {
-      // Remove dependents first (no ON DELETE cascade on these FKs).
-      await db.delete(schema.invoices).where(eq(schema.invoices.memberId, id));
-      await db.delete(schema.payments).where(eq(schema.payments.memberId, id));
-      await db.delete(schema.members).where(eq(schema.members.id, id));
+      const [invoice] = await db
+        .select({ id: schema.invoices.id })
+        .from(schema.invoices)
+        .where(eq(schema.invoices.memberId, id))
+        .limit(1);
+      const [payment] = await db
+        .select({ id: schema.payments.id })
+        .from(schema.payments)
+        .where(eq(schema.payments.memberId, id))
+        .limit(1);
+
+      if (!invoice && !payment) {
+        await db.delete(schema.members).where(eq(schema.members.id, id));
+        return NextResponse.json({ ok: true, result: 'deleted' });
+      }
+
+      await db
+        .update(schema.members)
+        .set({
+          fullName: ANONYMIZED_MEMBER_NAME,
+          email: null,
+          phone: null,
+          personalCode: null,
+          declaredAddress: null,
+          orgName: null,
+          regNumber: null,
+          legalAddress: null,
+          repName: null,
+          repPersonalCode: null,
+          notes: `Personas dati anonimizēti ${rigaDateISO(now)}. Rēķini un maksājumi saglabāti grāmatvedībai.`,
+          status: 'rejected',
+          publicityConsent: false,
+          publicityMode: 'cenzet',
+          updatedAt: now,
+        })
+        .where(eq(schema.members.id, id));
+      return NextResponse.json({ ok: true, result: 'anonymized' });
     } else {
       return NextResponse.json({ error: 'Nezināma darbība.' }, { status: 400 });
     }
