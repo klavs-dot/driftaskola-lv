@@ -23,6 +23,12 @@ Atver `http://localhost:3000`. Komanda `npm start` palaiž standalone būvi un i
 
 Slepenās vērtības glabā izvietošanas vides krātuvē. Lokālai izstrādei izmanto ignorētu `.env.local` failu. Kopīgajos pierakstos un Git ievieto tikai mainīgo nosaukumus.
 
+## Maksājumi un dokumenti
+
+- SEB atzvans `/api/seb-webhook` ir idempotents. Saistīto pieteikumu, biedru vai ziedojumu maina un kvīti sūta tikai pirmā maksājuma pāreja uz `paid`. Vēlāki atzvani apmaksātu maksājumu nemaina, un nezināmām atsaucēm EveryPay netiek vaicāts.
+- Rēķinu numuri `DDMMGG-N`, dokumentu datumi un grāmatvedības eksporta periods izmanto Rīgas kalendāra dienu arī tad, ja serveris darbojas UTC laikā.
+- Publiskās formas pieņem JSON līdz 32 KB. Lauku garuma ierobežojumi un līdzbraucēju skaits, ne vairāk kā 30, ir norādīti [ievades robežās](../src/lib/formInput.ts).
+
 ## Vietnes saturs
 
 Latviešu saturs ir `src/data/content.json`. Pārējās valodas izmanto savus JSON katalogus. Vercel piegādā būvē iekļautos katalogus, un to izmaiņas publicē ar jaunu būvi. Administrācijas darbības, kas izmanto Postgres, turpina izmantot esošo datubāzi.
