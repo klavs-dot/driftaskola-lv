@@ -1,0 +1,1018 @@
+{
+  "hero": {
+    "heading": "Driftas. Tobulėjimas. Galimybės.",
+    "subheading": "Saugi ir įtrauki aplinka, kurioje galima išmokti drifto, technikos ir judesio nepriklausomai nuo amžiaus ar galimybių.",
+    "description": "Asociacija «Iespēju Sabiedrība» plėtoja driftą, aktyvų poilsį ir motorų sportą vaikams, jaunimui, suaugusiesiems ir žmonėms su negalia. Mes organizuojame užsiėmimus su „Wolftrike“ drifto kartingais, drifto simuliatoriais ir tikrais automobiliais saugioje, uždaroje aplinkoje, kad susidomėjimas greičiu ir technika virstų įgūdžiais, disciplina ir pasitikėjimu savimi.",
+    "ctaPrimary": "Sužinok daugiau",
+    "ctaSecondary": "Susisiek su mumis"
+  },
+  "programs": {
+    "sectionTitle": "Visuomenei naudingos veiklos",
+    "subtitle": "Saugios, įtraukios ir mokomosios veiklos — nuo pirmojo prisilietimo prie drifto iki techninių įgūdžių.",
+    "items": [
+      {
+        "title": "Nemokamos treniruotės su „Wolftrike“ drifto kartingais",
+        "image": "/programmas-kartingi.jpg",
+        "paragraphs": [
+          "Bendradarbiaudama su „Wolftrike“ ir „Drift Arena“, asociacija organizuoja nemokamas treniruotes ir įtraukius renginius su specialiai pritaikytais drifto kartingais.",
+          "Veiklos skirtos vaikams, jaunimui, suaugusiesiems ir žmonėms vežimėliuose, suteikiant galimybę saugioje aplinkoje išmokti šoninio slydimo pagrindų, lavinti reakciją, koordinaciją ir pasitikėjimą savo gebėjimais."
+        ],
+        "audience": [
+          "children",
+          "youth",
+          "adults",
+          "wheelchair"
+        ]
+      },
+      {
+        "title": "Drifto treniruotės su tikru automobiliu Kurše",
+        "image": "/programmas-drifts.jpg",
+        "paragraphs": [
+          "Asociacija organizuoja drifto treniruotes su tikrais automobiliais uždaroje ir saugioje aplinkoje Kurše, laikydamasi autosporto saugumo principų ir taisyklių.",
+          "Šių treniruočių tikslas — suteikti galimybę išmokti valdyti šoninį slydimą, trajektoriją, greičio pojūtį ir atsakingą vairavimą legalioje aplinkoje, nukreipiant susidomėjimą greičiu nuo gatvių į saugią treniruočių aikštelę."
+        ],
+        "audience": [
+          "children",
+          "youth",
+          "adults",
+          "wheelchair"
+        ]
+      },
+      {
+        "title": "Drifto simuliatorius tikro automobilio pagrindu",
+        "image": "/programmas-simulators.jpg",
+        "paragraphs": [
+          "Asociacija siūlo mokomuosius užsiėmimus su drifto simuliatoriumi, sukurtu tikro automobilio pagrindu.",
+          "Simuliatorius leidžia vaikams ir jaunimui saugiai išmokti pirmuosius drifto žingsnius, lavinti reakciją, susikaupimą, vairo ir pedalų valdymą, tuo pačiu parodant, kad vaizdo žaidimai ir simuliatoriai taip pat gali būti sveikas ir naudingas įgūdžių lavinimo būdas."
+        ],
+        "audience": [
+          "children",
+          "youth",
+          "adults",
+          "wheelchair"
+        ]
+      },
+      {
+        "title": "Mechanikos užsiėmimai vaikams ir jaunimui",
+        "image": "/programmas-mehanika.jpg",
+        "paragraphs": [
+          "Asociacija organizuoja mokomuosius mechanikos užsiėmimus, kuriuose vaikai ir jaunimas gali susipažinti su automobilio, variklio, stabdžių, pakabos ir kitų techninių sistemų veikimu.",
+          "Šie užsiėmimai lavina praktinį mąstymą, kantrybę ir susidomėjimą technika, mechanika, inžinerija bei autosportu, padedant suprasti ne tik tai, kaip vairuoti, bet ir tai, kas vyksta po kėbulu."
+        ],
+        "audience": [
+          "children",
+          "youth",
+          "adults",
+          "wheelchair"
+        ]
+      }
+    ]
+  },
+  "parBiedribu": {
+    "sectionTitle": "Apie asociaciją",
+    "intro": "Asociacija «Iespēju Sabiedrība» įkurta siekiant plėtoti, remti ir populiarinti aktyvų poilsį, sportą ir motorų sportą kaip prieinamą, mokomąją ir įtraukią aplinką įvairioms visuomenės grupėms.",
+    "cards": [
+      {
+        "title": "Driftas visoms amžiaus grupėms",
+        "text": "Mūsų pagrindinis prioritetas — populiarinti driftą visoms amžiaus grupėms, ypač pradedant nuo vaikų ir jaunimo. Mes norime parodyti, kad driftas yra ne tik autosporto disciplina, bet ir būdas lavinti koordinaciją, reakciją, erdvinį mąstymą, discipliną ir technikos supratimą."
+      },
+      {
+        "title": "Šoninio slydimo pagrindai jau nuo vaikystės",
+        "text": "Bendradarbiaudama su „Wolftrike“ ir „Drift Arena“, asociacija plėtoja užsiėmimus su specialiais drifto kartingais, kad vaikai jau nuo pirmos klasės amžiaus saugioje ir kontroliuojamoje aplinkoje galėtų išmokti šoninio slydimo pagrindinius principus. Tokie užsiėmimai padeda vaikams suprasti judesį, pusiausvyrą, trajektoriją, greičio valdymą ir atsakingą elgesį prie vairo, tuo pačiu lavinant susikaupimą, savidiscipliną ir pasitikėjimą savo gebėjimais."
+      },
+      {
+        "title": "Sveikas vaizdo žaidimų ir simuliatorių naudojimas",
+        "text": "Asociacijos veikloje svarbų vaidmenį atlieka ir sveikas bei tikslingas vaizdo žaidimų ir simuliatorių naudojimas. Mes tikime, kad vaikai ir jaunimas, naudodami simuliatorius, gali įgyti praktinių įgūdžių, kurie vėliau padeda suprasti vairavimo pagrindus, saugumą, judesį ir technikos veikimą realioje aplinkoje."
+      },
+      {
+        "title": "Saugios drifto treniruotės Kurše",
+        "text": "Vienas iš svarbių asociacijos tikslų — organizuoti drifto treniruotes Kuršo regione su automobiliais saugioje, kontroliuojamoje ir uždaroje aplinkoje, laikantis visų Latvijos automobilių federacijos Drifto komisijos taisyklių. Iki asociacijos įkūrimo Kuršo regione tokios galimybės buvo labai ribotos arba praktiškai neprieinamos, todėl asociacija nori sukurti legalią ir tvarkingą aplinką, kurioje jaunimas ir autosporto entuziastai gali atsakingai treniruotis."
+      },
+      {
+        "title": "Nuo gatvių į saugią aplinką",
+        "text": "Toks požiūris padeda nukreipti susidomėjimą greičiu, automobiliais ir šoniniu slydimu nuo gatvių į tam skirtą vietą. Užuot rizikavę eisme, jaunimui ir norintiems suteikiama galimybė mokytis saugiai, prižiūrimiems patyrusių žmonių ir laikantis aiškių taisyklių. Tai skatina atsakingesnį požiūrį į vairavimą, mažina norą reikštis bendro naudojimo keliuose ir padeda formuoti sveikesnę autosporto kultūrą regione."
+      },
+      {
+        "title": "Įtrauki visuomenė",
+        "text": "Savo veiklose mes ypač galvojame ir apie vaikus, jaunimą ir žmones su negalia, įskaitant žmones su judėjimo, regėjimo ar klausos sutrikimais. Sportas, judesys ir technika gali būti ne tik įtraukianti laisvalaikio veikla, bet ir būdas lavinti savivertę, drąsą, bendradarbiavimą ir susidomėjimą techniniu mąstymu."
+      },
+      {
+        "title": "Prieinamumas kiekvienam",
+        "text": "Asociacijos veiklos pagrindas — idėja apie įtraukią visuomenę, kurioje kiekvienas turi galimybę dalyvauti, išbandyti naujas veiklas ir jaustis priklausančiu. Mes norime skatinti tokių veiklų, infrastruktūros ir technikos prieinamumą, kuris suteikia galimybę į sportą ir aktyvų poilsį įsitraukti ir tiems žmonėms, kuriems kasdienybėje tokios galimybės dažnai būna ribotos."
+      },
+      {
+        "title": "Technika, judesys ir sveikas gyvenimo būdas",
+        "text": "Ypatingą dėmesį skiriame motorų sporto ir techninių veiklų populiarinimui saugioje ir kontroliuojamoje aplinkoje. Per praktinius užsiėmimus, mokymus, drifto simuliatorius, specialius drifto kartingus, automobilių treniruotes ir kitas patirties veiklas mes skatiname susidomėjimą technikos ir medžiagų sandara, judesiu, saugumu bei sveiku gyvenimo būdu."
+      },
+      {
+        "title": "Mūsų tikslas",
+        "text": "Mūsų tikslas — sukurti aplinką, kurioje driftas, sportas, technika ir aktyvus poilsis taptų prieinami platesnei visuomenei nepriklausomai nuo amžiaus, patirties ar fizinių galimybių."
+      }
+    ],
+    "founder": {
+      "label": "Steigėjas ir idėjos autorius",
+      "name": "Klāvs Ašmanis",
+      "imagePlaceholder": "Klāvs Ašmanis nuotrauka",
+      "image": "/about-klavs.jpg",
+      "paragraphs": [
+        "Asociacijos «Iespēju Sabiedrība» steigėjas ir idėjos autorius yra Klāvs Ašmanis.",
+        "Klāvs yra Liepājos verslininkas, autosporto entuziastas ir žmogus, kuris ilgą laiką dirbo prie idėjos sukurti aplinką, kurioje driftas, judesys ir technika būtų prieinami ne tik profesionaliems sportininkams, bet ir vaikams, jaunimui bei žmonėms, kuriems iki šiol tokios galimybės buvo ribotos.",
+        "Klāvs taip pat yra „Wolftrike“ drifto kartingų gamintojas. Dirbdamas prie šio produkto plėtros, jis greitai suprato, kad drifto kartingai gali būti tinkami ne tik pramogai ir treniruotėms, bet ir žmonėms vežimėliuose. Šiandien „Drift Arena“ patirtis išsivystė taip toli, kad žmonės vežimėliuose gali visavertiškai dalyvauti važiavimuose kartu su kitais dalyviais, nesijausdami atskirti ar riboti.",
+        "Klāvs vizija — plėtoti šią galimybę dar toliau su asociacijos pagalba, pradedant nuo pirmųjų šoninio slydimo užsiėmimų vaikams ir žmonėms su įvairiais gebėjimais iki pat realios autosporto aplinkos. Pasaulyje jau yra pavyzdžių, kur žmonės su labai sunkiais fiziniais apribojimais, įskaitant vairuotojus be rankų, gali dalyvauti autosporte, jei sukuriama tinkama technika, saugi aplinka ir teisinga paramos sistema.",
+        "Būtent todėl «Iespēju Sabiedrība» yra ne tik asociacija apie driftą ar motorų sportą. Tai iniciatyva apie galimybes, drąsą ir įtrauktį. Apie įsitikinimą, kad judesys, technika ir adrenalinas gali būti prieinami daug platesniam žmonių ratui, jei yra žmonių, pasirengusių pritaikyti aplinką, mąstyti plačiau ir patikėti, kad „neįmanoma“ dažnai reiškia tik tai, kad sprendimas dar nerastas.",
+        "Klāvs šiame kelyje nėra vienas. Kartu su juo yra bendradarbiavimo partneriai, asociacija „Latvia Drift“, įmonių „Wolftrike“ ir „Drift Arena“ komandos, taip pat draugai ir bendraminčiai, kurie tiki, kad autosportas gali būti prieinamas, saugus ir įkvepiantis daug platesnei visuomenės daliai."
+      ]
+    }
+  },
+  "members": {
+    "sectionTitle": "Komanda ir nariai",
+    "intro": "Asociaciją «Iespēju Sabiedrība» sudaro valdybos narys, balso teisę turintys nariai ir paramos nariai. Asociacijos veikla organizuojama pagal jos įstatuose nustatytus tikslus ir uždavinius.",
+    "board": {
+      "title": "Valdybos narys",
+      "member": {
+        "name": "Klāvs Ašmanis",
+        "role": "Valdybos narys",
+        "description": "Asociacijos steigėjas ir idėjos autorius. Atsakingas už asociacijos strateginę kryptį, projektų plėtrą ir bendradarbiavimą su partneriais.",
+        "photo": "/biedri-klavs.jpg"
+      }
+    },
+    "voting": {
+      "title": "Balso teisę turintys nariai",
+      "members": [
+        {
+          "name": "Klāvs Ašmanis",
+          "role": "Vaidmuo: steigėjas, projektų plėtra ir autosporto kryptis.",
+          "photo": "/biedri-klavs.jpg"
+        },
+        {
+          "name": "Kristaps Andrejevs",
+          "role": "Vaidmuo: asociacijos narys, projektų ir veiklų parama.",
+          "photo": "/biedri-kristaps.jpg"
+        },
+        {
+          "name": "Roberts Trumars",
+          "role": "Vaidmuo: asociacijos narys, techninių ir organizacinių veiklų parama.",
+          "photo": "/biedri-roberts.jpg"
+        },
+        {
+          "name": "Margarita Henzele",
+          "role": "Vaidmuo: asociacijos narė, administracinių ir organizacinių procesų parama.",
+          "photo": "/biedri-margarita.jpg"
+        }
+      ]
+    },
+    "supporters": {
+      "title": "Paramos nariai",
+      "note": "Paramos narių sąrašas bus papildytas."
+    },
+    "membershipFee": 10,
+    "countLabel": "Kartu jau esame {count} nariai",
+    "ctaLabel": "Tapti nariu",
+    "moreLabel": "Sužinoti daugiau"
+  },
+  "musuDraugi": {
+    "sectionTitle": "Mūsų draugai",
+    "intro": "Asociacijos «Iespēju Sabiedrība» veiklą padeda įgyvendinti bendradarbiavimo partneriai, rėmėjai ir bendraminčiai, kurie tiki mūsų tikslais ir padeda kurti saugią, įtraukią ir mokomąją aplinką.",
+    "partners": [
+      {
+        "name": "Wolftrike",
+        "logo": "/wolftrike-logo-white.png",
+        "url": "https://www.wolftrike.eu",
+        "dark": true
+      },
+      {
+        "name": "Drift Arena",
+        "logo": "/drift-arena-logo.png",
+        "url": "https://www.driftarena.com"
+      },
+      {
+        "name": "Latvia Drift",
+        "logo": "/drift-latvia-logo.png",
+        "url": "https://www.driftlatvia.com"
+      },
+      {
+        "name": "Latvijas Automobiļu Federācija (LAF)",
+        "logo": "/laf-logo.png",
+        "url": "https://laf.lv/sports/drifta-un-dragreisa-komisija/"
+      },
+      {
+        "name": "Liepājas Ras",
+        "logo": "/liepajas-ras-logo.png",
+        "url": "https://liepajasras.lv/"
+      }
+    ]
+  },
+  "about": {
+    "sectionTitle": "Apie asociaciją «Iespēju Sabiedrība»",
+    "whoWeAre": {
+      "title": "Kas mes esame",
+      "text1": "Mes esame asociacija, skirta aktyvaus poilsio, sporto ir techninio mąstymo populiarinimui. Mūsų tikslas — skatinti jaunimo įsitraukimą ir asmeninį augimą autosporto ir drifto srityje. Per inovatyvias mokymo programas ir praktiką su realiais simuliatoriais mes atveriame duris į pasaulį, kuriame paprasti pradiniai principai derinami su aukštu techniniu meistriškumu.",
+      "text2": "Asociacijos veiklą energinga komanda organizuoja ir įgyvendina visus mūsų projektus, užtikrindama saugią, vertingą ir įkvepiančią aplinką kiekvienam dalyviui. Mes tikime, kad autosportas gali keisti gyvenimus ir formuoti ateities lyderius."
+    },
+    "whyCreated": {
+      "title": "Kodėl mes buvome įkurti",
+      "text": "Asociacija «Iespēju Sabiedrība» buvo įkurta su aiškiu tikslu — suteikti vaikams, jaunimui ir žmonėms su negalia galimybę patirti autosporto pasaulį lygiomis teisėmis. Mes tikime, kad talentas ir grožis nepriklauso nuo amžiaus ar fizinių galimybių.",
+      "audienceTitle": "Kam mes dirbame:",
+      "audiences": [
+        "Vaikams nuo 1 klasės",
+        "Jaunimui ir jauniems suaugusiesiems",
+        "Žmonėms vežimėliuose ir su negalia",
+        "Visiems besidomintiems, kurie ieško naujų iššūkių"
+      ]
+    },
+    "whatWeGive": {
+      "title": "Ką mes norime duoti",
+      "text": "Driftas ir autosportas — tai ne vien apie vairavimą. Tai apie tobulėjimą, savęs atradimą ir galimybių įgijimą. Mes stengiamės duoti savo dalyviams:",
+      "items": [
+        {
+          "bold": "Pasitikėjimą savimi",
+          "text": "— kiekvienas dalyvis yra vertingas ir gebantis"
+        },
+        {
+          "bold": "Discipliną ir atsakomybę",
+          "text": "— esminius ir būtinus elgesio įgūdžius"
+        },
+        {
+          "bold": "Koordinaciją ir įgūdžius",
+          "text": "— realius, reikšmingus techninius gebėjimus"
+        },
+        {
+          "bold": "Džiaugsmą ir motyvaciją",
+          "text": "— tai, kas suteikia gyvenimui prasmę"
+        }
+      ]
+    },
+    "whyDrift": {
+      "title": "Kodėl driftas",
+      "text1": "Driftas ir autosporto simuliacijos yra ne tik patrauklus iššūkis — tai tikslinis instrumentas asmeniniam ir intelektualiniam augimui. Simuliatorius užtikrina saugią, kontroliuojamą aplinką, kurioje kiekvienas gali mokytis be rizikos, eksperimentuoti be baimės ir tobulėti su kiekviena sesija.",
+      "text2": "Per techninius reikalavimus, strateginius sprendimų priėmimo įgūdžius ir disciplinuotus pratimus driftas tampa gyvenimo mokykla. Jis išmoko darnos tarp proto, kūno ir įrangos — principų, kurie perkeliami į bet kurią gyvenimo sritį."
+    }
+  },
+  "mission": {
+    "sectionTitle": "Mūsų misija, vizija ir vertybės",
+    "mission": {
+      "title": "Misija",
+      "text": "Suteikti kiekvienam — nepriklausomai nuo amžiaus, fizinių gebėjimų ar patirties — galimybę pažinti autosporto pasaulį, išmokti drifto įgūdžių ir tobulėti saugioje, motyvuojančioje ir mokomojoje aplinkoje."
+    },
+    "vision": {
+      "title": "Vizija",
+      "text": "Tapti pirmaujančia įtraukia autosporto švietimo platforma Latvijoje, kur driftas yra instrumentas jaunimo tobulėjimui, motyvacijai ir socialinei integracijai."
+    },
+    "values": {
+      "title": "Vertybės",
+      "text": "Principai, kurie vienija mūsų bendruomenę ir vadovauja mūsų sprendimams:",
+      "items": [
+        "Galimybės",
+        "Įtrauktis",
+        "Saugumas",
+        "Tobulėjimas",
+        "Motyvacija",
+        "Techninis švietimas",
+        "Judesys ir sveikas gyvenimo būdas"
+      ]
+    },
+    "bottomText": "Mūsų asociacija sukurta tvirtų vertybių pagrindu, kuriomis gyvename kiekvieną dieną. Kiekvienas dalyvis yra svarbus, ir mes prisiimame pareigą užtikrinti saugią, įtraukią ir motyvuojančią aplinką augimui ir tobulėjimui."
+  },
+  "activities": {
+    "sectionTitle": "Ką mes darome",
+    "items": [
+      {
+        "title": "Drifto mokymai vaikams ir jaunimui",
+        "description": "Mokome drifto suprantamai, įtraukiančiai ir saugiai. Vaikai gali pradėti mokytis drifto pagrindų jau nuo 1 klasės amžiaus tarpsnio — žingsnis po žingsnio, su individualiu požiūriu ir profesionaliu vadovavimu."
+      },
+      {
+        "title": "Drifto triratukai — pirmieji žingsniai",
+        "description": "Drifto triratukai yra idealus būdas vaikams pažinti šoninio slydimo pojūtį. Jie lavina pusiausvyrą, koordinaciją ir džiaugsmą judesiu — viskas vyksta saugioje ir kontroliuojamoje aplinkoje."
+      },
+      {
+        "title": "Drifto simuliatorius",
+        "description": "Mūsų simuliatorius sukurtas kaip tikras automobilis — su vairu, pedalais ir realistiška vaizdine patirtimi. Jis padeda suprasti trajektorijas, reakciją ir automobilio valdymą prieš išvažiuojant į realią trasą."
+      },
+      {
+        "title": "Teoriniai užsiėmimai",
+        "description": "Suteikiame teorinių žinių apie drifto techniką, transporto priemonės valdymą, saugumą, trajektorijas ir mechanizmų supratimą. Teorija ir praktika eina koja kojon."
+      },
+      {
+        "title": "Jaunimo motyvavimas",
+        "description": "Įkvepiame jaunimą pasiekti daugiau — tiek autosporte, tiek gyvenime. Laviname discipliną, tikslingumą, pasitikėjimą savimi ir komandos dvasią."
+      },
+      {
+        "title": "Prieinamumas žmonėms vežimėliuose",
+        "description": "Sukūrėme galimybę driftuoti ir žmonėms su judėjimo apribojimais. Kiekvienas turi teisę patirti autosporto emocijas ir adrenaliną."
+      },
+      {
+        "title": "Renginiai ir demonstracijos",
+        "description": "Organizuojame viešus renginius, demonstracinius važiavimus ir pažintinius užsiėmimus, kad autosporto džiaugsmą galėtų patirti kiekvienas."
+      },
+      {
+        "title": "Saugi aplinka",
+        "description": "Saugumas yra mūsų prioritetas. Visos veiklos vyksta kontroliuojamoje aplinkoje su profesionalia įranga ir patyrusių instruktorių vadovaujamos."
+      }
+    ]
+  },
+  "whyMatters": {
+    "sectionTitle": "Kodėl tai svarbu",
+    "points": [
+      "Vaikams ir jaunimui reikia įtraukiančių ir prasmingų veiklų, kurios kelia susidomėjimą, motyvaciją ir priklausymo jausmą. Driftas yra būtent tokia veikla — dinamiška, įtraukianti ir tobulinanti.",
+      "Driftas tinkamoje aplinkoje lavina discipliną, koordinaciją, reakciją, techninį mąstymą ir pasitikėjimą savimi. Tai įgūdžiai, kurie pravers bet kurioje gyvenimo srityje.",
+      "Simuliatoriai ir technika kelia susidomėjimą inžinerija, fizika ir judesiu — tai tiltas tarp pomėgio ir švietimo.",
+      "Prieinamumas žmonėms su judėjimo apribojimais sukuria tikrai vertingas galimybes — galimybę būti kažko didesnio dalimi, galimybę įveikti kliūtis ir pajusti laisvę.",
+      "Autosportas gali būti ne tik pramoga, bet ir švietimas, motyvacija bei socialinė integracija. Mes tikime, kad kiekvienas turi teisę į šias galimybes."
+    ]
+  },
+  "inclusive": {
+    "heading": "Driftas prieinamas kiekvienam",
+    "subheading": "Įtrauktis ir prieinamumas yra mūsų pamatinės vertybės",
+    "paragraphs": [
+      "Asociacija «Iespēju Sabiedrība» sukūrė galimybę patirti drifto emocijas ir žmonėms vežimėliuose. Tai ne tik svajonė — tai realybė, kurią kuriame kiekvieną dieną.",
+      "Mes tikime, kad fizinės kliūtys neturi atimti galimybės pajusti greitį, adrenaliną ir autosporto džiaugsmą. Kiekvienas žmogus yra vertas tokios patirties, nepriklausomai nuo to, koks yra jo kūnas ar ką jis gali padaryti.",
+      "Su pritaikyta įranga ir individualiu požiūriu mes užtikriname, kad kiekvienas gali tapti drifto pasaulio dalimi. Mūsų komanda dirba, kad kiekvienam surastų jo kelią į šią neįprastą sporto šaką.",
+      "Tai ne tik apie vairavimą — tai apie laisvę, drąsą, pasitikėjimą savimi ir priklausymą. Tai apie jausmą „aš galiu“ ir „aš esu kažko didesnio dalis“.",
+      "Mes kuriame aplinką, kurioje kiekvienas žmogus yra vertinamas ir palaikomas. Čia tu ne tik driftuoji — tu esi laukiamas, tu esi svarbus, tu esi mūsų komandos dalis."
+    ]
+  },
+  "youth": {
+    "sectionTitle": "Užsiėmimai vaikams ir jaunimui",
+    "subtitle": "Specialiai parengta programa, kuri įkvepia ir ugdo naujas drifto entuziastų kartas",
+    "contentBlocks": [
+      {
+        "title": "Nuo kokio amžiaus",
+        "description": "Drifto pagrindus galima pradėti mokytis jau nuo 1 klasės amžiaus tarpsnio (~7 metai). Kiekvienam vaikui užtikrinamas individualus požiūris pagal jo amžių ir įgūdžių lygį."
+      },
+      {
+        "title": "Ko mokomasi",
+        "description": "Drifto pagrindinės technikos, transporto priemonės valdymo, trajektorijų supratimo, saugumo principų ir techninio mąstymo."
+      },
+      {
+        "title": "Kokius įgūdžius lavina",
+        "description": "Koordinaciją, reakcijos greitį, discipliną, tikslingumą, pasitikėjimą savimi, komandinį darbą ir techninį supratimą."
+      }
+    ],
+    "additionalBlocks": [
+      {
+        "title": "Kaip vyksta žingsnis po žingsnio",
+        "description": "Pradedame nuo teorijos ir simuliatoriaus, tęsiame su drifto triratukais ir palaipsniui pereiname prie realios drifto patirties. Kiekvienas žingsnis yra apgalvotas ir saugus."
+      },
+      {
+        "title": "Teorija + praktika",
+        "description": "Teorinės žinios apie fiziką, mechaniką ir judesį sujungiamos su praktine patirtimi — taip sukuriant gilesnį supratimą ir tikrą susidomėjimą."
+      },
+      {
+        "title": "Motyvacija ir charakteris",
+        "description": "Drifto mokymasis moko nepasiduoti, priimti iššūkius ir tikėti savo jėgomis — tai vertybės, kurios pravers visą gyvenimą."
+      }
+    ]
+  },
+  "simulator": {
+    "sectionTitle": "Drifto simuliatorius",
+    "subtitle": "Realistiška patirtis, kurioje gimsta naujos kartos drifto talentai",
+    "features": [
+      {
+        "title": "Realistiška įranga",
+        "description": "Sportinis vairas, pedalai, pavarų dėžė ir vaizdinė patirtis, kuo labiau priartinta prie realaus vairavimo"
+      },
+      {
+        "title": "Dinamikos supratimas",
+        "description": "Išmokti teisingų trajektorijų, lavinti reakciją ir pajusti automobilio valdymą saugiomis sąlygomis"
+      },
+      {
+        "title": "Idealu pradžiai",
+        "description": "Drifto pasaulis atveriamas tiek patyrusiems, tiek visiškiems pradedantiesiems — mokytis iš klaidų be jokios rizikos"
+      },
+      {
+        "title": "Vieta svajonėms pradėti",
+        "description": "Tinka mokymuisi, pažinčiai ir įkvėpimui — simuliatorius yra vieta, kur prasideda svajonės apie driftą"
+      }
+    ],
+    "bottomText": "Mūsų drifto simuliatorius sukurtas kaip tikras automobilis — su sportiniu vairu, pedalais, pavarų dėže ir realistiška vaizdine patirtimi, kuo labiau priartinta prie realaus vairavimo. Tai idealus būdas įeiti į drifto pasaulį saugiomis sąlygomis ir sukurti pamatą tolesniam augimui."
+  },
+  "tricycles": {
+    "sectionTitle": "Drifto triratukai",
+    "subtitle": "Pirmasis žingsnis į driftą — įtraukiantis, saugus ir pilnas džiaugsmo",
+    "introText": "Drifto triratukai yra įtraukiantis ir suprantamas būdas vaikams pirmą kartą pažinti drifto pojūtį. Jie specialiai sukurti taip, kad galiniai ratai leistų lengvai pradėti šoninį slydimą. Triratukai padeda lavinti supratimą apie transporto priemonės elgseną ir yra idealus pradžios taškas drifto mokyklos programoje.",
+    "highlights": [
+      {
+        "title": "Įtraukianti pažintis",
+        "description": "Specialiai sukurti drifto triratukai, kurie leidžia vaikams pirmą kartą pajusti drifto pojūtį saugiomis ir kontroliuojamomis sąlygomis"
+      },
+      {
+        "title": "Saugumas ir valdymas",
+        "description": "Triratukai yra saugūs, lengvai valdomi ir tinkami net patiems mažiausiems — jie padeda lavinti pusiausvyros pojūtį ir judesių koordinaciją"
+      },
+      {
+        "title": "Džiaugsmas ir motyvacija",
+        "description": "Važiavimas drifto triratukais kelia didžiulį entuziazmą — tai motyvacija tęsti, mokytis ir pasiekti daugiau drifto pasaulyje"
+      },
+      {
+        "title": "Pamatas tolesniam augimui",
+        "description": "Tai idealiausia pirmoji patirtis, kuri sukuria pamatą tolesniam augimui ir sklandžiam perėjimui prie sudėtingesnių drifto lygių"
+      }
+    ],
+    "bottomHeading": "Drifto triratukai — didelių drifto svajonių pradžia",
+    "bottomText": "Rinkitės patirtį, kuri įkvepia ir motyvuos jūsų vaiką. Drifto triratukai yra pradžios taškas, padedantis pažinti judesio dinamiką, pajusti valdymą ir įgyti pasitikėjimo transporto priemonės valdymo mene."
+  },
+  "callToAction": {
+    "heading": "Būk mūsų istorijos dalis",
+    "subheading": "Įsitrauk, paremk ar bendradarbiauk su mumis",
+    "cards": [
+      {
+        "title": "Užregistruoti vaikus ir jaunimą",
+        "description": "Jei tau ar tavo vaikui įdomus driftas, simuliatoriai ir autosportas — susisiek su mumis. Mes padėsime surasti tinkamiausią programą ir pradžios tašką."
+      },
+      {
+        "title": "Paremti asociacijos iniciatyvas",
+        "description": "Bet kokia parama — tiek finansinė, tiek materialinė — padeda mums tęsti darbą, plėtoti infrastruktūrą ir užtikrinti prieinamumą vis platesniam žmonių ratui."
+      },
+      {
+        "title": "Bendradarbiauti",
+        "description": "Kviečiame mokyklas, savivaldybes, įmones ir organizacijas bendradarbiauti kuriant bendrus projektus. Kartu mes galime daugiau."
+      }
+    ]
+  },
+  "contact": {
+    "heading": "Susisiek su mumis",
+    "orgName": "Asociacija «Iespēju Sabiedrība»",
+    "regNumber": "40008341122",
+    "publicBenefitStatus": "Galiojantis, 03.03.2025.",
+    "address": "Ganību iela 197/205\nLiepāja, LV-3407",
+    "email": "biedriba@driftaskola.lv",
+    "bankAccount": "LV57UNLA0055004918525",
+    "logo": "/iespeju-sabiedriba-logo.png"
+  },
+  "trainingSignup": {
+    "heading": "Registruotis į drifto treniruotę",
+    "intro": "Pasirink, ar dalyvauji su savo automobiliu, ar atvyksti kaip palydovas. Užpildyk paraišką ir apmokėk dalyvavimą.",
+    "withCar": {
+      "title": "Drifto treniruotė",
+      "subtitle": "Automobilis + vairuotojas",
+      "memberPrice": 50,
+      "nonMemberPrice": 70,
+      "addVisitorPrice": 5,
+      "memberNote": "Nario statusas tikrinamas automatiškai pagal vardą, pavardę, el. paštą ir telefoną. Jei duomenys nesutaps su narių registru, paraiškos su nario kaina pateikti nebus galima."
+    },
+    "asVisitor": {
+      "title": "Palydovas",
+      "subtitle": "Dalyvio palydovas — šeima, draugai, mechanikas",
+      "price": 5
+    },
+    "rules": [
+      "Privaloma naudoti šalmą, jis taip pat turi būti užsegtas.",
+      "Važiuojant privaloma segėti saugos diržus — taip pat ir keleiviams.",
+      "Šoninį slydimą galima atlikti tik nurodytoje zonoje.",
+      "Kitur teritorijoje maksimalus važiavimo greitis negali viršyti 15 km/h.",
+      "Važiuoti leidžiama tik nurodytais keliais ir maršrutais — draudžiama įvažiuoti į poligono darbo zonas ar palikti suderintą aikštelę.",
+      "Žiūrovai ir palydovai gali būti tik nurodytose saugos zonose.",
+      "Automobilio aptarnavimo zonoje po automobiliu rekomenduojamas plastikinis baneris.",
+      "Draudžiama liesti ar gadinti poligono techniką, įrangą ir medžiagas.",
+      "Teritorijoje draudžiama rūkyti bet kokio tipo elektronines cigaretes ir tabako gaminius.",
+      "Draudžiama atvira ugnis; degalus ir alyvas galima laikyti tik saugiai uždarytose talpose.",
+      "Draudžiama išpilti degalus, alyvas ar kitus techninius skysčius; visos atliekos turi būti surinktos.",
+      "Teritorijoje draudžiama vartoti alkoholį ir svaiginančias medžiagas; draudžiama vairuoti jų paveiktiems.",
+      "Būtina laikytis Latvijos automobilių federacijos drifto komisijos saugos reikalavimų ir poligono personalo nurodymų.",
+      "Apie bet kokį incidentą ar žalą būtina nedelsiant pranešti organizatoriui.",
+      "Kiekvienas vairuotojas atsako už savo palydovus — dėl palydovų pažeidimų organizatorius pasilieka teisę pašalinti ir vairuotoją arba atsisakyti registracijos kituose renginiuose.",
+      "Priklausomai nuo pažeidimo, asociacijos personalas turi teisę priimti sprendimą pašalinti iš teritorijos ir toliau drausti dalyvauti renginiuose."
+    ],
+    "consentRules": "Sutinku su taisyklėmis.",
+    "consentData": "Sutinku su duomenų tvarkymu ir su tuo, kad teritorijoje gali būti filmuojama ir skelbiama.",
+    "privacyUrl": "/privatuma-politika"
+  },
+  "ui": {
+    "nav": {
+      "home": "Pradžia",
+      "programs": "Programos",
+      "about": "Apie asociaciją",
+      "members": "Nariai",
+      "friends": "Mūsų draugai",
+      "contacts": "Kontaktai",
+      "openMenu": "Atidaryti meniu",
+      "language": "Kalba",
+      "donate": "Paaukoti",
+      "calendarBtn": "Kalendorius ir treniruotės"
+    },
+    "footer": {
+      "tagline": "Asociacija «Iespēju Sabiedrība» — driftas kaip tobulėjimo, įkvėpimo ir galimybių platforma.",
+      "navHeading": "Navigacija",
+      "legalHeading": "Teisinė informacija",
+      "infoHeading": "Informacija",
+      "orgName": "Asociacija «Iespēju Sabiedrība»",
+      "regLabel": "Reg. Nr.",
+      "addressLabel": "Adresas",
+      "emailLabel": "El. paštas",
+      "copyright": "© 2024–{year} Asociacija «Iespēju Sabiedrība» | Reg. Nr. 40008341122 | Ganību iela 197/205, Liepāja, LV-3407",
+      "legalLinks": {
+        "norekinuKartiba": "Atsiskaitymo tvarka",
+        "atteikumaTiesibas": "Atsisakymo teisė ir grąžinimas",
+        "lietosanasNoteikumi": "Naudojimosi taisyklės",
+        "privatumaPolitika": "Privatumo politika"
+      }
+    },
+    "hero": {
+      "scrollDown": "Slink žemyn"
+    },
+    "home": {
+      "ctaTitle": "Registruotis į drifto treniruotę",
+      "ctaText": "Kaip dalyvis (su savo automobiliu) arba kaip palydovas — užpildyk paraišką ir registruokis į treniruotę.",
+      "ctaButton": "Registruotis",
+      "cardCta": "Žiūrėti",
+      "cards": [
+        {
+          "href": "/par-biedribu",
+          "title": "Apie asociaciją",
+          "desc": "Mūsų tikslai, vertybės ir steigėjo istorija."
+        },
+        {
+          "href": "/programmas",
+          "title": "Programos",
+          "desc": "Treniruotės su kartingais ir automobiliu, drifto simuliatorius ir mechanikos užsiėmimai."
+        },
+        {
+          "href": "/biedri",
+          "title": "Komanda ir nariai",
+          "desc": "Asociacijos sudėtis ir kaip tapti nariu."
+        },
+        {
+          "href": "/musu-draugi",
+          "title": "Mūsų draugai",
+          "desc": "Bendradarbiavimo partneriai ir rėmėjai."
+        },
+        {
+          "href": "/kontakti",
+          "title": "Kontaktai",
+          "desc": "Susisiek su mumis."
+        },
+        {
+          "href": "/ziedot",
+          "title": "Paaukoti",
+          "desc": "Paremk mūsų veiklą auka ir padėk kurti įtraukią aplinką."
+        }
+      ]
+    },
+    "programs": {
+      "audienceTitle": "Kam skirta",
+      "imageSoon": "Nuotrauka netrukus",
+      "audience": {
+        "children": "Vaikai",
+        "youth": "Jaunimas",
+        "adults": "Suaugusieji",
+        "wheelchair": "Žmonės vežimėliuose"
+      }
+    },
+    "contact": {
+      "regLabel": "Registracijos numeris",
+      "publicBenefitLabel": "Visuomenei naudingos organizacijos statusas",
+      "addressLabel": "Juridinis adresas",
+      "emailLabel": "El. paštas",
+      "bankLabel": "Banko sąskaita"
+    },
+    "membersModal": {
+      "ariaLabel": "Nario paraiškos anketa",
+      "close": "Uždaryti",
+      "title": "Tapti nariu",
+      "subtitle": "Paraiška narystei asociacijoje «Iespēju Sabiedrība»",
+      "successText": "Ačiū! Jūsų paraiška gauta. Mes su Jumis susisieksime.",
+      "typeLegend": "Paraiškos tipas",
+      "typeFiziska": "Fizinis asmuo",
+      "typeJuridiska": "Juridinis asmuo",
+      "vards": "Vardas",
+      "uzvards": "Pavardė",
+      "deklaretaAdrese": "Deklaruotas adresas",
+      "personasKods": "Asmens kodas",
+      "epasts": "El. paštas",
+      "telefons": "Telefono numeris",
+      "organizacija": "Organizacijos / įmonės pavadinimas",
+      "regNumurs": "Registracijos numeris",
+      "juridiskaAdrese": "Juridinis adresas",
+      "parstavjaVards": "Atstovo vardas",
+      "parstavjaUzvards": "Atstovo pavardė",
+      "parstavjaPersonasKods": "Atstovo asmens kodas",
+      "publicityLegend": "Skelbimas skyriuje «Komanda ir nariai»",
+      "publicityPublicet": "Rodyti mano vardą ir pavardę skiltyje «Nariai»",
+      "publicityCenzet": "Cenzūruoti mano vardą ir pavardę skiltyje «Nariai»",
+      "publicityPublicetOrg": "Rodyti mūsų pavadinimą skiltyje «Nariai»",
+      "publicityCenzetOrg": "Cenzūruoti mūsų pavadinimą skiltyje «Nariai»",
+      "consent": "Patvirtinu, kad pateikta informacija yra teisinga, ir sutinku, kad asociacija «Iespēju Sabiedrība» tvarkytų mano duomenis nario paraiškos vertinimui ir susisiekimui.",
+      "epastsApstiprinat": "Patvirtinkite el. paštą",
+      "feeLabel": "Nario mokestis už einamuosius kalendorinius metus",
+      "submit": "Apmokėti ir tapti nariu",
+      "submitPay": "Apmokėti ir tapti nariu",
+      "submitting": "Siunčiama…",
+      "payNote": "Saugų apmokėjimą užtikrina SEB. Po apmokėjimo jūsų paraiška bus užregistruota.",
+      "payRedirectNote": "*Pateikę anketą, kitame žingsnyje iškart būsite nukreipti į nario mokesčio apmokėjimą.",
+      "emailMismatch": "El. pašto adresai nesutampa. Patikrinkite abu laukus.",
+      "error": "Nepavyko išsiųsti paraiškos. Bandykite dar kartą.",
+      "back": "Atgal į «Narius»"
+    },
+    "legalConsent": {
+      "pre": "Sutinku su",
+      "terms": "Naudojimosi taisyklėmis",
+      "privacy": "Privatumo politika",
+      "billing": "Atsiskaitymų tvarka",
+      "and": "ir"
+    },
+    "training": {
+      "chooseCarTitle": "Su automobiliu",
+      "chooseCarText": "Drifto treniruotė — automobilis + vairuotojas. Nariui {member} €, kitiems {nonMember} €.",
+      "chooseVisitorTitle": "Kaip palydovas",
+      "chooseVisitorText": "Dalyvio palydovas — {price} € už asmenį.",
+      "backToChoice": "Atgal į pasirinkimą",
+      "memberTag": "Nariui:",
+      "nonMemberTag": "Kitiems:",
+      "becomeMember": "Tapti nariu",
+      "memberToggle": "Esu narys (kaina {member} € vietoj {nonMember} €)",
+      "driverName": "Vardas, pavardė",
+      "carModel": "Automobilio markė ir modelis",
+      "email": "El. paštas",
+      "emailConfirm": "Patvirtinkite el. paštą",
+      "emailMismatch": "El. pašto adresai nesutampa. Patikrinkite abu laukus.",
+      "phone": "Telefonas",
+      "visitorsHeadingCar": "Palydovai (kartu su tavimi)",
+      "visitorsHeading": "Palydovai",
+      "addVisitor": "Pridėti palydovą",
+      "visitorField": "Palydovas {n} — vardas, pavardė",
+      "removeVisitor": "Pašalinti palydovą",
+      "dateLegend": "Treniruotės data",
+      "datesSoon": "Kita treniruotė bus paskelbta netrukus.",
+      "priceLabel": "Kaina:",
+      "perPerson": "/ asmeniui",
+      "rulesTitle": "Svarbios taisyklės",
+      "total": "Iš viso",
+      "privacyLinkText": "Privatumo politika",
+      "submitting": "Siunčiama…",
+      "submitDefault": "Pateikti paraišką — {total} €",
+      "submitPay": "Mokėti — {total} €",
+      "payNoteDefault": "Po paraiškos susisieksime dėl apmokėjimo. Apmokėjimas internetu (SEB) bus prieinamas netrukus.",
+      "payNotePay": "Saugų apmokėjimą užtikrina SEB. Po apmokėjimo gausi patvirtinimą.",
+      "error": "Nepavyko išsiųsti paraiškos. Pabandyk dar kartą.",
+      "submittedTitle": "Paraiška gauta! (suma: {total} €)",
+      "submittedText": "Ačiū! Gavome tavo paraišką. Mes su tavimi susisieksime dėl apmokėjimo ir dalyvavimo patvirtinimo. Apmokėjimas internetu per SEB bus aktyvuotas netrukus.",
+      "ticketTitle": "Tavo bilietas",
+      "ticketHint": "Išsaugok šį QR kodą — jį parodysi renginyje prie įėjimo.",
+      "ticketQrAlt": "Bilieto QR kodas",
+      "openTicket": "Atidaryti bilietą",
+      "ticketValidNote": "Bilietas taps galiojantis po apmokėjimo.",
+      "companionOfLabel": "Dalyvio, kurį lydi, vardas ir pavardė",
+      "calUpcoming": "Treniruotės diena — spustelėk, kad pasirinktum",
+      "calPast": "Įvykusi treniruotė",
+      "yourName": "Tavo vardas, pavardė",
+      "moreCompanions": "Daugiau palydovų (jei registruoji ir kitus)",
+      "calEventName": "Drifto treniruotė",
+      "backToCalendar": "Grįžti į kalendorių",
+      "choosePrompt": "Kaip dalyvausi?",
+      "programTitle": "Dienos programa",
+      "programArrival": "Atvykimas ir pasiruošimas",
+      "programPause": "Pertrauka",
+      "programDrive": "Važiavimai",
+      "calLoading": "Įkeliamas kalendorius"
+    },
+    "meta": {
+      "home": {
+        "title": "Drifto mokykla Liepojoje — DriftaSkola.lv",
+        "description": "Įtrauki drifto mokykla Liepojoje vaikams, jaunimui, suaugusiesiems ir žmonėms su negalia. Sužinok, kaip registruotis."
+      },
+      "programmas": {
+        "title": "Drifto programos Liepojoje — DriftaSkola.lv",
+        "description": "Wolftrike drifto treniruotės, simuliatorius, mechanikos užsiėmimai ir treniruotės savo automobiliu Kurše. Peržiūrėk programas."
+      },
+      "parBiedribu": {
+        "title": "Įtraukus autosportas — DriftaSkola.lv",
+        "description": "Asociacija «Iespēju Sabiedrība» kuria prieinamą drifto ir autosporto aplinką Liepojoje. Susipažink su misija ir istorija."
+      },
+      "biedri": {
+        "title": "Komanda ir nariai — DriftaSkola.lv",
+        "description": "Susipažink su asociacijos «Iespēju Sabiedrība» valdyba, nariais ir rėmėjais. Sužinok, kaip prisijungti."
+      },
+      "klutParBiedru": {
+        "title": "Tapti nariu — DriftaSkola.lv",
+        "description": "Prisijunk prie asociacijos «Iespēju Sabiedrība» kaip narys ar rėmėjas ir padėk auginti įtraukią drifto mokyklą."
+      },
+      "musuDraugi": {
+        "title": "Drifto mokyklos partneriai — DriftaSkola.lv",
+        "description": "Susipažink su partneriais ir bendraminčiais, padedančiais asociacijai «Iespēju Sabiedrība» kurti saugią drifto aplinką."
+      },
+      "kontakti": {
+        "title": "Kontaktai Liepojoje — DriftaSkola.lv",
+        "description": "Susisiek su asociacija «Iespēju Sabiedrība» Liepojoje. Adresas: Ganību iela 197/205, el. paštas biedriba@driftaskola.lv."
+      },
+      "pieteiktiesTreninam": {
+        "title": "Registruotis į drifto treniruotę — DriftaSkola.lv",
+        "description": "Registruokis į drifto treniruotę savo automobiliu arba kaip palydovas Liepojoje. Užpildyk formą ir susisieksime."
+      },
+      "norekinuKartiba": {
+        "title": "Atsiskaitymo tvarka — DriftaSkola.lv",
+        "description": "Perskaityk asociacijos «Iespēju Sabiedrība» atsiskaitymo tvarką dėl narystės, paraiškų ir paslaugų. Aiški informacija."
+      },
+      "atteikumaTiesibas": {
+        "title": "Atsisakymo teisė — DriftaSkola.lv",
+        "description": "Susipažink su atsisakymo teise ir grąžinimo tvarka asociacijoje «Iespēju Sabiedrība». Aiški informacija vartotojams."
+      },
+      "lietosanasNoteikumi": {
+        "title": "Naudojimosi taisyklės — DriftaSkola.lv",
+        "description": "Perskaityk DriftaSkola.lv naudojimosi taisykles, svetainės naudojimo tvarką ir vartotojo atsakomybę prieš pateikiant paraišką."
+      },
+      "privatumaPolitika": {
+        "title": "Privatumo politika — DriftaSkola.lv",
+        "description": "Sužinok, kaip asociacija «Iespēju Sabiedrība» tvarko asmens duomenis DriftaSkola.lv svetainėje, paraiškose ir komunikacijoje."
+      },
+      "ziedot": {
+        "title": "Paaukoti — DriftaSkola.lv",
+        "description": "Paremk asociaciją «Iespēju Sabiedrība» auka. Padėk kurti įtraukią drifto ir autosporto aplinką Liepojoje."
+      }
+    },
+    "legal": {
+      "norekinuKartiba": {
+        "title": "Atsiskaitymo tvarka",
+        "effectiveDate": "Galioja nuo 2026 m. birželio 3 d.",
+        "sections": [
+          {
+            "heading": "1. Paslaugos teikėjas",
+            "paragraphs": [
+              "Paslaugos teikėjas yra asociacija **«Iespēju Sabiedrība»**, registracijos numeris 40008341122, juridinis adresas Ganību iela 197/205, Liepāja, LV-3407, el. paštas [biedriba@driftaskola.lv](mailto:biedriba@driftaskola.lv)."
+            ]
+          },
+          {
+            "heading": "2. Kainos",
+            "paragraphs": [
+              "Visos kainos svetainėje nurodytos eurais (EUR). Aktualus dalyvavimo mokestis rodomas paraiškos formoje ir patvirtinamas prieš apmokėjimą."
+            ],
+            "list": [
+              "Drifto treniruotė su automobiliu (nariui) — 30,00 EUR;",
+              "Drifto treniruotė su automobiliu (ne nariui) — 50,00 EUR;",
+              "Papildomas palydovas — 5,00 EUR;",
+              "Palydovas — 5,00 EUR."
+            ]
+          },
+          {
+            "heading": "3. Apmokėjimo būdai",
+            "paragraphs": [
+              "Dalyvavimo mokestį galima apmokėti internetu mokėjimo kortele (Visa, Mastercard). Mokėjimus saugioje aplinkoje su 3D Secure autentifikavimu tvarko SEB el. komercijos mokėjimų vartai (techninį sprendimą teikia EveryPay AS)."
+            ]
+          },
+          {
+            "heading": "4. Apmokėjimo momentas ir patvirtinimas",
+            "paragraphs": [
+              "Mokėjimas atliekamas paraiškos pateikimo momentu. Po sėkmingo apmokėjimo dalyvis gauna patvirtinimą paraiškoje nurodytu el. paštu. Dalyvavimas renginyje patvirtinamas gavus mokėjimą."
+            ]
+          },
+          {
+            "heading": "5. Mokėjimų saugumas",
+            "paragraphs": [
+              "Asociacija nesaugo ir neturi prieigos prie mokėjimo kortelės duomenų. Juos saugioje aplinkoje tvarko mokėjimo paslaugų teikėjas. Duomenys perduodami užšifruotu ryšiu."
+            ]
+          },
+          {
+            "heading": "6. Grąžinimas ir atsisakymas",
+            "paragraphs": [
+              "Dalyvavimo atšaukimo, atsisakymo ir dalyvavimo mokesčio grąžinimo tvarka aprašyta skyriuje [«Atsisakymo teisė ir grąžinimas»](/atteikuma-tiesibas)."
+            ]
+          },
+          {
+            "heading": "7. Klausimai",
+            "paragraphs": [
+              "Jei kyla klausimų dėl atsiskaitymų, rašyk adresu [biedriba@driftaskola.lv](mailto:biedriba@driftaskola.lv)."
+            ]
+          }
+        ]
+      },
+      "atteikumaTiesibas": {
+        "title": "Atsisakymo teisė ir grąžinimas",
+        "effectiveDate": "Galioja nuo 2026 m. birželio 3 d.",
+        "sections": [
+          {
+            "heading": "1. Bendrosios nuostatos",
+            "paragraphs": [
+              "Šios taisyklės aprašo atsisakymo teisę ir dalyvavimo mokesčio grąžinimo tvarką registruojantis į asociacijos **«Iespēju Sabiedrība»** rengiamas drifto treniruotes ir renginius."
+            ]
+          },
+          {
+            "heading": "2. Atsisakymo teisė",
+            "paragraphs": [
+              "Vartotojas pagal Vartotojų teisių apsaugos įstatymą paprastai turi teisę per 14 dienų atsisakyti nuotoliniu būdu sudarytos sutarties nenurodydamas priežasties. Šiai teisei taikoma toliau nurodyta išimtis."
+            ]
+          },
+          {
+            "heading": "3. Išimtis — renginiai su konkrečia vykimo data",
+            "paragraphs": [
+              "Atsisakymo teisė netaikoma sutartims dėl laisvalaikio praleidimo paslaugų, jei paslauga teikiama nustatytą dieną ar nustatytu laikotarpiu. Drifto treniruotės ir lankymai vyksta konkrečią, iš anksto nurodytą dieną ir laiką, todėl dalyvavimo paraiškai 14 dienų atsisakymo teisė paprastai netaikoma."
+            ]
+          },
+          {
+            "heading": "4. Negrąžinami mokėjimai",
+            "paragraphs": [
+              "Atsižvelgiant į tai, kas išdėstyta aukščiau, jei dalyvis atsisako dalyvauti, neatvyksta į renginį arba pakeičia savo sprendimą, jau atlikti mokėjimai negrąžinami. Tai taikoma:"
+            ],
+            "list": [
+              "Narystės mokesčiui (stojamasis mokestis ir nario mokestis);",
+              "Dalyvavimo mokesčiui už drifto treniruotę (dalyvavimas su automobiliu);",
+              "Palydovų bilietams."
+            ],
+            "paragraphsAfter": [
+              "Išimtis yra atvejis, kai renginį atšaukia organizatorius (žr. 7 punktą)."
+            ]
+          },
+          {
+            "heading": "5. Dalyvavimo perkėlimas",
+            "paragraphs": [
+              "Jei negali atvykti į registruotą renginį, prašome kuo greičiau informuoti mus adresu [biedriba@driftaskola.lv](mailto:biedriba@driftaskola.lv). Abipusiu susitarimu dalyvavimą galima perkelti į kitą laisvą datą; jau atliktas dalyvavimo mokestis tokiu atveju negrąžinamas, bet įskaitomas dalyvavimui naujoje datoje."
+            ]
+          },
+          {
+            "heading": "6. Nario statuso sąlyga",
+            "paragraphs": [
+              "Nario statusas tikrinamas rankiniu būdu. Jei asmuo, registravęsis su nario kaina, neturi nario statuso, dalyvavimas neregistruojamas, o sumokėti 30 EUR negrąžinami, bet pasiliekami kaip administravimo mokestis."
+            ]
+          },
+          {
+            "heading": "7. Renginio atšaukimas organizatoriaus iniciatyva",
+            "paragraphs": [
+              "Jei asociacija atšaukia renginį, dalyvis gali pasirinkti perkelti dalyvavimą į kitą laisvą datą arba gauti visą dalyvavimo mokesčio grąžinimą."
+            ]
+          },
+          {
+            "heading": "8. Grąžinimo tvarka",
+            "paragraphs": [
+              "Jei grąžinimas priklauso (pavyzdžiui, jei renginį atšaukia organizatorius), patvirtintas grąžinimas atliekamas į tą pačią mokėjimo priemonę, kuria buvo atliktas pradinis mokėjimas, ne vėliau kaip per 14 dienų nuo grąžinimo patvirtinimo. Grąžinimas neapima mokėjimo paslaugų teikėjo komisinių, jei tokie taikomi."
+            ]
+          },
+          {
+            "heading": "9. Kontaktai",
+            "paragraphs": [
+              "Grąžinimo ar atšaukimo prašymus siųsk adresu [biedriba@driftaskola.lv](mailto:biedriba@driftaskola.lv), nurodydamas paraiškos duomenis (vardą, el. paštą ir renginio datą)."
+            ]
+          }
+        ]
+      },
+      "lietosanasNoteikumi": {
+        "title": "Naudojimosi taisyklės",
+        "effectiveDate": "Galioja nuo 2026 m. birželio 3 d.",
+        "sections": [
+          {
+            "heading": "1. Bendrosios nuostatos",
+            "paragraphs": [
+              "Šios naudojimosi taisyklės taikomos asociacijos **«Iespēju Sabiedrība»** (reg. nr. 40008341122) svetainėje driftaskola.lv siūlomoms paslaugoms ir dalyvavimui asociacijos rengiamuose renginiuose."
+            ]
+          },
+          {
+            "heading": "2. Paslauga",
+            "paragraphs": [
+              "Asociacija organizuoja drifto treniruotes ir renginius, kuriuose galima dalyvauti su savo automobiliu (vairuotojas) arba kaip dalyvio palydovas."
+            ]
+          },
+          {
+            "heading": "3. Registracija ir dalyvavimas",
+            "paragraphs": [
+              "Dalyvavimas registruojamas užpildant paraiškos formą svetainėje ir atliekant dalyvavimo mokesčio apmokėjimą. Dalyvavimas patvirtinamas gavus apmokėjimą. Atsiskaitymo tvarka aprašyta skyriuje [«Atsiskaitymo tvarka»](/norekinu-kartiba)."
+            ]
+          },
+          {
+            "heading": "4. Saugumo ir tvarkos taisyklės",
+            "paragraphs": [
+              "Dalyvaudamas renginyje, dalyvis įsipareigoja laikytis saugumo ir tvarkos taisyklių:"
+            ],
+            "list": [
+              "Privaloma naudoti šalmą, jis taip pat turi būti užsegtas.",
+              "Šoninį slydimą galima atlikti tik nurodytoje zonoje.",
+              "Kitur teritorijoje maksimalus važiavimo greitis negali viršyti 15 km/h.",
+              "Automobilio aptarnavimo zonoje po automobiliu turi būti plastikinis baneris.",
+              "Teritorijoje draudžiama rūkyti bet kokio tipo elektronines cigaretes ir tabako gaminius.",
+              "Priklausomai nuo pažeidimo, asociacijos personalas turi teisę priimti sprendimą pašalinti iš teritorijos ir toliau drausti dalyvauti renginiuose."
+            ]
+          },
+          {
+            "heading": "5. Atsakomybė",
+            "paragraphs": [
+              "Dalyvavimas renginyje vyksta paties dalyvio atsakomybe. Dalyvis atsakingas už savo transporto priemonės techninę būklę ir tinkamos apsauginės įrangos (įskaitant šalmą) naudojimą. Priklausomai nuo pažeidimo, asociacijos personalas turi teisę pašalinti dalyvį iš teritorijos ir toliau drausti dalyvauti renginiuose, negrąžinant dalyvavimo mokesčio."
+            ]
+          },
+          {
+            "heading": "6. Nepilnamečiai",
+            "paragraphs": [
+              "Nepilnamečiai gali dalyvauti renginiuose tik su tėvų ar globėjo sutikimu ir priežiūra."
+            ]
+          },
+          {
+            "heading": "7. Asmens duomenų tvarkymas",
+            "paragraphs": [
+              "Asmens duomenų tvarkymą reglamentuoja asociacijos [privatumo politika](/privatuma-politika)."
+            ]
+          },
+          {
+            "heading": "8. Taisyklių pakeitimai",
+            "paragraphs": [
+              "Asociacija gali kartkartėmis atnaujinti šias taisykles. Aktuali versija visada prieinama šiame puslapyje."
+            ]
+          },
+          {
+            "heading": "9. Kontaktai",
+            "paragraphs": [
+              "Klausimus siųsk adresu [biedriba@driftaskola.lv](mailto:biedriba@driftaskola.lv)."
+            ]
+          }
+        ]
+      },
+      "privatumaPolitika": {
+        "title": "Privatumo politika",
+        "sections": [
+          {
+            "heading": "1. Duomenų valdytojas",
+            "paragraphs": [
+              "Asmens duomenų valdytojas yra asociacija **«Iespēju Sabiedrība»**, registracijos numeris 40008341122, juridinis adresas Ganību iela 197/205, Liepāja, LV-3407.",
+              "Susisiekimui dėl asmens duomenų klausimų: [biedriba@driftaskola.lv](mailto:biedriba@driftaskola.lv)."
+            ]
+          },
+          {
+            "heading": "2. Kokius duomenis mes tvarkome",
+            "paragraphs": [
+              "Priklausomai nuo Jūsų paraiškos, mes galime tvarkyti šiuos duomenis:"
+            ],
+            "list": [
+              "Vardas ir pavardė;",
+              "El. pašto adresas ir telefono numeris;",
+              "Automobilio markė ir modelis (registruojantis į treniruotę su automobiliu);",
+              "Palydovų vardai ir pavardės;",
+              "Informacija apie registruotą renginį ir dalyvavimo mokestį;",
+              "Mokėjimų informacija, kurią tvarko mokėjimo paslaugos teikėjas;",
+              "Foto ir vaizdo medžiaga, įrašyta renginio teritorijoje."
+            ]
+          },
+          {
+            "heading": "3. Tvarkymo tikslai ir teisinis pagrindas",
+            "list": [
+              "Paraiškų priėmimas ir dalyvavimo treniruotėse bei renginiuose organizavimas — sutarties vykdymas ir Jūsų duotas sutikimas;",
+              "Dalyvavimo mokesčio ir mokėjimų administravimas, buhalterinės apskaitos ir mokesčių reikalavimų vykdymas — sutarties vykdymas ir teisinė prievolė;",
+              "Susisiekimas dėl paraiškos ir renginio eigos — teisėti interesai;",
+              "Foto ir vaizdo įrašymas bei skelbimas renginio atspindėjimui ir asociacijos veiklos populiarinimui — Jūsų duotas sutikimas."
+            ]
+          },
+          {
+            "heading": "4. Foto ir vaizdas",
+            "paragraphs": [
+              "Renginio teritorija gali būti filmuojama ir fotografuojama. Įrašyta medžiaga gali būti skelbiama asociacijos svetainėje ir socialinių tinklų paskyrose. Jei nenorite, kad Jūsų atvaizdas būtų skelbiamas, prašome apie tai informuoti renginio personalą arba rašyti adresu [biedriba@driftaskola.lv](mailto:biedriba@driftaskola.lv)."
+            ]
+          },
+          {
+            "heading": "5. Duomenų gavėjai",
+            "paragraphs": [
+              "Jūsų duomenis tvarko asociacijos įgaliotas personalas. Mokėjimams vykdyti duomenys perduodami mokėjimo paslaugos teikėjui SEB (techninį sprendimą teikia EveryPay AS). Duomenis galime perduoti ir buhalterinės apskaitos paslaugų teikėjams bei valstybės institucijoms, jei tai numato teisės aktai. Duomenys neperduodami už Europos Sąjungos ir Europos ekonominės erdvės ribų."
+            ]
+          },
+          {
+            "heading": "6. Saugojimo terminas",
+            "paragraphs": [
+              "Asmens duomenis saugome tiek laiko, kiek reikia paraiškos vykdymui ir teisės aktuose nustatytų prievolių (įskaitant buhalterinę apskaitą) vykdymui. Buhalterinės apskaitos pateisinamuosius dokumentus saugome įstatymo nustatytą terminą. Duomenis, tvarkomus sutikimo pagrindu, saugome iki sutikimo atšaukimo."
+            ]
+          },
+          {
+            "heading": "7. Jūsų teisės",
+            "paragraphs": [
+              "Pagal duomenų apsaugos reglamentavimą Jūs turite teisę:"
+            ],
+            "list": [
+              "Susipažinti su savo duomenimis ir gauti jų kopiją;",
+              "Reikalauti duomenų ištaisymo arba ištrynimo;",
+              "Reikalauti apriboti tvarkymą arba nesutikti su tvarkymu;",
+              "Atšaukti duotą sutikimą bet kuriuo metu;",
+              "Pateikti skundą priežiūros institucijai."
+            ],
+            "paragraphsAfter": [
+              "Priežiūros institucija Latvijoje yra Valstybinė duomenų inspekcija ([www.dvi.gov.lv](https://www.dvi.gov.lv))."
+            ]
+          },
+          {
+            "heading": "8. Politikos pakeitimai",
+            "paragraphs": [
+              "Mes galime kartkartėmis atnaujinti šią privatumo politiką. Aktuali versija visada prieinama šiame puslapyje."
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "ziedot": {
+    "heading": "Paaukoti",
+    "p1": "Asociacija «Iespēju Sabiedrība» yra Latvijos Respublikos patvirtinta visuomenei naudinga organizacija, kuri su dėkingumu priima aukas ir paramą mūsų tikslams įgyvendinti.",
+    "p2": "Su jūsų parama galime kurti įtraukesnę, atsakingesnę ir humaniškesnę visuomenę per driftą ir autosportą, padėdami žmonėms tobulėti, įsitraukti ir įžvelgti galimybes ten, kur kiti mato kliūtis.",
+    "amountLabel": "Aukos suma (EUR)",
+    "emailLabel": "El. paštas (jam atsiųsime aukos kvitą)",
+    "nameLabel": "Vardas (neprivaloma)",
+    "messageLabel": "Žinutė, tikslas ar linkėjimas (neprivaloma)",
+    "messagePlaceholder": "Pvz., kam skiriate savo paramą…",
+    "button": "Paaukoti",
+    "privacyPre": "Aukodami sutinkate su ",
+    "privacyLink": "privatumo politika",
+    "privacyPost": ".",
+    "thanksTitle": "Ačiū už jūsų auką!",
+    "thanksText": "Jūsų auka gauta. Aukos kvitą atsiųsime nurodytu el. paštu. Jūsų parama padeda kurti įtraukesnę aplinką per driftą ir autosportą.",
+    "errAmount": "Nurodykite aukos sumą (bent 1 €).",
+    "errEmail": "Nurodykite teisingą el. paštą.",
+    "errGeneric": "Nepavyko. Bandykite dar kartą arba susisiekite su mumis.",
+    "presets": [
+      10,
+      20,
+      50,
+      100,
+      500
+    ],
+    "amountPlaceholder": "Įvesk sumą, kurią nori paaukoti"
+  }
+}

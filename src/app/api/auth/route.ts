@@ -1,58 +1,74 @@
-import { NextRequest, NextResponse } from "next/server";
-import { cookies } from "next/headers";
-import crypto from "crypto";
+import { NextResponse } from "next/server";
+import {
+  clearAdminSession,
+  getAdminAuthConfig,
+  hasSameOriginForAdminMutation,
+  isAdminAuthenticated,
+  matchesAdminPassword,
+  setAdminSession,
+} from "@/lib/adminAccess";
+import { HttpInputError, readJson } from "@/lib/read-json";
 
-const ADMIN_PIN = process.env.ADMIN_PIN || "315931";
+const headers = { "Cache-Control": "no-store" };
 
-function generateToken(): string {
-  return crypto.randomBytes(32).toString("hex");
-}
+export async function POST(request: Request) {
+  if (!hasSameOriginForAdminMutation(request)) {
+    return NextResponse.json({ error: "Pieprasījums nav atļauts." }, { status: 403, headers });
+  }
+  const config = getAdminAuthConfig();
+  if (!config) {
+    return NextResponse.json(
+      { error: "Administratora pieteikšanās pašlaik nav pieejama." },
+      { status: 503, headers }
+    );
+  }
 
-export async function POST(request: NextRequest) {
   try {
-    const body = await request.json();
-    const { pin } = body;
-
-    if (!pin || pin !== ADMIN_PIN) {
+    const expectedBytes = Buffer.byteLength(JSON.stringify({ password: config.password }));
+    const body = await readJson(request, Math.max(4096, expectedBytes));
+    if (
+      typeof body !== "object" ||
+      body === null ||
+      !("password" in body) ||
+      typeof body.password !== "string"
+    ) {
+      throw new HttpInputError(400);
+    }
+    if (!matchesAdminPassword(body.password, config.password)) {
       return NextResponse.json(
-        { error: "Nepareizs PIN kods" },
-        { status: 401 }
+        { error: "Nepareiza parole." },
+        { status: 401, headers }
       );
     }
 
-    const token = generateToken();
-    const cookieStore = await cookies();
-
-    cookieStore.set("admin_token", token, {
-      httpOnly: true,
-      secure: process.env.NODE_ENV === "production",
-      sameSite: "strict",
-      maxAge: 60 * 60 * 4, // 4 hours
-      path: "/",
-    });
-
-    return NextResponse.json({ success: true });
-  } catch {
+    await setAdminSession(config.secret);
+    return NextResponse.json({ success: true }, { headers });
+  } catch (error) {
+    if (error instanceof HttpInputError) {
+      return NextResponse.json(
+        { error: "Nederīgs pieteikšanās pieprasījums." },
+        { status: error.status, headers }
+      );
+    }
     return NextResponse.json(
-      { error: "Kļūda autentifikācijā" },
-      { status: 500 }
+      { error: "Neizdevās pieteikties." },
+      { status: 500, headers }
     );
   }
 }
 
-export async function DELETE() {
-  const cookieStore = await cookies();
-  cookieStore.delete("admin_token");
-  return NextResponse.json({ success: true });
+export async function DELETE(request: Request) {
+  if (!hasSameOriginForAdminMutation(request)) {
+    return NextResponse.json({ error: "Pieprasījums nav atļauts." }, { status: 403, headers });
+  }
+  await clearAdminSession();
+  return NextResponse.json({ success: true }, { headers });
 }
 
 export async function GET() {
-  const cookieStore = await cookies();
-  const token = cookieStore.get("admin_token");
-
-  if (!token?.value) {
-    return NextResponse.json({ authenticated: false }, { status: 401 });
-  }
-
-  return NextResponse.json({ authenticated: true });
+  const authenticated = await isAdminAuthenticated();
+  return NextResponse.json(
+    { authenticated },
+    { status: authenticated ? 200 : 401, headers }
+  );
 }

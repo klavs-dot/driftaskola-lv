@@ -1,0 +1,1018 @@
+{
+  "hero": {
+    "heading": "Drift. Areng. Võimalused.",
+    "subheading": "Turvaline ja kaasav keskkond, kus õppida drifti, tehnikat ja liikumist olenemata vanusest või võimetest.",
+    "description": "Ühing «Iespēju Sabiedrība» arendab drifti, aktiivset puhkust ja mootorispordi tegevusi lastele, noortele, täiskasvanutele ja puuetega inimestele. Korraldame treeninguid «Wolftrike» drifti kartingutega, drifti simulaatoritega ja päris autodega turvalises, suletud keskkonnas, et huvi kiiruse ja tehnika vastu kujuneks oskusteks, distsipliiniks ja enesekindluseks.",
+    "ctaPrimary": "Uuri lähemalt",
+    "ctaSecondary": "Võta meiega ühendust"
+  },
+  "programs": {
+    "sectionTitle": "Ühiskondliku kasu tegevused",
+    "subtitle": "Turvalised, kaasavad ja harivad tegevused — esimesest kokkupuutest driftiga kuni tehniliste oskusteni.",
+    "items": [
+      {
+        "title": "Tasuta treeningud «Wolftrike» drifti kartingutega",
+        "image": "/programmas-kartingi.jpg",
+        "paragraphs": [
+          "Koostöös «Wolftrike» ja «Drift Arena» ettevõtetega korraldab ühing tasuta treeninguid ja kaasavaid üritusi spetsiaalselt kohandatud drifti kartingutega.",
+          "Tegevused on mõeldud lastele, noortele, täiskasvanutele ja ratastoolis inimestele, andes võimaluse turvalises keskkonnas õppida külglibisemise põhitõdesid, arendada reaktsiooni, koordinatsiooni ja usku oma võimetesse."
+        ],
+        "audience": [
+          "children",
+          "youth",
+          "adults",
+          "wheelchair"
+        ]
+      },
+      {
+        "title": "Drifti treeningud päris autoga Kuramaal",
+        "image": "/programmas-drifts.jpg",
+        "paragraphs": [
+          "Ühing korraldab drifti treeninguid päris autodega suletud ja turvalises keskkonnas Kuramaal, järgides autospordi ohutuspõhimõtteid ja reegleid.",
+          "Nende treeningute eesmärk on anda võimalus õppida külglibisemise kontrolli, trajektoore, kiirusetaju ja vastutustundlikku sõitu legaalses keskkonnas, suunates huvi kiiruse vastu tänavatelt turvalisele treeningplatsile."
+        ],
+        "audience": [
+          "children",
+          "youth",
+          "adults",
+          "wheelchair"
+        ]
+      },
+      {
+        "title": "Drifti simulaator päris auto baasil",
+        "image": "/programmas-simulators.jpg",
+        "paragraphs": [
+          "Ühing pakub harivaid tunde drifti simulaatoriga, mis on ehitatud päris auto baasile.",
+          "Simulaator võimaldab lastel ja noortel turvaliselt õppida esimesi samme driftis, treenida reaktsiooni, keskendumist, rooli ja pedaalide kontrolli, näidates samal ajal, et videomängud ja simulaatorid võivad olla ka tervislik ja kasulik oskuste arendamise viis."
+        ],
+        "audience": [
+          "children",
+          "youth",
+          "adults",
+          "wheelchair"
+        ]
+      },
+      {
+        "title": "Mehaanikatunnid lastele ja noortele",
+        "image": "/programmas-mehanika.jpg",
+        "paragraphs": [
+          "Ühing korraldab harivaid mehaanikatunde, kus lapsed ja noored saavad tundma õppida auto, mootori, pidurite, vedrustuse ja teiste tehniliste süsteemide tööd.",
+          "Need tunnid arendavad praktilist mõtlemist, kannatlikkust ja huvi tehnika, mehaanika, inseneeria ja autospordi vastu, aidates mõista mitte ainult seda, kuidas sõita, vaid ka seda, mis toimub kere all."
+        ],
+        "audience": [
+          "children",
+          "youth",
+          "adults",
+          "wheelchair"
+        ]
+      }
+    ]
+  },
+  "parBiedribu": {
+    "sectionTitle": "Ühingust",
+    "intro": "Ühing «Iespēju Sabiedrība» on loodud eesmärgiga arendada, toetada ja populariseerida aktiivset puhkust, sporti ja mootorisporti kui kättesaadavat, harivat ja kaasavat keskkonda erinevatele ühiskonnagruppidele.",
+    "cards": [
+      {
+        "title": "Drift kõigile vanuserühmadele",
+        "text": "Meie peamine prioriteet on populariseerida drifti kõigile vanuserühmadele, eriti alustades lastest ja noortest. Soovime näidata, et drift ei ole ainult autospordi distsipliin, vaid ka viis arendada koordinatsiooni, reaktsiooni, ruumilist mõtlemist, distsipliini ja tehnika mõistmist."
+      },
+      {
+        "title": "Külglibisemise põhitõed juba lapsepõlvest",
+        "text": "Koostöös «Wolftrike» ja «Drift Arena» ettevõtetega arendab ühing tunde spetsiaalsete drifti kartingutega, et lapsed saaksid juba esimese klassi east turvalises ja kontrollitud keskkonnas õppida külglibisemise põhiprintsiipe. Sellised tunnid aitavad lastel mõista liikumist, tasakaalu, trajektoori, kiiruse kontrolli ja vastutustundlikku tegutsemist rooli taga, arendades samal ajal keskendumist, enesedistsipliini ja usku oma võimetesse."
+      },
+      {
+        "title": "Videomängude ja simulaatorite tervislik kasutamine",
+        "text": "Ühingu tegevuses on oluline roll ka videomängude ja simulaatorite tervislikul ja sihipärasel kasutamisel. Usume, et lapsed ja noored saavad simulaatoreid kasutades omandada praktilisi oskusi, mis aitavad hiljem mõista sõitmise põhitõdesid, ohutust, liikumist ja tehnika toimimist reaalses keskkonnas."
+      },
+      {
+        "title": "Turvalised drifti treeningud Kuramaal",
+        "text": "Üks ühingu olulisi eesmärke on ka korraldada drifti treeninguid Kuramaa piirkonnas autodega turvalises, kontrollitud ja suletud keskkonnas, järgides kõiki Läti Autoföderatsiooni Drifti komisjoni reegleid. Enne ühingu loomist olid Kuramaa piirkonnas sellised võimalused väga piiratud või praktiliselt kättesaamatud, seetõttu soovib ühing luua legaalse ja korrastatud keskkonna, kus noored ja autospordi entusiastid saavad vastutustundlikult treenida."
+      },
+      {
+        "title": "Tänavatelt turvalisse keskkonda",
+        "text": "Selline lähenemine aitab suunata huvi kiiruse, autode ja külglibisemise vastu tänavatelt selleks ette nähtud kohta. Selle asemel, et liikluses riskida, antakse noortele ja huvilistele võimalus õppida turvaliselt, kogenud inimeste järelevalve all ja selgete reeglite järgi. See soodustab vastutustundlikumat suhtumist sõitmisse, vähendab soovi ennast avalikel teedel näidata ja aitab kujundada tervislikumat autospordi kultuuri piirkonnas."
+      },
+      {
+        "title": "Kaasav ühiskond",
+        "text": "Oma tegevustes mõtleme eriti ka lastele, noortele ja puuetega inimestele, sealhulgas liikumis-, nägemis- või kuulmispuudega inimestele. Sport, liikumine ja tehnika võivad olla mitte ainult kaasahaarav vaba aja tegevus, vaid ka viis arendada enesekindlust, julgust, koostööd ja huvi tehnilise mõtlemise vastu."
+      },
+      {
+        "title": "Kättesaadavus igaühele",
+        "text": "Ühingu tegevuse aluseks on idee kaasavast ühiskonnast, kus igaühel on võimalus osaleda, proovida uusi tegevusi ja tunda end kuuluvana. Soovime soodustada selliste tegevuste, taristu ja tehnika kättesaadavust, mis annab võimaluse spordis ja aktiivses puhkuses osaleda ka neil inimestel, kellel igapäevaselt on sellised võimalused sageli piiratud."
+      },
+      {
+        "title": "Tehnika, liikumine ja tervislik eluviis",
+        "text": "Pöörame erilist tähelepanu mootorispordi ja tehniliste tegevuste populariseerimisele turvalises ja kontrollitud keskkonnas. Praktiliste tundide, koolituste, drifti simulaatorite, spetsiaalsete drifti kartingute, autotreeningute ja teiste kogemustegevuste kaudu soodustame huvi tehnika ja materjalide ehituse, liikumise, ohutuse ja tervisliku eluviisi vastu."
+      },
+      {
+        "title": "Meie eesmärk",
+        "text": "Meie eesmärk on luua keskkond, kus drift, sport, tehnika ja aktiivne puhkus muutuvad kättesaadavaks laiemale ühiskonnale, olenemata vanusest, kogemusest või füüsilistest võimalustest."
+      }
+    ],
+    "founder": {
+      "label": "Asutaja ja idee autor",
+      "name": "Klāvs Ašmanis",
+      "imagePlaceholder": "Klāvs Ašmanise foto",
+      "image": "/about-klavs.jpg",
+      "paragraphs": [
+        "Ühingu «Iespēju Sabiedrība» asutaja ja idee autor on Klāvs Ašmanis.",
+        "Klāvs on Liepāja ettevõtja, autospordi entusiast ja inimene, kes on pikalt töötanud idee kallal luua keskkond, kus drift, liikumine ja tehnika on kättesaadavad mitte ainult professionaalsetele sportlastele, vaid ka lastele, noortele ja inimestele, kellel seni on sellised võimalused olnud piiratud.",
+        "Klāvs on ka «Wolftrike» drifti kartingute tootja. Selle toote arendamise käigus sai ta kiiresti aru, et drifti kartingud võivad sobida mitte ainult meelelahutuseks ja treeninguteks, vaid ka ratastoolis inimestele. Tänaseks on «Drift Arena» kogemus arenenud nii kaugele, et ratastoolis inimesed saavad täisväärtuslikult osaleda sõitudes koos teiste osalejatega, tundmata end eraldatuna või piiratuna.",
+        "Klāvsi nägemus on arendada seda võimalust veelgi edasi ühingu abiga, alates esimestest külglibisemise tundidest lastele ja erinevate võimetega inimestele kuni reaalse autospordi keskkonnani. Maailmas on juba näiteid, kus väga raskete füüsiliste piirangutega inimesed, sealhulgas kätetud sõitjad, suudavad autospordis osaleda, kui luuakse sobiv tehnika, turvaline keskkond ja õige tugisüsteem.",
+        "Just seetõttu ei ole «Iespēju Sabiedrība» ainult drifti või mootorispordi ühing. See on algatus võimaluste, julguse ja kaasamise nimel. Veendumusest, et liikumine, tehnika ja adrenaliin võivad olla kättesaadavad palju laiemale inimeste ringile, kui leidub inimesi, kes on valmis keskkonda kohandama, laiemalt mõtlema ja uskuma, et «võimatu» tähendab sageli vaid seda, et lahendust ei ole veel leitud.",
+        "Klāvs ei ole sellel teel üksi. Koos temaga on koostööpartnerid, ühing «Latvia Drift», ettevõtete «Wolftrike» ja «Drift Arena» meeskonnad, samuti sõbrad ja mõttekaaslased, kes usuvad, et autosport võib olla kättesaadav, turvaline ja inspireeriv palju laiemale ühiskonnaosale."
+      ]
+    }
+  },
+  "members": {
+    "sectionTitle": "Meeskond ja liikmed",
+    "intro": "Ühingu «Iespēju Sabiedrība» moodustavad juhatuse liige, hääleõiguslikud liikmed ja toetajaliikmed. Ühingu tegevus korraldatakse vastavalt selle põhikirjas määratud eesmärkidele ja ülesannetele.",
+    "board": {
+      "title": "Juhatuse liige",
+      "member": {
+        "name": "Klāvs Ašmanis",
+        "role": "Juhatuse liige",
+        "description": "Ühingu asutaja ja idee autor. Vastutab ühingu strateegilise suuna, projektide arendamise ja partneritega koostöö eest.",
+        "photo": "/biedri-klavs.jpg"
+      }
+    },
+    "voting": {
+      "title": "Hääleõiguslikud liikmed",
+      "members": [
+        {
+          "name": "Klāvs Ašmanis",
+          "role": "Roll: asutaja, projektide arendamine ja autospordi suund.",
+          "photo": "/biedri-klavs.jpg"
+        },
+        {
+          "name": "Kristaps Andrejevs",
+          "role": "Roll: ühingu liige, projektide ja tegevuste toetamine.",
+          "photo": "/biedri-kristaps.jpg"
+        },
+        {
+          "name": "Roberts Trumars",
+          "role": "Roll: ühingu liige, tehniliste ja korralduslike tegevuste toetamine.",
+          "photo": "/biedri-roberts.jpg"
+        },
+        {
+          "name": "Margarita Henzele",
+          "role": "Roll: ühingu liige, administratiivsete ja korralduslike protsesside toetamine.",
+          "photo": "/biedri-margarita.jpg"
+        }
+      ]
+    },
+    "supporters": {
+      "title": "Toetajaliikmed",
+      "note": "Toetajaliikmete nimekirja täiendatakse."
+    },
+    "membershipFee": 10,
+    "countLabel": "Koos oleme juba {count} liiget",
+    "ctaLabel": "Hakka liikmeks",
+    "moreLabel": "Loe rohkem"
+  },
+  "musuDraugi": {
+    "sectionTitle": "Meie sõbrad",
+    "intro": "Ühingu «Iespēju Sabiedrība» tegevust aitavad ellu viia koostööpartnerid, toetajad ja mõttekaaslased, kes usuvad meie eesmärkidesse ja aitavad luua turvalist, kaasavat ja harivat keskkonda.",
+    "partners": [
+      {
+        "name": "Wolftrike",
+        "logo": "/wolftrike-logo-white.png",
+        "url": "https://www.wolftrike.eu",
+        "dark": true
+      },
+      {
+        "name": "Drift Arena",
+        "logo": "/drift-arena-logo.png",
+        "url": "https://www.driftarena.com"
+      },
+      {
+        "name": "Latvia Drift",
+        "logo": "/drift-latvia-logo.png",
+        "url": "https://www.driftlatvia.com"
+      },
+      {
+        "name": "Latvijas Automobiļu Federācija (LAF)",
+        "logo": "/laf-logo.png",
+        "url": "https://laf.lv/sports/drifta-un-dragreisa-komisija/"
+      },
+      {
+        "name": "Liepājas Ras",
+        "logo": "/liepajas-ras-logo.png",
+        "url": "https://liepajasras.lv/"
+      }
+    ]
+  },
+  "about": {
+    "sectionTitle": "Ühingust «Iespēju Sabiedrība»",
+    "whoWeAre": {
+      "title": "Kes me oleme",
+      "text1": "Oleme ühing, mis on pühendunud aktiivse puhkuse, spordi ja tehnilise mõtlemise populariseerimisele. Meie eesmärk on soodustada noorte kaasamist ja isiklikku arengut autospordi ja drifti suunal. Innovaatiliste õppeprogrammide ja päris simulaatoritega harjutamise kaudu avame ukse maailma, kus lihtsad algprintsiibid ühenduvad kõrge tehnilise oskusega.",
+      "text2": "Ühingu tegevust korraldab ja kõiki meie projekte viib ellu energiline meeskond, tagades turvalise, väärtusliku ja inspireeriva keskkonna igale osalejale. Usume, et autosport võib muuta elusid ja kujundada tuleviku liidreid."
+    },
+    "whyCreated": {
+      "title": "Miks me oleme loodud",
+      "text": "Ühing «Iespēju Sabiedrība» asutati selge eesmärgiga — anda lastele, noortele ja puuetega inimestele võimalus kogeda autospordi maailma võrdselt. Usume, et anne ja ilu ei sõltu vanusest ega füüsilistest võimalustest.",
+      "audienceTitle": "Kelle heaks me töötame:",
+      "audiences": [
+        "Lapsed alates 1. klassist",
+        "Noored ja noored täiskasvanud",
+        "Ratastoolis ja puuetega inimesed",
+        "Kõik huvilised, kes otsivad uusi väljakutseid"
+      ]
+    },
+    "whatWeGive": {
+      "title": "Mida me soovime anda",
+      "text": "Driftimine ja autosport ei ole ainult sõitmisest. See on arengust, eneseavastamisest ja võimaluste saamisest. Püüame anda oma osalejatele:",
+      "items": [
+        {
+          "bold": "Enesekindlust",
+          "text": "— iga osaleja on väärtuslik ja võimekas"
+        },
+        {
+          "bold": "Distsipliini ja vastutust",
+          "text": "— põhjalikud ja vajalikud tegutsemisoskused"
+        },
+        {
+          "bold": "Koordinatsiooni ja oskusi",
+          "text": "— reaalsed, olulised tehnilised oskused"
+        },
+        {
+          "bold": "Rõõmu ja motivatsiooni",
+          "text": "— see, mis teeb elu mõtestatuks"
+        }
+      ]
+    },
+    "whyDrift": {
+      "title": "Miks drift",
+      "text1": "Drift ja autospordi simulatsioonid ei ole ainult köitev väljakutse — need on sihipärane vahend isiklikuks ja intellektuaalseks arenguks. Simulaator pakub turvalist, kontrollitud keskkonda, kus igaüks saab õppida ilma riskita, eksperimenteerida ilma hirmuta ja areneda iga sessiooniga.",
+      "text2": "Tehniliste nõudmiste, strateegiliste otsuste tegemise oskuste ja distsiplineeritud harjutuste kaudu saab driftist eluõpetus. See õpetab kooskõla meele, keha ja varustuse vahel — põhimõtteid, mis kanduvad üle igale elu valdkonnale."
+    }
+  },
+  "mission": {
+    "sectionTitle": "Meie missioon, visioon ja väärtused",
+    "mission": {
+      "title": "Missioon",
+      "text": "Anda igaühele — olenemata vanusest, füüsilistest võimetest või kogemusest — võimalus tundma õppida autospordi maailma, omandada drifti oskusi ja areneda turvalises, motiveerivas ja harivas keskkonnas."
+    },
+    "vision": {
+      "title": "Visioon",
+      "text": "Saada Läti juhtivaks kaasavaks autospordi haridusplatvormiks, kus drift on vahend noorte arenguks, motivatsiooniks ja sotsiaalseks lõimumiseks."
+    },
+    "values": {
+      "title": "Väärtused",
+      "text": "Põhimõtted, mis ühendavad meie kogukonda ja juhivad meie otsuseid:",
+      "items": [
+        "Võimalused",
+        "Kaasamine",
+        "Ohutus",
+        "Areng",
+        "Motivatsioon",
+        "Tehniline haridus",
+        "Liikumine ja tervislik eluviis"
+      ]
+    },
+    "bottomText": "Meie ühing on rajatud tugevatele väärtustele, mille järgi me iga päev elame. Iga osaleja on tähtis ja me võtame endale kohustuse tagada turvaline, kaasav ja motiveeriv keskkond kasvuks ja arenguks."
+  },
+  "activities": {
+    "sectionTitle": "Mida me teeme",
+    "items": [
+      {
+        "title": "Drifti õpe lastele ja noortele",
+        "description": "Õpetame drifti arusaadaval, kaasahaaraval ja turvalisel viisil. Lapsed saavad drifti põhitõdesid hakata õppima juba 1. klassi east — samm-sammult, individuaalse lähenemise ja professionaalse juhendamisega."
+      },
+      {
+        "title": "Drifti kolmrattalised — esimesed sammud",
+        "description": "Drifti kolmrattalised on ideaalne viis, kuidas lapsed saavad tundma õppida külglibisemise tunnet. Need arendavad tasakaalu, koordinatsiooni ja vaimustust liikumise üle — kõik toimub turvalises ja kontrollitud keskkonnas."
+      },
+      {
+        "title": "Drifti simulaator",
+        "description": "Meie simulaator on ehitatud nagu päris auto — rooli, pedaalide ja realistliku visuaalse kogemusega. See aitab mõista trajektoore, reaktsiooni ja auto kontrolli enne päris rajale minekut."
+      },
+      {
+        "title": "Teooriatunnid",
+        "description": "Anname teoreetilisi teadmisi drifti tehnikast, sõiduki kontrollist, ohutusest, trajektooridest ja mehhanismide mõistmisest. Teooria ja praktika käivad käsikäes."
+      },
+      {
+        "title": "Noorte motiveerimine",
+        "description": "Inspireerime noori saavutama rohkem — nii autospordis kui ka elus. Arendame distsipliini, sihikindlust, enesekindlust ja meeskonnavaimu."
+      },
+      {
+        "title": "Kättesaadavus ratastoolis inimestele",
+        "description": "Oleme loonud võimaluse driftida ka liikumispuudega inimestele. Igaühel on õigus kogeda autospordi emotsioone ja adrenaliini."
+      },
+      {
+        "title": "Üritused ja näidissõidud",
+        "description": "Korraldame avalikke üritusi, näidissõite ja tutvustustunde, et autospordi rõõmu saaks kogeda igaüks."
+      },
+      {
+        "title": "Turvaline keskkond",
+        "description": "Ohutus on meie prioriteet. Kõik tegevused toimuvad kontrollitud keskkonnas professionaalse varustusega ja kogenud instruktorite juhendamisel."
+      }
+    ]
+  },
+  "whyMatters": {
+    "sectionTitle": "Miks see on oluline",
+    "points": [
+      "Lapsed ja noored vajavad kaasahaaravaid ja mõtestatud tegevusi, mis tekitavad huvi, motivatsiooni ja kuuluvustunnet. Drift on just selline tegevus — dünaamiline, kaasahaarav ja arendav.",
+      "Drift arendab õiges keskkonnas distsipliini, koordinatsiooni, reaktsiooni, tehnilist mõtlemist ja enesekindlust. Need on oskused, mis tulevad kasuks igas elu valdkonnas.",
+      "Simulaatorid ja tehnika tekitavad huvi inseneeria, füüsika ja liikumise vastu — see on sild kirgliku huvi ja hariduse vahel.",
+      "Kättesaadavus liikumispuudega inimestele loob tõeliselt väärtuslikke võimalusi — võimaluse olla osa millestki suuremast, võimaluse ületada takistusi ja tunda vabadust.",
+      "Autosport võib olla mitte ainult meelelahutus, vaid ka haridus, motivatsioon ja sotsiaalne lõimumine. Usume, et igaühel on õigus nendele võimalustele."
+    ]
+  },
+  "inclusive": {
+    "heading": "Drift on kättesaadav igaühele",
+    "subheading": "Kaasamine ja kättesaadavus on meie põhiväärtused",
+    "paragraphs": [
+      "Ühing \"Iespēju Sabiedrība\" on loonud võimaluse kogeda drifti emotsioone ka ratastoolis inimestele. See ei ole ainult unistus — see on reaalsus, mida me iga päev loome.",
+      "Usume, et füüsilised barjäärid ei tohi takistada võimalust tunda kiirust, adrenaliini ja autospordi rõõmu. Iga inimene väärib sellist kogemust, olenemata sellest, milline on tema keha või mida see suudab teha.",
+      "Kohandatud varustuse ja individuaalse lähenemisega tagame, et igaüks saab saada osaks drifti maailmast. Meie meeskond töötab selle nimel, et leida igaühele tema tee selle erilise spordiala juurde.",
+      "See ei ole ainult sõitmisest — see on vabadusest, julgusest, enesekindlusest ja kuuluvusest. See on tundest \"ma suudan\" ja \"ma olen osa millestki suuremast\".",
+      "Loome keskkonna, kus iga inimest väärtustatakse ja toetatakse. Siin ei ole sa ainult driftija — sa oled teretulnud, sa oled tähtis, sa oled meie meeskonna osa."
+    ]
+  },
+  "youth": {
+    "sectionTitle": "Tunnid lastele ja noortele",
+    "subtitle": "Spetsiaalselt välja töötatud programm, mis inspireerib ja arendab uue põlvkonna drifti entusiaste",
+    "contentBlocks": [
+      {
+        "title": "Mis vanusest",
+        "description": "Drifti põhitõdesid saab hakata õppima juba 1. klassi east (~7 aastat). Igale lapsele tagatakse individuaalne lähenemine vastavalt tema vanusele ja oskuste tasemele."
+      },
+      {
+        "title": "Mida õpitakse",
+        "description": "Drifti põhitehnikat, sõiduki kontrolli, trajektoori mõistmist, ohutuspõhimõtteid ja tehnilist mõtlemist."
+      },
+      {
+        "title": "Milliseid oskusi arendab",
+        "description": "Koordinatsiooni, reaktsioonikiirust, distsipliini, sihikindlust, enesekindlust, meeskonnatööd ja tehnilist mõistmist."
+      }
+    ],
+    "additionalBlocks": [
+      {
+        "title": "Kuidas käib samm-sammult",
+        "description": "Alustame teooria ja simulaatoriga, jätkame drifti kolmrattalistega ning liigume järk-järgult reaalse drifti kogemuse juurde. Iga samm on läbimõeldud ja turvaline."
+      },
+      {
+        "title": "Teooria + praktika",
+        "description": "Teoreetilised teadmised füüsikast, mehaanikast ja liikumisest ühendatakse praktilise kogemusega — nii tekib sügavam mõistmine ja tõeline huvi."
+      },
+      {
+        "title": "Motivatsioon ja iseloom",
+        "description": "Drifti õppimine õpetab mitte alla andma, väljakutseid vastu võtma ja oma jõududesse uskuma — need on väärtused, mis tulevad kasuks kogu elus."
+      }
+    ]
+  },
+  "simulator": {
+    "sectionTitle": "Drifti simulaator",
+    "subtitle": "Realistlik kogemus, kus saavad alguse uue põlvkonna drifti anded",
+    "features": [
+      {
+        "title": "Realistlik varustus",
+        "description": "Sportrool, pedaalid, käigukast ja visuaalne kogemus, mis on maksimaalselt lähedane päris sõitmisele"
+      },
+      {
+        "title": "Dünaamika mõistmine",
+        "description": "Õppida õigeid trajektoore, treenida reaktsiooni ja tunnetada auto kontrolli turvalistes tingimustes"
+      },
+      {
+        "title": "Ideaalne alguseks",
+        "description": "Drifti maailm avaneb nii kogenutele kui ka täiesti algajatele — õppida vigadest ilma igasuguse riskita"
+      },
+      {
+        "title": "Koht, kus unistused algavad",
+        "description": "Sobib õppimiseks, tutvumiseks ja kirgliku huvi tekkeks — simulaator on koht, kus algavad unistused driftist"
+      }
+    ],
+    "bottomText": "Meie drifti simulaator on ehitatud nagu päris auto — sportrooli, pedaalide, käigukasti ja realistliku visuaalse kogemusega, mis on maksimaalselt lähedane päris sõitmisele. See on ideaalne viis siseneda drifti maailma turvalistes tingimustes ja luua alus edasiseks arenguks."
+  },
+  "tricycles": {
+    "sectionTitle": "Drifti kolmrattalised",
+    "subtitle": "Esimene samm driftis — kaasahaarav, turvaline ja rõõmu täis",
+    "introText": "Drifti kolmrattalised on kaasahaarav ja arusaadav viis, kuidas lapsed saavad esimest korda tundma õppida drifti tunnet. Need on spetsiaalselt välja töötatud nii, et tagarattad võimaldavad hõlpsalt alustada külglibisemist. Kolmrattalised aitavad arendada arusaama sõiduki käitumisest ja on ideaalne lähtepunkt drifti kooli programmis.",
+    "highlights": [
+      {
+        "title": "Kaasahaarav tutvumine",
+        "description": "Spetsiaalselt välja töötatud drifti kolmrattalised, mis võimaldavad lastel esimest korda tunda drifti tunnet turvalistes ja kontrollitud tingimustes"
+      },
+      {
+        "title": "Turvalisus ja kontroll",
+        "description": "Kolmrattalised on turvalised, kergesti juhitavad ja sobivad isegi kõige väiksematele — need aitavad arendada tasakaalutaju ja liigutuste koordinatsiooni"
+      },
+      {
+        "title": "Rõõm ja motivatsioon",
+        "description": "Drifti kolmrattalistega sõitmine tekitab tohutut vaimustust — see on motivatsioon jätkata, õppida ja saavutada drifti maailmas rohkem"
+      },
+      {
+        "title": "Alus edasiseks arenguks",
+        "description": "See on ideaalne esimene kogemus, mis loob aluse edasiseks arenguks ja edukaks üleminekuks keerukamatele drifti tasemetele"
+      }
+    ],
+    "bottomHeading": "Drifti kolmrattalised — algus suurtele unistustele driftis",
+    "bottomText": "Valige kogemus, mis inspireerib ja motiveerib teie last. Drifti kolmrattalised on lähtepunkt, et tundma õppida liikumise dünaamikat, tunnetada kontrolli ja saada enesekindlust sõiduki juhtimise kunstis."
+  },
+  "callToAction": {
+    "heading": "Ole osa meie loost",
+    "subheading": "Liitu, toeta või tee meiega koostööd",
+    "cards": [
+      {
+        "title": "Registreeri lapsi ja noori",
+        "description": "Kui sind või sinu last huvitab drift, simulaatorid ja autosport — võta meiega ühendust. Aitame leida sobivaima programmi ja lähtepunkti."
+      },
+      {
+        "title": "Toeta ühingu algatusi",
+        "description": "Iga toetus — nii rahaline kui ka materiaalne — aitab meil jätkata tööd, arendada taristut ja tagada kättesaadavust üha laiemale inimeste ringile."
+      },
+      {
+        "title": "Tee koostööd",
+        "description": "Kutsume koole, omavalitsusi, ettevõtteid ja organisatsioone tegema koostööd ühiste projektide loomisel. Koos suudame rohkem."
+      }
+    ]
+  },
+  "contact": {
+    "heading": "Võta meiega ühendust",
+    "orgName": "Ühing \"Iespēju Sabiedrība\"",
+    "regNumber": "40008341122",
+    "publicBenefitStatus": "Kehtiv, 03.03.2025.",
+    "address": "Ganību iela 197/205\nLiepāja, LV-3407",
+    "email": "biedriba@driftaskola.lv",
+    "bankAccount": "LV57UNLA0055004918525",
+    "logo": "/iespeju-sabiedriba-logo.png"
+  },
+  "trainingSignup": {
+    "heading": "Registreeru drifti treeningule",
+    "intro": "Vali, kas osaled oma autoga või tuled kaaslasena. Täida avaldus ja tasu osalustasu.",
+    "withCar": {
+      "title": "Drifti treening",
+      "subtitle": "Auto + juht",
+      "memberPrice": 50,
+      "nonMemberPrice": 70,
+      "addVisitorPrice": 5,
+      "memberNote": "Liikme staatust kontrollitakse automaatselt nime, perekonnanime, e-posti ja telefoni järgi. Kui andmed ei kattu liikmeregistriga, ei saa avaldust liikmehinnaga esitada."
+    },
+    "asVisitor": {
+      "title": "Kaaslane",
+      "subtitle": "Osaleja kaaslane — pere, sõbrad, mehaanik",
+      "price": 5
+    },
+    "rules": [
+      "Kiivri kandmine on kohustuslik, see peab olema ka kinnitatud.",
+      "Sõidu ajal on turvavöö kasutamine kohustuslik — ka kaassõitjatele.",
+      "Külglibisemist tohib teha ainult selleks määratud tsoonis.",
+      "Mujal territooriumil ei tohi maksimaalne sõidukiirus ületada 15 km/h.",
+      "Sõita tohib ainult tähistatud teedel ja marsruutidel — polügooni töötsoonidesse sisenemine ja kokkulepitud alalt lahkumine on keelatud.",
+      "Pealtvaatajad ja kaaslased tohivad viibida ainult selleks määratud ohutustsoonides.",
+      "Auto teenindustsoonis on auto all soovitatav plastist banner.",
+      "Polügooni tehnika, seadmete ja materjalide puudutamine või kahjustamine on keelatud.",
+      "Territooriumil on keelatud suitsetada igasuguseid elektroonilisi sigarette ja tubakatooteid.",
+      "Lahtine tuli on keelatud; kütust ja õlisid tohib hoida ainult kindlalt suletud mahutites.",
+      "Kütuse, õlide või muude tehniliste vedelike mahavalamine on keelatud; kõik jäätmed tuleb kokku korjata.",
+      "Territooriumil on keelatud tarvitada alkoholi ja joovastavaid aineid; nende mõju all sõiduki juhtimine on keelatud.",
+      "Järgida tuleb Läti Autoföderatsiooni drifti komisjoni ohutusnõudeid ja polügooni personali juhiseid.",
+      "Igast õnnetusest või kahjustusest tuleb viivitamatult teavitada korraldajat.",
+      "Iga juht vastutab oma kaaslaste eest — kaaslaste rikkumiste tõttu jätab korraldaja endale õiguse eemaldada ka juht või keelduda registreerimisest järgmistel üritustel.",
+      "Sõltuvalt rikkumisest on ühingu töötajatel õigus otsustada isik territooriumilt välja saata ja edaspidi keelata tal üritustel osalemine."
+    ],
+    "consentRules": "Nõustun reeglitega.",
+    "consentData": "Nõustun andmete töötlemisega ja sellega, et territooriumil võidakse filmida ja avaldada.",
+    "privacyUrl": "/privatuma-politika"
+  },
+  "ui": {
+    "nav": {
+      "home": "Avaleht",
+      "programs": "Programmid",
+      "about": "Ühingust",
+      "members": "Liikmed",
+      "friends": "Meie sõbrad",
+      "contacts": "Kontaktid",
+      "openMenu": "Ava menüü",
+      "language": "Keel",
+      "donate": "Anneta",
+      "calendarBtn": "Kalender ja treeningud"
+    },
+    "footer": {
+      "tagline": "Ühing «Iespēju Sabiedrība» — drift kui arengu, inspiratsiooni ja võimaluste platvorm.",
+      "navHeading": "Navigatsioon",
+      "legalHeading": "Juriidiline teave",
+      "infoHeading": "Teave",
+      "orgName": "Ühing «Iespēju Sabiedrība»",
+      "regLabel": "Reg. nr.",
+      "addressLabel": "Aadress",
+      "emailLabel": "E-post",
+      "copyright": "© 2024–{year} Ühing «Iespēju Sabiedrība» | Reg. nr. 40008341122 | Ganību iela 197/205, Liepāja, LV-3407",
+      "legalLinks": {
+        "norekinuKartiba": "Maksekord",
+        "atteikumaTiesibas": "Taganemisõigus ja tagastamine",
+        "lietosanasNoteikumi": "Kasutustingimused",
+        "privatumaPolitika": "Privaatsuspoliitika"
+      }
+    },
+    "hero": {
+      "scrollDown": "Keri allapoole"
+    },
+    "home": {
+      "ctaTitle": "Registreeru drifti treeningule",
+      "ctaText": "Osalejana (oma autoga) või kaaslasena — täida avaldus ja registreeru treeningule.",
+      "ctaButton": "Registreeru",
+      "cardCta": "Vaata",
+      "cards": [
+        {
+          "href": "/par-biedribu",
+          "title": "Ühingust",
+          "desc": "Meie eesmärgid, väärtused ja asutaja lugu."
+        },
+        {
+          "href": "/programmas",
+          "title": "Programmid",
+          "desc": "Treeningud kartingute ja autoga, drifti simulaator ja mehaanikatunnid."
+        },
+        {
+          "href": "/biedri",
+          "title": "Meeskond ja liikmed",
+          "desc": "Ühingu koosseis ja kuidas saada liikmeks."
+        },
+        {
+          "href": "/musu-draugi",
+          "title": "Meie sõbrad",
+          "desc": "Koostööpartnerid ja toetajad."
+        },
+        {
+          "href": "/kontakti",
+          "title": "Kontaktid",
+          "desc": "Võta meiega ühendust."
+        },
+        {
+          "href": "/ziedot",
+          "title": "Anneta",
+          "desc": "Toeta meie tööd annetusega ja aita luua kaasavat keskkonda."
+        }
+      ]
+    },
+    "programs": {
+      "audienceTitle": "Kellele mõeldud",
+      "imageSoon": "Pilt varsti",
+      "audience": {
+        "children": "Lapsed",
+        "youth": "Noored",
+        "adults": "Täiskasvanud",
+        "wheelchair": "Ratastoolis inimesed"
+      }
+    },
+    "contact": {
+      "regLabel": "Registreerimisnumber",
+      "publicBenefitLabel": "Ühiskondliku kasu organisatsiooni staatus",
+      "addressLabel": "Juriidiline aadress",
+      "emailLabel": "E-post",
+      "bankLabel": "Pangakonto"
+    },
+    "membersModal": {
+      "ariaLabel": "Liikme avalduse ankeet",
+      "close": "Sulge",
+      "title": "Hakka liikmeks",
+      "subtitle": "Avaldus liikmeks astumiseks ühingusse «Iespēju Sabiedrība»",
+      "successText": "Aitäh! Teie avaldus on kätte saadud. Me võtame Teiega ühendust.",
+      "typeLegend": "Avalduse liik",
+      "typeFiziska": "Füüsiline isik",
+      "typeJuridiska": "Juriidiline isik",
+      "vards": "Eesnimi",
+      "uzvards": "Perekonnanimi",
+      "deklaretaAdrese": "Registreeritud aadress",
+      "personasKods": "Isikukood",
+      "epasts": "E-post",
+      "telefons": "Telefoninumber",
+      "organizacija": "Organisatsiooni / ettevõtte nimi",
+      "regNumurs": "Registreerimisnumber",
+      "juridiskaAdrese": "Juriidiline aadress",
+      "parstavjaVards": "Esindaja eesnimi",
+      "parstavjaUzvards": "Esindaja perekonnanimi",
+      "parstavjaPersonasKods": "Esindaja isikukood",
+      "publicityLegend": "Avaldamine jaotises «Meeskond ja liikmed»",
+      "publicityPublicet": "Näita mu nime jaotises «Liikmed»",
+      "publicityCenzet": "Tsenseeri mu nime jaotises «Liikmed»",
+      "publicityPublicetOrg": "Näita meie nime jaotises «Liikmed»",
+      "publicityCenzetOrg": "Tsenseeri meie nime jaotises «Liikmed»",
+      "consent": "Kinnitan, et esitatud teave on tõene, ja nõustun, et ühing «Iespēju Sabiedrība» töötleb minu andmeid liikme avalduse hindamiseks ja suhtluseks.",
+      "epastsApstiprinat": "Kinnita e-post",
+      "feeLabel": "Liikmemaks jooksva kalendriaasta eest",
+      "submit": "Maksa ja astu liikmeks",
+      "submitPay": "Maksa ja astu liikmeks",
+      "submitting": "Saadan…",
+      "payNote": "Turvalise makse tagab SEB. Pärast maksmist registreeritakse sinu avaldus.",
+      "payRedirectNote": "*Pärast avalduse esitamist suunatakse teid järgmises sammus kohe liikmemaksu tasumisele.",
+      "emailMismatch": "E-posti aadressid ei kattu. Kontrolli mõlemat välja.",
+      "error": "Avalduse saatmine ebaõnnestus. Proovi uuesti.",
+      "back": "Tagasi «Liikmete» juurde"
+    },
+    "legalConsent": {
+      "pre": "Nõustun",
+      "terms": "kasutustingimustega",
+      "privacy": "privaatsuspoliitikaga",
+      "billing": "arvelduskorraga",
+      "and": "ja"
+    },
+    "training": {
+      "chooseCarTitle": "Autoga",
+      "chooseCarText": "Drifti treening — auto + juht. Liikmele {member} €, teistele {nonMember} €.",
+      "chooseVisitorTitle": "Kaaslasena",
+      "chooseVisitorText": "Osaleja kaaslane — {price} € inimese kohta.",
+      "backToChoice": "Tagasi valiku juurde",
+      "memberTag": "Liikmele:",
+      "nonMemberTag": "Teistele:",
+      "becomeMember": "Hakka liikmeks",
+      "memberToggle": "Olen liige (hind {member} € {nonMember} € asemel)",
+      "driverName": "Ees- ja perekonnanimi",
+      "carModel": "Auto mark ja mudel",
+      "email": "E-post",
+      "emailConfirm": "Kinnita e-post",
+      "emailMismatch": "E-posti aadressid ei kattu. Kontrolli mõlemat välja.",
+      "phone": "Telefon",
+      "visitorsHeadingCar": "Kaaslased (koos Sinuga)",
+      "visitorsHeading": "Kaaslased",
+      "addVisitor": "Lisa kaaslane",
+      "visitorField": "Kaaslane {n} — ees- ja perekonnanimi",
+      "removeVisitor": "Eemalda kaaslane",
+      "dateLegend": "Treeningu kuupäev",
+      "datesSoon": "Järgmine treening kuulutatakse välja peagi.",
+      "priceLabel": "Hind:",
+      "perPerson": "/ inimese kohta",
+      "rulesTitle": "Olulised reeglid",
+      "total": "Kokku",
+      "privacyLinkText": "Privaatsuspoliitika",
+      "submitting": "Saadan…",
+      "submitDefault": "Esita avaldus — {total} €",
+      "submitPay": "Maksa — {total} €",
+      "payNoteDefault": "Pärast avaldust võtame maksmise osas ühendust. Veebimakse (SEB) tuleb saadaval varsti.",
+      "payNotePay": "Turvalise makse tagab SEB. Pärast maksmist saad kinnituse.",
+      "error": "Avalduse saatmine ebaõnnestus. Proovi uuesti.",
+      "submittedTitle": "Avaldus kätte saadud! (summa: {total} €)",
+      "submittedText": "Aitäh! Oleme saanud sinu avalduse. Võtame sinuga ühendust maksmise ja osalemise kinnitamise osas. Veebimakse SEB kaudu aktiveeritakse varsti.",
+      "ticketTitle": "Sinu pilet",
+      "ticketHint": "Salvesta see QR-kood — näitad seda üritusel sissepääsul.",
+      "ticketQrAlt": "Pileti QR-kood",
+      "openTicket": "Ava pilet",
+      "ticketValidNote": "Pilet muutub kehtivaks pärast maksmist.",
+      "companionOfLabel": "Osaleja, keda saadad — ees- ja perekonnanimi",
+      "calUpcoming": "Treeningpäev — vali klõpsates",
+      "calPast": "Toimunud treening",
+      "yourName": "Sinu ees- ja perekonnanimi",
+      "moreCompanions": "Veel kaaslasi (kui registreerid ka teisi)",
+      "calEventName": "Drifti trenn",
+      "backToCalendar": "Tagasi kalendrisse",
+      "choosePrompt": "Kuidas osaled?",
+      "programTitle": "Päevakava",
+      "programArrival": "Saabumine ja ettevalmistus",
+      "programPause": "Paus",
+      "programDrive": "Sõidud",
+      "calLoading": "Kalendri laadimine"
+    },
+    "meta": {
+      "home": {
+        "title": "Drifti koolitus Liepajas — DriftaSkola.lv",
+        "description": "Kaasav drifti koolitus Liepajas lastele, noortele, täiskasvanutele ja puuetega inimestele. Vaata võimalusi ja registreeru."
+      },
+      "programmas": {
+        "title": "Drifti programmid Liepajas — DriftaSkola.lv",
+        "description": "Wolftrike’i drifti treening, päris auto baasil simulaator, mehaanikatunnid ja drift päris autoga Kuramaal. Vaata programme."
+      },
+      "parBiedribu": {
+        "title": "Kaasav autosport — DriftaSkola.lv",
+        "description": "Ühing «Iespēju Sabiedrība» loob Liepajas ligipääsetavat drifti ja autosporti. Tutvu missiooni, väärtuste ja looga."
+      },
+      "biedri": {
+        "title": "Meeskond ja liikmed — DriftaSkola.lv",
+        "description": "Tutvu ühingu «Iespēju Sabiedrība» juhatuse, liikmete ja toetajatega. Vaata, kuidas kogukonnaga liituda."
+      },
+      "klutParBiedru": {
+        "title": "Hakka liikmeks — DriftaSkola.lv",
+        "description": "Liitu ühinguga «Iespēju Sabiedrība» liikme või toetajaliikmena ja aita arendada kaasavat drifti kooli Liepajas."
+      },
+      "musuDraugi": {
+        "title": "Drifti kooli partnerid — DriftaSkola.lv",
+        "description": "Tutvu partnerite ja toetajatega, kes aitavad ühingul «Iespēju Sabiedrība» luua turvalist ja ligipääsetavat drifti keskkonda."
+      },
+      "kontakti": {
+        "title": "Kontaktid Liepajas — DriftaSkola.lv",
+        "description": "Võta ühendust ühinguga «Iespēju Sabiedrība» Liepajas. Aadress: Ganību iela 197/205, e-post biedriba@driftaskola.lv."
+      },
+      "pieteiktiesTreninam": {
+        "title": "Registreeru drifti treeningule — DriftaSkola.lv",
+        "description": "Registreeru drifti treeningule oma autoga või kaaslasena Liepajas. Täida vorm ja võtame sinuga ühendust."
+      },
+      "norekinuKartiba": {
+        "title": "Maksekord — DriftaSkola.lv",
+        "description": "Loe ühingu «Iespēju Sabiedrība» maksekorda liikmesuse, avalduste ja teenuste kohta. Selge info kasutajatele."
+      },
+      "atteikumaTiesibas": {
+        "title": "Taganemisõigus — DriftaSkola.lv",
+        "description": "Tutvu ühingu «Iespēju Sabiedrība» taganemisõiguse ja tagastamise korraga. Selge info DriftaSkola.lv kasutajatele."
+      },
+      "lietosanasNoteikumi": {
+        "title": "Kasutustingimused — DriftaSkola.lv",
+        "description": "Loe DriftaSkola.lv kasutustingimusi, veebilehe kasutamise korda ja kasutaja vastutust enne avalduse esitamist."
+      },
+      "privatumaPolitika": {
+        "title": "Privaatsuspoliitika — DriftaSkola.lv",
+        "description": "Vaata, kuidas ühing «Iespēju Sabiedrība» töötleb isikuandmeid DriftaSkola.lv veebis, avaldustes ja suhtluses."
+      },
+      "ziedot": {
+        "title": "Anneta — DriftaSkola.lv",
+        "description": "Toeta ühingut «Iespēju Sabiedrība» annetusega. Aita luua kaasavat drifti ja autosporti keskkonda Liepajas."
+      }
+    },
+    "legal": {
+      "norekinuKartiba": {
+        "title": "Maksekord",
+        "effectiveDate": "Kehtib alates 3. juunist 2026",
+        "sections": [
+          {
+            "heading": "1. Teenuse osutaja",
+            "paragraphs": [
+              "Teenuse osutaja on ühing **«Iespēju Sabiedrība»**, registreerimisnumber 40008341122, juriidiline aadress Ganību iela 197/205, Liepāja, LV-3407, e-post [biedriba@driftaskola.lv](mailto:biedriba@driftaskola.lv)."
+            ]
+          },
+          {
+            "heading": "2. Hinnad",
+            "paragraphs": [
+              "Kõik hinnad veebilehel on esitatud eurodes (EUR). Kehtiv osalustasu kuvatakse avalduse vormis ja kinnitatakse enne maksmist."
+            ],
+            "list": [
+              "Drifti treening autoga (liikmele) — 30,00 EUR;",
+              "Drifti treening autoga (mitteliikmele) — 50,00 EUR;",
+              "Lisakaaslane — 5,00 EUR;",
+              "Kaaslane — 5,00 EUR."
+            ]
+          },
+          {
+            "heading": "3. Maksmisviisid",
+            "paragraphs": [
+              "Osalustasu saab tasuda veebis maksekaardiga (Visa, Mastercard). Makseid töötleb turvalises keskkonnas 3D Secure autentimisega SEB e-kaubanduse maksevärav (tehnilise lahenduse pakub EveryPay AS)."
+            ]
+          },
+          {
+            "heading": "4. Maksmise hetk ja kinnitus",
+            "paragraphs": [
+              "Makse sooritatakse avalduse esitamise hetkel. Pärast edukat maksmist saab osaleja kinnituse avalduses märgitud e-postile. Üritusel osalemine kinnitatakse pärast makse laekumist."
+            ]
+          },
+          {
+            "heading": "5. Maksete turvalisus",
+            "paragraphs": [
+              "Ühing ei säilita ega pääse ligi maksekaardi andmetele. Neid töötleb turvalises keskkonnas makseteenuse pakkuja. Andmete edastamine toimub krüpteeritud ühenduse kaudu."
+            ]
+          },
+          {
+            "heading": "6. Tagastamine ja taganemine",
+            "paragraphs": [
+              "Osalemise tühistamise, taganemise ja osalustasu tagastamise kord on kirjeldatud jaotises [«Taganemisõigus ja tagastamine»](/atteikuma-tiesibas)."
+            ]
+          },
+          {
+            "heading": "7. Küsimused",
+            "paragraphs": [
+              "Kui tekib maksetega seotud küsimusi, kirjuta aadressile [biedriba@driftaskola.lv](mailto:biedriba@driftaskola.lv)."
+            ]
+          }
+        ]
+      },
+      "atteikumaTiesibas": {
+        "title": "Taganemisõigus ja tagastamine",
+        "effectiveDate": "Kehtib alates 3. juunist 2026",
+        "sections": [
+          {
+            "heading": "1. Üldist",
+            "paragraphs": [
+              "Need tingimused kirjeldavad taganemisõigust ja osalustasu tagastamise korda, registreerudes ühingu **«Iespēju Sabiedrība»** korraldatud drifti treeningutele ja üritustele."
+            ]
+          },
+          {
+            "heading": "2. Taganemisõigus",
+            "paragraphs": [
+              "Tarbijal on vastavalt tarbijakaitseseadusele tavaliselt õigus 14 päeva jooksul taganeda sidevahendi abil sõlmitud lepingust põhjust nimetamata. See õigus on allutatud allpool nimetatud erandile."
+            ]
+          },
+          {
+            "heading": "3. Erand — kindla toimumiskuupäevaga üritused",
+            "paragraphs": [
+              "Taganemisõigus ei kehti vaba aja veetmise teenuste lepingute suhtes, kui teenust osutatakse kindlal kuupäeval või kindlal ajavahemikul. Drifti treeningud ja külastused toimuvad kindlal, eelnevalt määratud kuupäeval ja kellaajal, seetõttu ei kehti osalemisavalduse suhtes tavaliselt 14-päevane taganemisõigus."
+            ]
+          },
+          {
+            "heading": "4. Tagastamatud maksed",
+            "paragraphs": [
+              "Eeltoodut arvestades, kui osaleja loobub osalemisest, ei ilmu üritusele või muudab oma otsust, juba sooritatud makseid ei tagastata. See kehtib:"
+            ],
+            "list": [
+              "Liikmemaksule (sisseastumismaks ja liikmemaks);",
+              "Drifti treeningu osalustasule (osalemine autoga);",
+              "Kaaslaste piletitele."
+            ],
+            "paragraphsAfter": [
+              "Erandiks on juhtum, kui korraldaja tühistab ürituse (vaata punkti 7)."
+            ]
+          },
+          {
+            "heading": "5. Osalemise edasilükkamine",
+            "paragraphs": [
+              "Kui sa ei saa registreeritud üritusele ilmuda, palume meid võimalikult kiiresti teavitada aadressil [biedriba@driftaskola.lv](mailto:biedriba@driftaskola.lv). Vastastikusel kokkuleppel saab osalemise edasi lükata teisele saadaolevale kuupäevale; juba sooritatud osalustasu sellisel juhul ei tagastata, vaid arvestatakse osalemiseks uuel kuupäeval."
+            ]
+          },
+          {
+            "heading": "6. Liikme staatuse tingimus",
+            "paragraphs": [
+              "Liikme staatust kontrollitakse käsitsi. Kui isik, kes registreerus liikmehinnaga, ei ole liikme staatuses, ei registreerita osalemist ja makstud 30 EUR ei tagastata, vaid jäetakse halduskuluna alles."
+            ]
+          },
+          {
+            "heading": "7. Ürituse tühistamine korraldaja poolt",
+            "paragraphs": [
+              "Kui ühing tühistab ürituse, saab osaleja valida, kas lükata osalemine edasi teisele saadaolevale kuupäevale või saada osalustasu täielik tagastus."
+            ]
+          },
+          {
+            "heading": "8. Tagastamise kord",
+            "paragraphs": [
+              "Kui tagastus kuulub maksmisele (näiteks kui korraldaja tühistab ürituse), tehakse kinnitatud tagastus samale maksevahendile, millega tehti algne makse, hiljemalt 14 päeva jooksul tagastuse kinnitamisest. Tagastus ei sisalda makseteenuse pakkuja komisjonitasusid, kui need on kohaldatavad."
+            ]
+          },
+          {
+            "heading": "9. Kontaktid",
+            "paragraphs": [
+              "Tagastuse või tühistamise taotlused saada aadressile [biedriba@driftaskola.lv](mailto:biedriba@driftaskola.lv), märkides avalduse andmed (nimi, e-post ja ürituse kuupäev)."
+            ]
+          }
+        ]
+      },
+      "lietosanasNoteikumi": {
+        "title": "Kasutustingimused",
+        "effectiveDate": "Kehtib alates 3. juunist 2026",
+        "sections": [
+          {
+            "heading": "1. Üldist",
+            "paragraphs": [
+              "Need kasutustingimused kehtivad ühingu **«Iespēju Sabiedrība»** (reg. nr. 40008341122) veebilehel driftaskola.lv pakutavate teenuste ja ühingu korraldatud üritustel osalemise suhtes."
+            ]
+          },
+          {
+            "heading": "2. Teenus",
+            "paragraphs": [
+              "Ühing korraldab drifti treeninguid ja üritusi, kus saab osaleda oma autoga (juht) või osaleja kaaslasena."
+            ]
+          },
+          {
+            "heading": "3. Registreerimine ja osalemine",
+            "paragraphs": [
+              "Osalemine registreeritakse, täites veebilehel avalduse vormi ja tasudes osalustasu. Osalemine kinnitatakse pärast makse laekumist. Maksekord on kirjeldatud jaotises [«Maksekord»](/norekinu-kartiba)."
+            ]
+          },
+          {
+            "heading": "4. Ohutus- ja korrareeglid",
+            "paragraphs": [
+              "Üritusel osaledes kohustub osaleja järgima ohutus- ja korrareegleid:"
+            ],
+            "list": [
+              "Kiivri kandmine on kohustuslik, see peab olema ka kinnitatud.",
+              "Külglibisemist tohib teha ainult selleks määratud tsoonis.",
+              "Mujal territooriumil ei tohi maksimaalne sõidukiirus ületada 15 km/h.",
+              "Auto teenindustsoonis peab auto all olema plastist baner.",
+              "Territooriumil on keelatud suitsetada igasuguseid elektroonilisi sigarette ja tubakatooteid.",
+              "Sõltuvalt rikkumisest on ühingu töötajatel õigus otsustada isik territooriumilt välja saata ja edaspidi keelata tal üritustel osalemine."
+            ]
+          },
+          {
+            "heading": "5. Vastutus",
+            "paragraphs": [
+              "Üritusel osalemine toimub osaleja enda vastutusel. Osaleja vastutab oma sõiduki tehnilise seisukorra ja sobiva kaitsevarustuse (sealhulgas kiivri) kasutamise eest. Sõltuvalt rikkumisest on ühingu töötajatel õigus osaleja territooriumilt välja saata ja edaspidi keelata tal üritustel osalemine, tagastamata osalustasu."
+            ]
+          },
+          {
+            "heading": "6. Alaealised",
+            "paragraphs": [
+              "Alaealised saavad üritustel osaleda ainult vanema või eestkostja nõusolekul ja järelevalvel."
+            ]
+          },
+          {
+            "heading": "7. Isikuandmete töötlemine",
+            "paragraphs": [
+              "Isikuandmete töötlemist reguleerib ühingu [privaatsuspoliitika](/privatuma-politika)."
+            ]
+          },
+          {
+            "heading": "8. Tingimuste muudatused",
+            "paragraphs": [
+              "Ühing võib neid tingimusi aeg-ajalt uuendada. Kehtiv versioon on alati saadaval sellel lehel."
+            ]
+          },
+          {
+            "heading": "9. Kontaktid",
+            "paragraphs": [
+              "Küsimused saada aadressile [biedriba@driftaskola.lv](mailto:biedriba@driftaskola.lv)."
+            ]
+          }
+        ]
+      },
+      "privatumaPolitika": {
+        "title": "Privaatsuspoliitika",
+        "sections": [
+          {
+            "heading": "1. Vastutav töötleja",
+            "paragraphs": [
+              "Isikuandmete vastutav töötleja on ühing **«Iespēju Sabiedrība»**, registreerimisnumber 40008341122, juriidiline aadress Ganību iela 197/205, Liepāja, LV-3407.",
+              "Isikuandmete küsimustes suhtlemiseks: [biedriba@driftaskola.lv](mailto:biedriba@driftaskola.lv)."
+            ]
+          },
+          {
+            "heading": "2. Milliseid andmeid me töötleme",
+            "paragraphs": [
+              "Sõltuvalt Teie avaldusest võime töödelda järgmisi andmeid:"
+            ],
+            "list": [
+              "Ees- ja perekonnanimi;",
+              "E-posti aadress ja telefoninumber;",
+              "Auto mark ja mudel (registreerudes treeningule autoga);",
+              "Kaaslaste ees- ja perekonnanimed;",
+              "Teave registreeritud ürituse ja osalustasu kohta;",
+              "Makseteave, mida töötleb makseteenuse pakkuja;",
+              "Foto- ja videomaterjalid, mis on jäädvustatud ürituse territooriumil."
+            ]
+          },
+          {
+            "heading": "3. Töötlemise eesmärgid ja õiguslik alus",
+            "list": [
+              "Avalduste vastuvõtmine ja osalemise korraldamine treeningutel ja üritustel — lepingu täitmine ja Teie antud nõusolek;",
+              "Osalustasu ja maksete haldamine, raamatupidamis- ja maksunõuete täitmine — lepingu täitmine ja juriidiline kohustus;",
+              "Suhtlus avalduse ja ürituse toimumise osas — õigustatud huvi;",
+              "Foto ja video jäädvustamine ja avaldamine ürituse kajastamiseks ja ühingu tegevuse populariseerimiseks — Teie antud nõusolek."
+            ]
+          },
+          {
+            "heading": "4. Foto ja video",
+            "paragraphs": [
+              "Ürituse territooriumil võidakse filmida ja pildistada. Jäädvustatud materjale võidakse avaldada ühingu veebilehel ja sotsiaalmeedia kontodel. Kui Te ei soovi, et Teie kujutist avaldatakse, palume sellest teavitada ürituse töötajaid või kirjutada aadressile [biedriba@driftaskola.lv](mailto:biedriba@driftaskola.lv)."
+            ]
+          },
+          {
+            "heading": "5. Andmete saajad",
+            "paragraphs": [
+              "Teie andmeid töötleb ühingu volitatud personal. Maksete teostamiseks edastatakse andmed makseteenuse pakkujale SEB (tehnilise lahenduse pakub EveryPay AS). Andmeid võime edastada ka raamatupidamisteenuse pakkujatele ja riigiasutustele, kui seda näevad ette õigusaktid. Andmeid ei edastata väljapoole Euroopa Liitu ja Euroopa Majanduspiirkonda."
+            ]
+          },
+          {
+            "heading": "6. Säilitamise tähtaeg",
+            "paragraphs": [
+              "Isikuandmeid säilitame nii kaua, kui on vajalik avalduse täitmiseks ja õigusaktidega kehtestatud kohustuste (sealhulgas raamatupidamise) täitmiseks. Raamatupidamise algdokumente säilitame seaduses sätestatud tähtaja. Nõusoleku alusel töödeldud andmeid säilitame kuni nõusoleku tagasivõtmiseni."
+            ]
+          },
+          {
+            "heading": "7. Teie õigused",
+            "paragraphs": [
+              "Vastavalt andmekaitse regulatsioonile on Teil õigus:"
+            ],
+            "list": [
+              "Pääseda ligi oma andmetele ja saada nendest koopia;",
+              "Nõuda andmete parandamist või kustutamist;",
+              "Nõuda töötlemise piiramist või esitada vastuväide töötlemisele;",
+              "Võtta antud nõusolek igal ajal tagasi;",
+              "Esitada kaebus järelevalveasutusele."
+            ],
+            "paragraphsAfter": [
+              "Järelevalveasutus Lätis on Andmekaitse Riiklik Inspektsioon ([www.dvi.gov.lv](https://www.dvi.gov.lv))."
+            ]
+          },
+          {
+            "heading": "8. Poliitika muudatused",
+            "paragraphs": [
+              "Me võime seda privaatsuspoliitikat aeg-ajalt uuendada. Kehtiv versioon on alati saadaval sellel lehel."
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "ziedot": {
+    "heading": "Anneta",
+    "p1": "Ühing «Iespēju Sabiedrība» on Läti Vabariigi tunnustatud avalikes huvides tegutsev organisatsioon, mis võtab tänuga vastu annetusi ja toetust meie eesmärkide saavutamiseks.",
+    "p2": "Teie toel saame luua kaasavama, vastutustundlikuma ja inimlikuma ühiskonna drifti ja mootorispordi kaudu, aidates inimestel areneda, kaasa lüüa ja näha võimalusi seal, kus teised näevad takistusi.",
+    "amountLabel": "Annetuse summa (EUR)",
+    "emailLabel": "E-post (sinna saadame annetuse kviitungi)",
+    "nameLabel": "Nimi (valikuline)",
+    "messageLabel": "Sõnum, eesmärk või soov (valikuline)",
+    "messagePlaceholder": "Nt kellele oma toetuse pühendad…",
+    "button": "Anneta",
+    "privacyPre": "Annetades nõustud ",
+    "privacyLink": "privaatsuspoliitikaga",
+    "privacyPost": ".",
+    "thanksTitle": "Aitäh annetuse eest!",
+    "thanksText": "Sinu annetus on saadud. Saadame annetuse kviitungi sinu märgitud e-postile. Sinu toetus aitab luua kaasavamat keskkonda drifti ja mootorispordi kaudu.",
+    "errAmount": "Sisesta annetuse summa (vähemalt 1 €).",
+    "errEmail": "Sisesta kehtiv e-post.",
+    "errGeneric": "Midagi läks valesti. Proovi uuesti või võta meiega ühendust.",
+    "presets": [
+      10,
+      20,
+      50,
+      100,
+      500
+    ],
+    "amountPlaceholder": "Sisesta summa, mille soovid annetada"
+  }
+}

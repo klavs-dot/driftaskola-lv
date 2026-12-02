@@ -1,62 +1,62 @@
-import { NextRequest, NextResponse } from "next/server";
-import { cookies } from "next/headers";
-import fs from "fs/promises";
-import path from "path";
-
-const CONTENT_FILE = path.join(process.cwd(), "src/data/content.json");
-
-async function isAuthenticated(): Promise<boolean> {
-  const cookieStore = await cookies();
-  const token = cookieStore.get("admin_token");
-  return !!token?.value;
-}
+import { NextResponse } from "next/server";
+import { isAdminAuthenticated } from "@/lib/adminAccess";
+import { MAX_CONTENT_BYTES, normalizeContent } from "@/lib/content-schema";
+import { canWriteContent, getContent, saveContent } from "@/lib/content";
+import { HttpInputError, readJson } from "@/lib/read-json";
 
 export const dynamic = "force-dynamic";
 
+const noStore = { "Cache-Control": "no-store" };
+
 export async function GET() {
   try {
-    const data = await fs.readFile(CONTENT_FILE, "utf-8");
-    return NextResponse.json(JSON.parse(data), {
-      headers: {
-        "Cache-Control": "no-store, no-cache, must-revalidate",
-      },
-    });
+    return NextResponse.json(await getContent(), { headers: noStore });
   } catch {
     return NextResponse.json(
       { error: "Neizdevās ielādēt saturu" },
-      { status: 500 }
+      { status: 503, headers: noStore },
     );
   }
 }
 
-export async function POST(request: NextRequest) {
+export async function POST(request: Request) {
+  if (!(await isAdminAuthenticated(request))) {
+    return NextResponse.json({ error: "Nav autorizēts" }, { status: 401 });
+  }
+
   try {
-    const authenticated = await isAuthenticated();
-    if (!authenticated) {
+    if (!canWriteContent()) {
       return NextResponse.json(
-        { error: "Nav autorizēts" },
-        { status: 401 }
+        { error: "Satura rediģēšanai vajadzīga konfigurēta noturīga glabātuve." },
+        { status: 503 },
       );
     }
 
-    const content = await request.json();
-
-    // Create backup
+    const input = await readJson(request, MAX_CONTENT_BYTES);
+    let content;
     try {
-      const existing = await fs.readFile(CONTENT_FILE, "utf-8");
-      const backupPath = CONTENT_FILE.replace(".json", `.backup-${Date.now()}.json`);
-      await fs.writeFile(backupPath, existing, "utf-8");
+      content = normalizeContent(input);
     } catch {
-      // No backup needed if file doesn't exist
+      return NextResponse.json(
+        { error: "Satura lauki vai e-pasta adrese ir nederīgi" },
+        { status: 400 },
+      );
     }
 
-    await fs.writeFile(CONTENT_FILE, JSON.stringify(content, null, 2), "utf-8");
-
+    await saveContent(content);
     return NextResponse.json({ success: true });
-  } catch {
+  } catch (error) {
+    if (error instanceof HttpInputError) {
+      const messages = {
+        400: "Nederīgs JSON pieprasījums",
+        413: "Satura pieprasījums pārsniedz atļauto izmēru",
+        415: "Saturam jābūt JSON formātā",
+      };
+      return NextResponse.json({ error: messages[error.status] }, { status: error.status });
+    }
     return NextResponse.json(
       { error: "Neizdevās saglabāt saturu" },
-      { status: 500 }
+      { status: 503 },
     );
   }
 }

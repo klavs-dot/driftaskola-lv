@@ -15,9 +15,8 @@ Thumbs.db
 
 # Environment
 .env
-.env.local
-.env.production.local
-.env.development.local
+.env.*
+!.env.example
 
 # Vercel
 .vercel
