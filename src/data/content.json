@@ -663,7 +663,9 @@
       "programArrival": "Ierašanās un sagatavošanās",
       "programPause": "Pauze",
       "programDrive": "Braucieni",
-      "calLoading": "Ielādē kalendāru"
+      "calLoading": "Ielādē kalendāru",
+      "paymentReturnTitle": "Paldies! Pārbaudām tavu maksājumu.",
+      "paymentReturnText": "Ja apmaksa izdevās, kvīti un biļeti ar QR kodu dažu minūšu laikā nosūtīsim uz pieteikumā norādīto e-pastu — atkārtoti pieteikties nav nepieciešams. Ja e-pasts nepienāk, pārbaudi mēstuļu mapi vai sazinies ar mums. Ja maksājumu pārtrauci vai tas neizdevās, vari pieteikties vēlreiz."
     },
     "meta": {
       "home": {

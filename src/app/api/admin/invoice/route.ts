@@ -6,6 +6,7 @@ import { generateInvoicePdf } from '@/lib/invoice/generateInvoice';
 import { getOrCreateInvoiceNumber } from '@/lib/invoice/numbering';
 import type { InvoiceData, InvoiceLineItem } from '@/lib/invoice/types';
 import content from '@/data/content.json';
+import { rigaDateISO } from '@/lib/rigaDate';
 
 // Annual membership fee (EUR) from content (source of truth). Used for member
 // invoices when there's no payment row to take the exact amount from.
@@ -134,7 +135,7 @@ export async function POST(request: NextRequest) {
       const data: InvoiceData = {
         docType,
         number,
-        dateISO: new Date().toISOString().slice(0, 10),
+        dateISO: rigaDateISO(),
         recipientName,
         recipientEmail: mem.email || undefined,
         items: [
@@ -180,7 +181,7 @@ export async function POST(request: NextRequest) {
           ? 'receipt'
           : 'invoice';
 
-    const dateISO = new Date().toISOString().slice(0, 10);
+    const dateISO = rigaDateISO();
     // DDMMGG-N sequential, persisted number (reused on re-download).
     const number = await getOrCreateInvoiceNumber({
       registrationId,

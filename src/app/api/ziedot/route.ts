@@ -3,6 +3,13 @@ import { eq } from 'drizzle-orm';
 import { getDb, isDbConfigured } from '@/lib/db';
 import { donations, payments } from '@/lib/db/schema';
 import { isSebConfigured, createSebPayment } from '@/lib/seb';
+import {
+  FIELD_LIMITS,
+  FormInputError,
+  isSingleEmail,
+  readFormBody,
+  textField,
+} from '@/lib/formInput';
 
 /**
  * Donation flow. Creates a donation record + (when SEB is configured) a hosted
@@ -14,14 +21,6 @@ export const dynamic = 'force-dynamic';
 
 const SITE_URL = (process.env.SITE_URL || 'https://www.driftaskola.lv').replace(/\/$/, '');
 
-type Body = {
-  amountCents?: number;
-  amountEur?: number;
-  email?: string;
-  donorName?: string;
-  message?: string;
-};
-
 export async function POST(request: NextRequest) {
   if (!isDbConfigured()) {
     return NextResponse.json(
@@ -30,11 +29,21 @@ export async function POST(request: NextRequest) {
     );
   }
 
-  let body: Body;
+  // Public endpoint: bounded body, typed fields and length limits.
+  let body: Record<string, unknown>;
+  let email: string;
+  let donorNameInput: string;
+  let messageInput: string;
   try {
-    body = (await request.json()) as Body;
-  } catch {
-    return NextResponse.json({ ok: false, error: 'Nederīgs pieprasījums.' }, { status: 400 });
+    body = await readFormBody(request);
+    email = textField(body.email, FIELD_LIMITS.email);
+    donorNameInput = textField(body.donorName, FIELD_LIMITS.name);
+    messageInput = textField(body.message, FIELD_LIMITS.message);
+  } catch (error) {
+    if (error instanceof FormInputError) {
+      return NextResponse.json({ ok: false, error: error.message }, { status: error.status });
+    }
+    throw error;
   }
 
   // Amount in integer cents (accept amountCents or amountEur).
@@ -48,15 +57,14 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ ok: false, error: 'Summa ir pārāk liela.' }, { status: 400 });
   }
 
-  const email = (body.email || '').trim();
-  if (!email || !email.includes('@')) {
+  if (!isSingleEmail(email)) {
     return NextResponse.json(
       { ok: false, error: 'Norādi derīgu e-pastu (uz to nosūtīsim ziedojuma kvīti).' },
       { status: 400 }
     );
   }
-  const donorName = (body.donorName || '').trim() || null;
-  const message = (body.message || '').trim() || null;
+  const donorName = donorNameInput || null;
+  const message = messageInput || null;
 
   try {
     const db = getDb();

@@ -663,7 +663,9 @@
       "programArrival": "Atvykimas ir pasiruošimas",
       "programPause": "Pertrauka",
       "programDrive": "Važiavimai",
-      "calLoading": "Įkeliamas kalendorius"
+      "calLoading": "Įkeliamas kalendorius",
+      "paymentReturnTitle": "Ačiū! Tikriname tavo mokėjimą.",
+      "paymentReturnText": "Jei apmokėjimas pavyko, per kelias minutes paraiškoje nurodytu el. pašto adresu atsiųsime kvitą ir bilietą su QR kodu — registruotis dar kartą nereikia. Jei laiškas neatkeliauja, patikrink šlamšto aplanką arba susisiek su mumis. Jei mokėjimą nutraukei arba jis nepavyko, gali registruotis dar kartą."
     },
     "meta": {
       "home": {

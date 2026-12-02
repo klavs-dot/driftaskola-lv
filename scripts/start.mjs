@@ -7,7 +7,7 @@ const standalone = resolve(".next/standalone");
 const server = resolve(standalone, "server.js");
 
 if (!existsSync(server)) {
-  throw new Error("Vispirms palaidiet pnpm build");
+  throw new Error("Vispirms palaidiet npm run build");
 }
 
 await mkdir(resolve(standalone, ".next"), { recursive: true });

@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { and, eq, gte, lte, asc } from 'drizzle-orm';
+import { and, eq, gte, lt, asc } from 'drizzle-orm';
 import { PDFDocument } from 'pdf-lib';
 import { getDb, isDbConfigured, schema } from '@/lib/db';
 import { isAdminAuthenticated } from '@/lib/adminAccess';
@@ -7,6 +7,7 @@ import { generateInvoicePdf } from '@/lib/invoice/generateInvoice';
 import { getOrCreateInvoiceNumber } from '@/lib/invoice/numbering';
 import type { InvoiceData, InvoiceLineItem } from '@/lib/invoice/types';
 import content from '@/data/content.json';
+import { rigaDateISO, rigaDayStart, rigaNextDayStart } from '@/lib/rigaDate';
 
 /**
  * Admin: download ALL paid invoices/receipts in a calendar period as ONE merged
@@ -57,7 +58,7 @@ async function receiptForReg(reg: Registration): Promise<Uint8Array> {
   const data: InvoiceData = {
     docType: 'receipt',
     number,
-    dateISO: new Date().toISOString().slice(0, 10),
+    dateISO: rigaDateISO(),
     recipientName: reg.driverName || reg.email || '—',
     recipientEmail: reg.email || undefined,
     items: regItems(reg),
@@ -85,7 +86,7 @@ async function receiptForMember(mem: Member, pay: Payment): Promise<Uint8Array> 
   const data: InvoiceData = {
     docType: 'receipt',
     number,
-    dateISO: new Date().toISOString().slice(0, 10),
+    dateISO: rigaDateISO(),
     recipientName,
     recipientEmail: mem.email || undefined,
     items: [{ description: `Biedra nauda par ${year}. gadu`, qty: 1, unitPriceCents: feeCents, sumCents: feeCents }],
@@ -107,7 +108,7 @@ async function receiptForDonation(don: Donation): Promise<Uint8Array> {
   const data: InvoiceData = {
     docType: 'receipt',
     number,
-    dateISO: new Date().toISOString().slice(0, 10),
+    dateISO: rigaDateISO(),
     recipientName,
     recipientEmail: don.email || undefined,
     items: [
@@ -130,9 +131,10 @@ export async function GET(request: NextRequest) {
   const sp = request.nextUrl.searchParams;
   const fromStr = sp.get('from');
   const toStr = sp.get('to');
-  const fromDate = fromStr ? new Date(fromStr + 'T00:00:00.000') : new Date(0);
-  const toDate = toStr ? new Date(toStr + 'T23:59:59.999') : new Date();
-  if (isNaN(fromDate.getTime()) || isNaN(toDate.getTime())) {
+  // Period days are Riga calendar days (the server runs in UTC).
+  const fromDate = fromStr ? rigaDayStart(fromStr) : new Date(0);
+  const toExclusive = toStr ? rigaNextDayStart(toStr) : new Date(Date.now() + 1);
+  if (!fromDate || !toExclusive) {
     return NextResponse.json({ error: 'Nederīgs datums.' }, { status: 400 });
   }
 
@@ -145,7 +147,7 @@ export async function GET(request: NextRequest) {
         and(
           eq(schema.payments.status, 'paid'),
           gte(schema.payments.createdAt, fromDate),
-          lte(schema.payments.createdAt, toDate)
+          lt(schema.payments.createdAt, toExclusive)
         )
       )
       .orderBy(asc(schema.payments.createdAt));

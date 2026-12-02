@@ -986,6 +986,32 @@ function VisitorForm({ ts, dateId }: { ts: TrainingConfig; dateId: string }) {
   );
 }
 
+// Shown when the visitor comes back from the SEB checkout. EveryPay redirects
+// here whatever the outcome; the webhook e-mails the receipt + ticket once the
+// payment is confirmed, so the notice must not claim success on its own.
+function PaymentReturnNotice() {
+  const { tr } = useTraining();
+  return (
+    <div
+      role="status"
+      className="glass-card rounded-2xl border border-[#00d4ff]/30 bg-[#00d4ff]/5 p-5 md:p-6 mb-6"
+    >
+      <div className="flex items-start gap-3">
+        <CircleCheckBig className="w-6 h-6 text-[#00d4ff] flex-shrink-0 mt-0.5" />
+        <div>
+          <p className="text-white font-semibold mb-1">
+            {tr.paymentReturnTitle ?? 'Paldies! Pārbaudām tavu maksājumu.'}
+          </p>
+          <p className="text-gray-300 text-sm leading-relaxed">
+            {tr.paymentReturnText ??
+              'Ja apmaksa izdevās, kvīti un biļeti ar QR kodu dažu minūšu laikā nosūtīsim uz pieteikumā norādīto e-pastu — atkārtoti pieteikties nav nepieciešams.'}
+          </p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
 export default function TrainingSignup() {
   const { content } = useContent();
   const tr = content?.ui?.training ?? {};
@@ -996,6 +1022,19 @@ export default function TrainingSignup() {
 
   const hasUpcoming = (dates || []).some((d) => !d.past);
   const selected = (dates || []).find((d) => d.id === dateId) || null;
+
+  // Back from the SEB checkout (?status=return; EveryPay also appends
+  // payment_reference / order_reference). Clear the query so a refresh does
+  // not show the notice again.
+  const [returnedFromPayment, setReturnedFromPayment] = useState(false);
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    const sp = new URLSearchParams(window.location.search);
+    if (sp.get('status') === 'return' || sp.has('payment_reference') || sp.has('order_reference')) {
+      setReturnedFromPayment(true);
+      window.history.replaceState(null, '', window.location.pathname);
+    }
+  }, []);
 
   // Step-by-step: each step replaces the previous view ("new window" feel) —
   // scroll back to the top of the flow on every transition.
@@ -1017,6 +1056,8 @@ export default function TrainingSignup() {
       </div>
 
       <div ref={boxRef} className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8 max-w-3xl scroll-mt-32">
+        {returnedFromPayment && <PaymentReturnNotice />}
+
         {/* STEP 1 — calendar (only view until a day is picked) */}
         {!dateId && (
           <>

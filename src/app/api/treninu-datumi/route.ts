@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import { asc } from 'drizzle-orm';
 import { getDb, isDbConfigured, schema } from '@/lib/db';
+import { isTrainingUpcoming } from '@/lib/trainingEvents';
 
 /**
  * PUBLIC: upcoming training dates for the signup form.
@@ -24,12 +25,6 @@ export async function GET() {
       .orderBy(asc(schema.trainingEvents.eventDate), asc(schema.trainingEvents.createdAt));
 
     const now = new Date();
-    const isUpcoming = (e: (typeof rows)[number]) => {
-      if (e.endsAt) return new Date(e.endsAt) > now;
-      // No explicit end time — keep visible through the end of the event day.
-      if (e.eventDate) return new Date(e.eventDate + 'T23:59:59+03:00') > now;
-      return true;
-    };
     // Published events, both upcoming and already-finished — the calendar in
     // the signup form shows past trainings greyed-out (not clickable) and
     // upcoming ones orange/clickable. Only upcoming ones can be registered
@@ -43,7 +38,7 @@ export async function GET() {
         time: e.timeText || undefined,
         location: e.location || undefined,
         capacity: e.capacity || undefined,
-        past: !isUpcoming(e) || undefined,
+        past: !isTrainingUpcoming(e, now) || undefined,
       }));
 
     return NextResponse.json(

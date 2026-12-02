@@ -1,5 +1,6 @@
 import { like, eq, and, ne, notLike } from 'drizzle-orm';
 import { getDb, schema } from '@/lib/db';
+import { rigaDateParts } from '@/lib/rigaDate';
 
 /**
  * Sequential, persisted invoice numbering in the form DDMMGG-N
@@ -12,11 +13,10 @@ import { getDb, schema } from '@/lib/db';
  * The `invoices.number` UNIQUE constraint guards against races (we retry).
  */
 
+// The day is taken in Riga time — the server (Vercel) runs in UTC.
 function todayPrefix(d = new Date()): string {
-  const dd = String(d.getDate()).padStart(2, '0');
-  const mm = String(d.getMonth() + 1).padStart(2, '0');
-  const gg = String(d.getFullYear()).slice(-2);
-  return `${dd}${mm}${gg}`;
+  const { year, month, day } = rigaDateParts(d);
+  return `${day}${month}${year.slice(-2)}`;
 }
 
 export type InvoiceRef = {

@@ -663,7 +663,9 @@
       "programArrival": "Arrival and preparation",
       "programPause": "Break",
       "programDrive": "Driving sessions",
-      "calLoading": "Loading calendar"
+      "calLoading": "Loading calendar",
+      "paymentReturnTitle": "Thank you! We are checking your payment.",
+      "paymentReturnText": "If the payment went through, we will email your receipt and a ticket with a QR code to the address in your application within a few minutes — there is no need to sign up again. If the email does not arrive, check your spam folder or contact us. If you cancelled the payment or it failed, you can sign up again."
     },
     "meta": {
       "home": {

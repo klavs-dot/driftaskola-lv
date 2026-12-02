@@ -5,28 +5,23 @@ import { getDb, isDbConfigured } from '@/lib/db';
 import { registrations, participants, payments, members, trainingEvents } from '@/lib/db/schema';
 import { isSebConfigured, createSebPayment } from '@/lib/seb';
 import { namesMatch, emailsMatch, phonesMatch } from '@/lib/members';
+import {
+  FIELD_LIMITS,
+  FormInputError,
+  MAX_VISITORS,
+  isSingleEmail,
+  isUuid,
+  readFormBody,
+  textField,
+  textList,
+} from '@/lib/formInput';
+import { isTrainingUpcoming } from '@/lib/trainingEvents';
 import content from '@/data/content.json';
 
 export const dynamic = 'force-dynamic';
 
 // Public origin used for the SEB (EveryPay) customer return URL.
 const SITE_URL = (process.env.SITE_URL || 'https://www.driftaskola.lv').replace(/\/$/, '');
-
-type Body = {
-  type?: 'car' | 'visitor';
-  driverName?: string;
-  carModel?: string;
-  /** visitor type: the participant this companion is accompanying */
-  companionOf?: string;
-  email?: string;
-  phone?: string;
-  isMember?: boolean;
-  dateId?: string;
-  visitors?: string[];
-  agreeRules?: boolean;
-  agreeData?: boolean;
-  agreeLegal?: boolean;
-};
 
 // Prices come from content.json so the server is the source of truth — the
 // client-side total is never trusted.
@@ -54,30 +49,50 @@ export async function POST(request: NextRequest) {
     );
   }
 
-  let body: Body;
+  // Public endpoint: bounded body, typed fields and length limits.
+  let type: 'car' | 'visitor';
+  let email: string;
+  let phone: string;
+  let visitorNames: string[];
+  let driverNameInput: string;
+  let carModelInput: string;
+  let companionOfInput: string;
+  let body: Record<string, unknown>;
   try {
-    body = (await request.json()) as Body;
-  } catch {
-    return NextResponse.json({ ok: false, error: 'Nederīgs pieprasījums.' }, { status: 400 });
+    body = await readFormBody(request);
+    if (body.type !== 'car' && body.type !== 'visitor') {
+      return NextResponse.json({ ok: false, error: 'Nederīgs pieteikuma veids.' }, { status: 400 });
+    }
+    type = body.type;
+    email = textField(body.email, FIELD_LIMITS.email);
+    phone = textField(body.phone, FIELD_LIMITS.phone);
+    driverNameInput = textField(body.driverName, FIELD_LIMITS.name);
+    carModelInput = textField(body.carModel, FIELD_LIMITS.carModel);
+    companionOfInput = textField(body.companionOf, FIELD_LIMITS.name);
+    // Normalise visitor names (non-empty, trimmed, bounded).
+    visitorNames = textList(
+      body.visitors,
+      MAX_VISITORS,
+      FIELD_LIMITS.name,
+      `Vienā pieteikumā var norādīt ne vairāk kā ${MAX_VISITORS} līdzbraucējus.`
+    );
+  } catch (error) {
+    if (error instanceof FormInputError) {
+      return NextResponse.json({ ok: false, error: error.message }, { status: error.status });
+    }
+    throw error;
   }
 
-  const type = body.type;
-  if (type !== 'car' && type !== 'visitor') {
-    return NextResponse.json({ ok: false, error: 'Nederīgs pieteikuma veids.' }, { status: 400 });
-  }
-
-  const email = (body.email || '').trim();
-  if (!email || !email.includes('@')) {
+  if (!isSingleEmail(email)) {
     return NextResponse.json({ ok: false, error: 'Norādi derīgu e-pastu.' }, { status: 400 });
   }
 
   // Phone is now mandatory for every registration.
-  const phone = (body.phone || '').trim();
   if (!phone) {
     return NextResponse.json({ ok: false, error: 'Norādi telefona numuru.' }, { status: 400 });
   }
 
-  if (!body.agreeRules || !body.agreeData || !body.agreeLegal) {
+  if (body.agreeRules !== true || body.agreeData !== true || body.agreeLegal !== true) {
     return NextResponse.json(
       {
         ok: false,
@@ -88,21 +103,16 @@ export async function POST(request: NextRequest) {
     );
   }
 
-  // Normalise visitor names (non-empty, trimmed).
-  const visitorNames = (body.visitors || [])
-    .map((v) => (v || '').trim())
-    .filter((v) => v.length > 0);
-
   // --- Server-side price computation -------------------------------------
   let basePriceCents = 0;
   let visitorCount = 0;
   let driverName: string | null = null;
   let carModel: string | null = null;
-  const isMember = Boolean(body.isMember);
+  const isMember = body.isMember === true;
 
   if (type === 'car') {
-    driverName = (body.driverName || '').trim();
-    carModel = (body.carModel || '').trim();
+    driverName = driverNameInput;
+    carModel = carModelInput;
     if (!driverName) {
       return NextResponse.json({ ok: false, error: 'Norādi vārdu un uzvārdu.' }, { status: 400 });
     }
@@ -124,7 +134,7 @@ export async function POST(request: NextRequest) {
         { status: 400 }
       );
     }
-    driverName = (body.companionOf || '').trim() || null;
+    driverName = companionOfInput || null;
     if (!driverName) {
       return NextResponse.json(
         { ok: false, error: 'Norādi dalībnieku, kuram esi līdzbraucējs (vārds, uzvārds).' },
@@ -144,7 +154,8 @@ export async function POST(request: NextRequest) {
     // Dates now live in the `training_events` table (managed from the admin).
     // A date is MANDATORY — without an upcoming training there is nothing to
     // sign up (or pay) for — and it must exist, be published and not be over.
-    if (!body.dateId) {
+    const dateId = body.dateId;
+    if (!dateId) {
       return NextResponse.json(
         {
           ok: false,
@@ -154,13 +165,10 @@ export async function POST(request: NextRequest) {
         { status: 400 }
       );
     }
-    const [ev] = await db
-      .select()
-      .from(trainingEvents)
-      .where(eq(trainingEvents.id, body.dateId))
-      .limit(1);
-    const ended = ev?.endsAt ? new Date(ev.endsAt) <= new Date() : false;
-    if (!ev || !ev.published || ended) {
+    const [ev] = isUuid(dateId)
+      ? await db.select().from(trainingEvents).where(eq(trainingEvents.id, dateId)).limit(1)
+      : [];
+    if (!ev || !ev.published || !isTrainingUpcoming(ev)) {
       return NextResponse.json(
         {
           ok: false,

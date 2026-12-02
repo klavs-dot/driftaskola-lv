@@ -6,6 +6,7 @@ import { generateTicketPdf } from './generateTicket';
 import type { InvoiceLineItem } from './types';
 import { isEmailConfigured, sendEmail, type EmailAttachment } from '@/lib/email';
 import content from '@/data/content.json';
+import { rigaDateISO } from '@/lib/rigaDate';
 
 /**
  * Generate + e-mail the documents for a training registration or a member:
@@ -64,7 +65,7 @@ function buildRegistrationItems(reg: Registration): InvoiceLineItem[] {
 
 /** Generate + e-mail invoice/receipt (+ ticket) for a TRAINING registration. */
 export async function emailRegistrationDocs(reg: Registration): Promise<EmailDocsResult> {
-  const dateISO = new Date().toISOString().slice(0, 10);
+  const dateISO = rigaDateISO();
   const isPaid = reg.status === 'paid';
   const number = await getOrCreateInvoiceNumber({
     registrationId: reg.id,
@@ -131,7 +132,7 @@ export async function emailRegistrationDocs(reg: Registration): Promise<EmailDoc
 /** Generate + e-mail invoice/receipt for a MEMBER (biedra nauda). */
 export async function emailMemberDocs(mem: Member): Promise<EmailDocsResult> {
   const db = getDb();
-  const dateISO = new Date().toISOString().slice(0, 10);
+  const dateISO = rigaDateISO();
   const prows = await db
     .select()
     .from(schema.payments)
@@ -189,7 +190,7 @@ export async function emailMemberDocs(mem: Member): Promise<EmailDocsResult> {
 export async function emailDonationDocs(
   donation: typeof schema.donations.$inferSelect
 ): Promise<EmailDocsResult> {
-  const dateISO = new Date().toISOString().slice(0, 10);
+  const dateISO = rigaDateISO();
   const recipientName = donation.donorName || donation.email || 'Ziedotājs';
   const isPaid = donation.status === 'paid';
   const number = await getOrCreateInvoiceNumber({
@@ -273,7 +274,7 @@ export async function emailCreditNote(opts: {
   registration?: Registration;
   member?: Member;
 }): Promise<EmailDocsResult> {
-  const dateISO = new Date().toISOString().slice(0, 10);
+  const dateISO = rigaDateISO();
 
   if (opts.registration) {
     const reg = opts.registration;

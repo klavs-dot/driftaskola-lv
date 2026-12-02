@@ -4,6 +4,13 @@ import { getDb, isDbConfigured } from '@/lib/db';
 import { members, payments } from '@/lib/db/schema';
 import { isSebConfigured, createSebPayment } from '@/lib/seb';
 import content from '@/data/content.json';
+import {
+  FIELD_LIMITS,
+  FormInputError,
+  isSingleEmail,
+  readFormBody,
+  textField,
+} from '@/lib/formInput';
 
 export const dynamic = 'force-dynamic';
 
@@ -17,27 +24,6 @@ const membersContent = (content as Record<string, unknown>).members as
   | undefined;
 const MEMBERSHIP_FEE = membersContent?.membershipFee ?? 0;
 
-type Body = {
-  type?: 'fiziska' | 'juridiska';
-  vards?: string;
-  uzvards?: string;
-  deklaretaAdrese?: string;
-  personasKods?: string;
-  organizacija?: string;
-  regNumurs?: string;
-  juridiskaAdrese?: string;
-  parstavjaVards?: string;
-  parstavjaUzvards?: string;
-  parstavjaPersonasKods?: string;
-  epasts?: string;
-  telefons?: string;
-  publicity?: 'publicet' | 'cenzet';
-  consent?: boolean;
-  consentLegal?: boolean;
-};
-
-const s = (v: string | undefined) => (v || '').trim();
-
 export async function POST(request: NextRequest) {
   if (!isDbConfigured()) {
     return NextResponse.json(
@@ -46,24 +32,57 @@ export async function POST(request: NextRequest) {
     );
   }
 
-  let body: Body;
+  // Public endpoint: bounded body, typed fields and length limits.
+  let body: Record<string, unknown>;
+  let f: Record<
+    | 'vards'
+    | 'uzvards'
+    | 'deklaretaAdrese'
+    | 'personasKods'
+    | 'organizacija'
+    | 'regNumurs'
+    | 'juridiskaAdrese'
+    | 'parstavjaVards'
+    | 'parstavjaUzvards'
+    | 'parstavjaPersonasKods'
+    | 'epasts'
+    | 'telefons',
+    string
+  >;
   try {
-    body = (await request.json()) as Body;
-  } catch {
-    return NextResponse.json({ ok: false, error: 'Nederīgs pieprasījums.' }, { status: 400 });
+    body = await readFormBody(request);
+    f = {
+      vards: textField(body.vards, FIELD_LIMITS.name),
+      uzvards: textField(body.uzvards, FIELD_LIMITS.name),
+      deklaretaAdrese: textField(body.deklaretaAdrese, FIELD_LIMITS.address),
+      personasKods: textField(body.personasKods, FIELD_LIMITS.code),
+      organizacija: textField(body.organizacija, FIELD_LIMITS.name),
+      regNumurs: textField(body.regNumurs, FIELD_LIMITS.code),
+      juridiskaAdrese: textField(body.juridiskaAdrese, FIELD_LIMITS.address),
+      parstavjaVards: textField(body.parstavjaVards, FIELD_LIMITS.name),
+      parstavjaUzvards: textField(body.parstavjaUzvards, FIELD_LIMITS.name),
+      parstavjaPersonasKods: textField(body.parstavjaPersonasKods, FIELD_LIMITS.code),
+      epasts: textField(body.epasts, FIELD_LIMITS.email),
+      telefons: textField(body.telefons, FIELD_LIMITS.phone),
+    };
+  } catch (error) {
+    if (error instanceof FormInputError) {
+      return NextResponse.json({ ok: false, error: error.message }, { status: error.status });
+    }
+    throw error;
   }
 
   const type: 'fiziska' | 'juridiska' = body.type === 'juridiska' ? 'juridiska' : 'fiziska';
-  const email = s(body.epasts);
-  const phone = s(body.telefons);
+  const email = f.epasts;
+  const phone = f.telefons;
 
-  if (!email || !email.includes('@')) {
+  if (!isSingleEmail(email)) {
     return NextResponse.json({ ok: false, error: 'Norādiet derīgu e-pastu.' }, { status: 400 });
   }
   if (!phone) {
     return NextResponse.json({ ok: false, error: 'Norādiet telefona numuru.' }, { status: 400 });
   }
-  if (!body.consent || !body.consentLegal) {
+  if (body.consent !== true || body.consentLegal !== true) {
     return NextResponse.json(
       {
         ok: false,
@@ -87,37 +106,34 @@ export async function POST(request: NextRequest) {
   let declaredAddress: string | null = null;
 
   if (type === 'fiziska') {
-    const vards = s(body.vards);
-    const uzvards = s(body.uzvards);
-    const adrese = s(body.deklaretaAdrese);
-    const kods = s(body.personasKods);
-    if (!vards || !uzvards || !adrese || !kods) {
+    if (!f.vards || !f.uzvards || !f.deklaretaAdrese || !f.personasKods) {
       return NextResponse.json(
         { ok: false, error: 'Aizpildiet visus obligātos laukus.' },
         { status: 400 }
       );
     }
-    fullName = `${vards} ${uzvards}`.trim();
-    personalCode = kods;
-    declaredAddress = adrese;
+    fullName = `${f.vards} ${f.uzvards}`.trim();
+    personalCode = f.personasKods;
+    declaredAddress = f.deklaretaAdrese;
   } else {
-    const org = s(body.organizacija);
-    const reg = s(body.regNumurs);
-    const jadr = s(body.juridiskaAdrese);
-    const pv = s(body.parstavjaVards);
-    const pu = s(body.parstavjaUzvards);
-    const pk = s(body.parstavjaPersonasKods);
-    if (!org || !reg || !jadr || !pv || !pu || !pk) {
+    if (
+      !f.organizacija ||
+      !f.regNumurs ||
+      !f.juridiskaAdrese ||
+      !f.parstavjaVards ||
+      !f.parstavjaUzvards ||
+      !f.parstavjaPersonasKods
+    ) {
       return NextResponse.json(
         { ok: false, error: 'Aizpildiet visus obligātos laukus.' },
         { status: 400 }
       );
     }
-    orgName = org;
-    regNumber = reg;
-    legalAddress = jadr;
-    repName = `${pv} ${pu}`.trim();
-    repPersonalCode = pk;
+    orgName = f.organizacija;
+    regNumber = f.regNumurs;
+    legalAddress = f.juridiskaAdrese;
+    repName = `${f.parstavjaVards} ${f.parstavjaUzvards}`.trim();
+    repPersonalCode = f.parstavjaPersonasKods;
     fullName = repName;
   }
 
