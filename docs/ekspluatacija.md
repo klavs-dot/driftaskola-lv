@@ -28,6 +28,23 @@ Slepenās vērtības glabā izvietošanas vides krātuvē. Lokālai izstrādei i
 - SEB atzvans `/api/seb-webhook` ir idempotents. Saistīto pieteikumu, biedru vai ziedojumu maina un kvīti sūta tikai pirmā maksājuma pāreja uz `paid`. Vēlāki atzvani apmaksātu maksājumu nemaina, un nezināmām atsaucēm EveryPay netiek vaicāts.
 - Rēķinu numuri `DDMMGG-N`, dokumentu datumi un grāmatvedības eksporta periods izmanto Rīgas kalendāra dienu arī tad, ja serveris darbojas UTC laikā.
 - Publiskās formas pieņem JSON līdz 32 KB. Lauku garuma ierobežojumi un līdzbraucēju skaits, ne vairāk kā 30, ir norādīti [ievades robežās](../src/lib/formInput.ts).
+- Pēc SEB maksājuma lietotājs atgriežas tās valodas lapā, kurā aizpildīja formu, piemēram, `/en/ziedot?status=return`. Latviešu lapa ir saknē. EveryPay maksājuma lapa atveras tajā pašā valodā. Atgriešanās adreses sākumu nosaka `SITE_URL`.
+- Grāmatvedības eksports periodu atlasa pēc maksājuma izveides datuma (noklusējums) vai pēc apmaksas datuma. Admin panelī to izvēlas laukā «Periods pēc», API to nosaka parametrs `basis=created` vai `basis=paid`.
+
+## Treniņu vietas
+
+Treniņa `capacity` ir vietu skaits automašīnām. Vietu aizņem tikai apmaksāts pieteikums ar automašīnu, tāpat kā admin rādītājā «Izpirktas / vietas kopā». Gaidoši pieteikumi vietu nerezervē, un līdzbraucēji vietu neaizņem. Kad vietas ir aizņemtas, kalendārs izvēli ar automašīnu atspējo, un API šādu pieteikumu noraida ar 409. Jau sākts maksājums vēlāk netiek noraidīts, tāpēc pēdējo vietu var apmaksāt vairāki dalībnieki vienlaikus.
+
+## Aizsardzība pret botiem
+
+- [Ātruma ierobežojumi](../src/lib/rateLimit.ts) vienai IP adresei: 12 treniņu pieteikumi un 12 ziedojumi 10 minūtēs, 8 biedru pieteikumi stundā un 10 nepareizas admin paroles 15 minūtēs. Pārsniedzot robežu, API atbild ar 429 un galveni `Retry-After`. SEB atzvani un biļešu skeneris netiek ierobežoti.
+- Ierobežojumu uzskaite glabājas servera instances atmiņā un pēc restarta sākas no jauna. Vercel var apkalpot pieprasījumus ar vairākām instancēm, tāpēc visas vietnes robežai iestati Vercel Firewall ātruma ierobežojuma noteikumu.
+- Klienta adresi nosaka pirmā `x-forwarded-for` vērtība. Vercel šo galveni pārraksta ar īsto adresi. Pašmitinātam serverim jābūt aiz starpniekservera, kas dara to pašu, citādi klients ierobežojumu var apiet.
+- Publiskajās formās ir cilvēkiem neredzams [slēptais lauks](../src/components/Honeypot.tsx). Ja tas ir aizpildīts, API atbild ar 400 un neko nesaglabā.
+
+## Biedru datu dzēšana
+
+Admin panelī poga «Dzēst datus» dzēš biedru pilnībā tikai tad, ja viņam nav rēķinu un maksājumu. Pretējā gadījumā biedrs tiek anonimizēts: vārds kļūst «Anonimizēts biedrs», kontakti, personas kods, adreses, organizācijas un pārstāvja dati tiek dzēsti, statuss kļūst `rejected`. Rēķini un maksājumi paliek grāmatvedībai ar rēķinā ierakstīto saņēmēju, un no jauna ģenerēts PDF lieto to pašu saņēmēju. Treniņu pieteikumi nav saistīti ar biedru, tāpēc tos apstrādā atsevišķi.
 
 ## Vietnes saturs
 
