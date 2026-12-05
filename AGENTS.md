@@ -40,7 +40,7 @@ Datubāzes komandas `npm run db:generate` un `npm run db:migrate` lieto tikai ar
 ### Sesijas sākumā
 
 1. Izlasi failus b. sadaļā norādītajā secībā.
-2. Ņem vienu uzdevumu: to, ko norādīja cilvēks, vai pirmo ar statusu `todo`, kura atkarības ir izpildītas. Pirmais nozīmē uzdevumu ar mazāko numuru. Atkarība ir izpildīta, ja tās statuss ir `done`.
+2. Ņem vienu uzdevumu: to, ko norādīja cilvēks, vai pirmo ar statusu `todo`, kura atkarības ir izpildītas. Pirmais nozīmē uzdevumu ar mazāko numuru. Atkarība ir izpildīta, ja tās statuss ir `done`. Ja neviens uzdevums nav pieejams, ziņo to cilvēkam un darbu nesāc.
 3. Izpildi `git fetch` un pārliecinies, ka uzdevums nav aizņemts citā zarā vai atvērtā PR. Precīzā komanda pati izpilda `git fetch`:
 
    ```bash

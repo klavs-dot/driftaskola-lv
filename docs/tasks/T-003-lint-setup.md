@@ -23,5 +23,5 @@ Pievienot komandu `npm run lint`, lai aģenti sesijas beigās var palaist lint, 
 ## Piezīmes
 
 - Pārbaudi Next.js 16 dokumentāciju mapē `node_modules/next/dist/docs/`, kā tagad ieteikts iestatīt ESLint. Vai komanda `next lint` vēl pastāv, nav pārbaudīts.
-- Nelabo lint kļūdas failos, kurus maina T-002, lai nerastos konflikti. Šo failu sarakstu parāda `git diff --stat origin/main origin/claude/driftaskola-live-audit`. Ja tajos ir kļūdas, pieraksti tās jaunā uzdevumā.
+- Nelabo lint kļūdas failos, kurus maina T-002, lai nerastos konflikti. Šo failu sarakstu parāda `git diff --stat origin/main...origin/claude/driftaskola-live-audit` (trīs punkti: tikai T-002 izmaiņas). Ja tajos ir kļūdas, pieraksti tās jaunā uzdevumā.
 - Lint pārbaudi GitHub Actions šajā uzdevumā nepievieno. To var darīt atsevišķā uzdevumā.

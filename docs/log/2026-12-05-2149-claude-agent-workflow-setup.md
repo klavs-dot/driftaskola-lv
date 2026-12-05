@@ -4,7 +4,7 @@
 - Zars: `claude/T-001-agent-workflow`
 - Sākuma commit (pilns SHA): `982319ac08f5439f467344ebab203b3310d54276`
 - Dokumentētā koda versija (pilns SHA): `982319ac08f5439f467344ebab203b3310d54276`. Vietnes kods šajā sesijā nav mainīts.
-- PR: vēl nav atvērts
+- PR: [klavs-dot/driftaskola-lv#1](https://github.com/klavs-dot/driftaskola-lv/pull/1) uz `main`
 
 ## Aģents un modelis
 
@@ -24,6 +24,8 @@ Claude Code mākoņa sesijā (claude.ai). Modeļa identifikators šeit nav ierak
 - Pievienota PR veidne, GitHub Actions pārbaude `session-log` ar skriptu `.github/scripts/check-session-log.sh` un uzdevumu pārbaudes skripts `scripts/task-check.sh`.
 - Pievienots `.env.example` tikai ar mainīgo nosaukumiem, papildināts `.gitignore`.
 - `docs/branches/README.md` un `docs/handoffs/README.md` sākumā pievienota piezīme, ka tās ir iepriekšējā kārtība.
+- Atvērts PR #1 uz `main`, un T-001 statuss nomainīts uz `review`.
+- Pēc jaunā aģenta pārbaudes papildināts `AGENTS.md` (ko darīt, ja neviens uzdevums nav pieejams), `docs/STATUS.md` un T-003 piezīmes komanda.
 
 ## Mainītie faili
 
@@ -41,12 +43,13 @@ Claude Code mākoņa sesijā (claude.ai). Modeļa identifikators šeit nav ierak
 
 ## Kas nav pabeigts
 
-- GitHub iestatījumi (birka `skip-log`, `main` aizsardzība un obligātā pārbaude) jāiestata cilvēkam.
-- Nekomitēto izmaiņu darba kopijā nav.
+- PR #1 gaida cilvēka pārskatīšanu un apvienošanu. Pirms apvienošanas jāpārbauda Vercel projekta Git iestatījumi, jo apvienošana var izraisīt produkcijas izvietošanu.
+- GitHub iestatījumi (birka `skip-log`, `main` aizsardzība un obligātā pārbaude `session-log`) jāiestata cilvēkam.
+- Nekomitēto izmaiņu darba kopijā nav. Pārbaužu žurnāli palika sesijas pagaidu mapē un nav saglabāti.
 
 ## Nākamais solis nākamajam aģentam
 
-Kad cilvēks ir apvienojis T-001 PR ar `main`, palaid `sh scripts/task-check.sh T-003` un, ja uzdevums ir brīvs, sāc T-003.
+Kad cilvēks ir apvienojis PR #1 ar `main`, palaid `sh scripts/task-check.sh T-003`. Ja T-001 vēl ir `review`, nomaini to uz `done`, kā nosaka `AGENTS.md`, un sāc T-003.
 
 ## Kā pārbaudīt rezultātu
 
@@ -58,6 +61,10 @@ Kad cilvēks ir apvienojis T-001 PR ar `main`, palaid `sh scripts/task-check.sh 
 - `session-log.yml` ir derīgs YAML. Abi skripti izgāja `sh -n` (dash) un `bash -n` sintakses pārbaudi.
 - `sh scripts/task-check.sh`: `--next` deva `T-015`, `T-003` deva kodu 1 (atkarība T-001 nav pabeigta), `T-001` deva kodu 0, `T-999` un nederīgs arguments deva kodu 3.
 - `node_modules/next/dist/server/lib/generate-agent-files.js` funkcija `hasCurrentAgentRules` atgrieza `true` jaunajam `AGENTS.md`.
+- Pēc push `task-check.sh` rādīja T-001 kā «this branch» (kods 0) un T-002 kā aizņemtu zarā `claude/driftaskola-live-audit` (kods 1). Rezerves ceļš ar `curl` strādāja, kad `gh` neizdevās. Bez `gh` un `curl` skripts deva kodu 2.
+- PR #1 faktiskais failu saraksts no GitHub API (176 faili) caur `check-session-log.sh` deva kodu 0 un atrada šo žurnālu.
+- GitHub Actions pārbaude `session-log` PR #1 pirmajam commit `5c42f81` beidzās ar `success` (nolasīts caur check-runs API).
+- Jauns Claude apakšaģents bez sarunas konteksta saņēma vienīgo norādi «Izlasi AGENTS.md un pasaki, kas ir šis projekts, kas ir izdarīts un kurš uzdevums jāņem nākamais.» Apakšaģents pareizi nosauca projektu, Codex izvietojumu, T-002 un T-001 stāvokli. Nākamo uzdevumu tas noteica pareizi: aģentam pašlaik nav pieejama uzdevuma, un pēc T-001 apvienošanas jāņem T-003. To apstiprināja arī `task-check.sh`. Atbilde bija precīza un bez minējumiem, tāpēc pārbaude netika atkārtota. Apakšaģenta ieteikumi ieviesti. Piezīme: apakšaģenta kontekstā bija arī iepriekšējais `AGENTS.md` teksts, ko šī sesija ielādēja pirms izmaiņām, bet apakšaģents vadījās pēc faila diskā. Jaunā sesijā tiek ielādēts jaunais fails.
 
 ### Izlaistās pārbaudes
 

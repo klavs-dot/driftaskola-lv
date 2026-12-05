@@ -1,5 +1,5 @@
 ---
-status: in-progress
+status: review
 owner: claude
 branch: claude/T-001-agent-workflow
 depends-on: []
@@ -14,14 +14,14 @@ Sagatavot repozitoriju, lai vairāki AI aģenti var strādāt pēc kārtas un vi
 
 ## Pieņemšanas kritēriji
 
-- [ ] `AGENTS.md` ir vienīgais noteikumu avots ar sadaļām a–e. `CLAUDE.md` satur tikai `@AGENTS.md`, `GEMINI.md` un `.github/copilot-instructions.md` tikai norāda uz `AGENTS.md`.
-- [ ] `README.md` apraksta projektu, stāvokli, komandas un mapes, un tajā ir norāde uz `AGENTS.md`.
-- [ ] Ir `docs/STATUS.md`, `docs/ARCHITECTURE.md`, `docs/tasks/`, `docs/log/` un `docs/decisions/` ar veidnēm.
-- [ ] Ir PR veidne un GitHub Actions pārbaude `session-log` ar izņēmumu birkai `skip-log`.
-- [ ] Ir `.env.example` tikai ar mainīgo nosaukumiem.
-- [ ] README un AGENTS.md komandas ir pārbaudītas vai atzīmētas kā nepārbaudītas.
-- [ ] Jauns aģents bez sarunas konteksta pēc `AGENTS.md` pareizi nosauc projektu, paveikto un nākamo uzdevumu.
-- [ ] PR uz `main` ir atvērts, un apvienošanu apstiprina cilvēks.
+- [x] `AGENTS.md` ir vienīgais noteikumu avots ar sadaļām a–e. `CLAUDE.md` satur tikai `@AGENTS.md`, `GEMINI.md` un `.github/copilot-instructions.md` tikai norāda uz `AGENTS.md`.
+- [x] `README.md` apraksta projektu, stāvokli, komandas un mapes, un tajā ir norāde uz `AGENTS.md`.
+- [x] Ir `docs/STATUS.md`, `docs/ARCHITECTURE.md`, `docs/tasks/`, `docs/log/` un `docs/decisions/` ar veidnēm.
+- [x] Ir PR veidne un GitHub Actions pārbaude `session-log` ar izņēmumu birkai `skip-log`.
+- [x] Ir `.env.example` tikai ar mainīgo nosaukumiem.
+- [x] README un AGENTS.md komandas ir pārbaudītas vai atzīmētas kā nepārbaudītas.
+- [x] Jauns aģents bez sarunas konteksta pēc `AGENTS.md` pareizi nosauc projektu, paveikto un nākamo uzdevumu.
+- [x] PR uz `main` ir atvērts: [klavs-dot/driftaskola-lv#1](https://github.com/klavs-dot/driftaskola-lv/pull/1). Apvienošanu apstiprina cilvēks.
 
 ## Piezīmes
 
