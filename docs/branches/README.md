@@ -1,5 +1,7 @@
 # Atzaru stāvoklis
 
+> Vēsture. No 2026-12-05 jaunam darbam lieto `docs/STATUS.md`, `docs/tasks/` un `docs/log/` pēc [AGENTS.md](../../AGENTS.md). Šī mape saglabāta vēsturei, un jaunus ierakstus tajā nepievieno. Pamatojums: [lēmums par darba kārtību](../decisions/2026-12-05-agent-workflow.md).
+
 Katram darba atzaram ir savs fails šajā mapē. Atver to no attiecīgā atzara darba kopijas. Atzaru identificē pēc precīzā nosaukuma faila laukā **Precīzs Git atzars**.
 
 ## Faila atrašana

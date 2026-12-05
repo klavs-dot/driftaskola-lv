@@ -24,3 +24,12 @@ Thumbs.db
 # IDE
 .vscode/
 .idea/
+
+# Logs and test output
+npm-debug.log*
+coverage/
+test-results/
+playwright-report/
+
+# Local AI tool settings
+.claude/settings.local.json
