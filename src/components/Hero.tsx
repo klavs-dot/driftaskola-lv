@@ -1,14 +1,35 @@
 'use client';
 
+import Image from 'next/image';
 import { ChevronDown } from 'lucide-react';
 import { useContent } from "@/components/ContentProvider";
+
+// The four program photos, shown as a dimmed 2×2 collage behind the hero.
+const COLLAGE = [
+  '/programmas-kartingi.jpg',
+  '/programmas-drifts.jpg',
+  '/programmas-simulators.jpg',
+  '/programmas-mehanika.jpg',
+];
 
 export default function Hero() {
   const { content } = useContent();
   const c = content?.hero;
+  const ui = content?.ui?.hero;
 
   return (
     <section className="relative w-full h-screen overflow-hidden hero-gradient">
+      {/* Program-photo collage background */}
+      <div className="absolute inset-0 grid grid-cols-2 grid-rows-2">
+        {COLLAGE.map((src) => (
+          <div key={src} className="relative overflow-hidden">
+            <Image src={src} alt="" fill priority sizes="50vw" className="object-cover opacity-75" />
+          </div>
+        ))}
+      </div>
+      {/* Dark veil so the heading and effects stay readable over the photos */}
+      <div className="absolute inset-0 bg-gradient-to-b from-[#0f172a]/60 via-[#0f172a]/55 to-[#0f172a]/80" />
+
       {/* Animated background particles/shapes */}
       <div className="absolute inset-0 overflow-hidden">
         {/* Racing stripes - subtle diagonal lines */}
@@ -54,33 +75,17 @@ export default function Hero() {
         </div>
 
         {/* Descriptive paragraph */}
-        <div className="animate-fade-in-up max-w-2xl mb-10" style={{ animationDelay: '0.4s' }}>
+        <div className="animate-fade-in-up max-w-2xl" style={{ animationDelay: '0.4s' }}>
           <p className="text-base sm:text-lg text-gray-300 text-center leading-relaxed">
             {c?.description || "Biedrība “Iespēju Sabiedrība” attīsta driftu, aktīvu atpūtu un motoru sportu bērniem, jauniešiem, pieaugušajiem un cilvēkiem ar invaliditāti. Mēs organizējam nodarbības ar “Wolftrike” drifta kartingiem, drifta simulatoriem un īstām automašīnām drošā, slēgtā vidē, lai interese par ātrumu un tehniku pārtaptu prasmēs, disciplīnā un pārliecībā."}
           </p>
-        </div>
-
-        {/* CTA Buttons */}
-        <div className="animate-fade-in-up flex flex-col sm:flex-row gap-4 mb-12" style={{ animationDelay: '0.6s' }}>
-          <a
-            href="#programmas"
-            className="px-8 py-4 bg-orange-600 hover:bg-orange-700 text-white font-bold text-lg rounded-lg transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-orange-500/50"
-          >
-            {c?.ctaPrimary || "Uzzini vairāk"}
-          </a>
-          <a
-            href="#kontakti"
-            className="px-8 py-4 border-2 border-cyan-400 text-cyan-400 hover:bg-cyan-400 hover:text-gray-900 font-bold text-lg rounded-lg transition-all duration-300 transform hover:scale-105"
-          >
-            {c?.ctaSecondary || "Sazinies ar mums"}
-          </a>
         </div>
       </div>
 
       {/* Scroll indicator */}
       <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-10 animate-bounce">
         <div className="flex flex-col items-center gap-2">
-          <p className="text-cyan-400 text-sm font-semibold">Ritini zemāk</p>
+          <p className="text-cyan-400 text-sm font-semibold">{ui?.scrollDown || "Ritini zemāk"}</p>
           <ChevronDown className="w-6 h-6 text-orange-500" />
         </div>
       </div>

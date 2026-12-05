@@ -1,0 +1,39 @@
+name: Session log
+
+# Fails a pull request that changes files outside docs/ without adding a new
+# session log in docs/log/. Pull requests with the label skip-log pass.
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, labeled, unlabeled]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  session-log:
+    name: session-log
+    runs-on: ubuntu-latest
+    steps:
+      - name: Skip because of the skip-log label
+        if: contains(github.event.pull_request.labels.*.name, 'skip-log')
+        run: echo "The pull request has the label skip-log. Session log check skipped."
+
+      - name: Check out the check script
+        if: ${{ !contains(github.event.pull_request.labels.*.name, 'skip-log') }}
+        uses: actions/checkout@v5
+        with:
+          sparse-checkout: .github/scripts
+          persist-credentials: false
+
+      - name: Require a new session log for changes outside docs/
+        if: ${{ !contains(github.event.pull_request.labels.*.name, 'skip-log') }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          gh api --paginate "repos/$REPO/pulls/$PR_NUMBER/files?per_page=100" \
+            --jq '.[] | [.status, .filename, (.previous_filename // "")] | @tsv' > "$RUNNER_TEMP/changed-files.tsv"
+          sh .github/scripts/check-session-log.sh < "$RUNNER_TEMP/changed-files.tsv"

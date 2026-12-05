@@ -1,0 +1,1 @@
+ALTER TABLE "training_events" ADD COLUMN "ends_at" timestamp with time zone;

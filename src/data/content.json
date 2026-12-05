@@ -7,36 +7,198 @@
     "ctaSecondary": "Sazinies ar mums"
   },
   "programs": {
-    "sectionTitle": "Ko mēs piedāvājam",
+    "sectionTitle": "Sabiedriskā labuma aktivitātes",
     "subtitle": "Drošas, iekļaujošas un izglītojošas aktivitātes — no pirmā pieskāriena driftam līdz tehniskām prasmēm.",
     "items": [
       {
         "title": "Bezmaksas treniņi ar “Wolftrike” drifta kartingiem",
+        "image": "/programmas-kartingi.jpg",
         "paragraphs": [
           "Sadarbībā ar “Wolftrike” un “Drift Arena” biedrība organizē bezmaksas treniņus un iekļaujošus pasākumus ar īpaši pielāgotiem drifta kartingiem.",
           "Aktivitātes paredzētas bērniem, jauniešiem, pieaugušajiem un cilvēkiem ratiņkrēslos, dodot iespēju drošā vidē apgūt sānslīdes pamatus, attīstīt reakciju, koordināciju un pārliecību par savām spējām."
+        ],
+        "audience": [
+          "children",
+          "youth",
+          "adults",
+          "wheelchair"
         ]
       },
       {
         "title": "Drifta treniņi ar īstu automašīnu Kurzemē",
+        "image": "/programmas-drifts.jpg",
         "paragraphs": [
           "Biedrība organizē drifta treniņus ar īstām automašīnām slēgtā un drošā vidē Kurzemē, ievērojot autosporta drošības principus un noteikumus.",
           "Šo treniņu mērķis ir dot iespēju apgūt sānslīdes kontroli, trajektoriju, ātruma izjūtu un atbildīgu braukšanu legālā vidē, novirzot interesi par ātrumu no ielām uz drošu treniņu laukumu."
+        ],
+        "audience": [
+          "children",
+          "youth",
+          "adults",
+          "wheelchair"
         ]
       },
       {
         "title": "Drifta simulators uz īstas automašīnas bāzes",
+        "image": "/programmas-simulators.jpg",
         "paragraphs": [
           "Biedrība piedāvā izglītojošas nodarbības ar drifta simulatoru, kas būvēts uz īstas automašīnas bāzes.",
           "Simulators ļauj bērniem un jauniešiem droši apgūt pirmos soļus driftā, trenēt reakciju, koncentrēšanos, stūres un pedāļu kontroli, vienlaikus parādot, ka videospēles un simulatori var būt arī veselīgs un noderīgs prasmju attīstības veids."
+        ],
+        "audience": [
+          "children",
+          "youth",
+          "adults",
+          "wheelchair"
         ]
       },
       {
         "title": "Mehāniķu nodarbības bērniem un jauniešiem",
+        "image": "/programmas-mehanika.jpg",
         "paragraphs": [
           "Biedrība organizē izglītojošas mehāniķu nodarbības, kur bērni un jaunieši var iepazīt automašīnas, motoru, bremžu, piekares un citu tehnisko sistēmu darbību.",
           "Šīs nodarbības attīsta praktisko domāšanu, pacietību un interesi par tehniku, mehāniku, inženieriju un autosportu, palīdzot saprast ne tikai to, kā braukt, bet arī kas notiek zem virsbūves."
+        ],
+        "audience": [
+          "children",
+          "youth",
+          "adults",
+          "wheelchair"
         ]
+      }
+    ]
+  },
+  "parBiedribu": {
+    "sectionTitle": "Par biedrību",
+    "intro": "Biedrība “Iespēju Sabiedrība” ir izveidota ar mērķi attīstīt, atbalstīt un popularizēt aktīvu atpūtu, sportu un motoru sportu kā pieejamu, izglītojošu un iekļaujošu vidi dažādām sabiedrības grupām.",
+    "cards": [
+      {
+        "title": "Drifts visām vecuma grupām",
+        "text": "Mūsu galvenā prioritāte ir popularizēt driftu visām vecuma grupām, īpaši sākot ar bērniem un jauniešiem. Mēs vēlamies parādīt, ka drifts nav tikai autosporta disciplīna, bet arī veids, kā attīstīt koordināciju, reakciju, telpisko domāšanu, disciplīnu un izpratni par tehniku."
+      },
+      {
+        "title": "Sānslīdes pamati jau no bērnības",
+        "text": "Sadarbībā ar “Wolftrike” un “Drift Arena” biedrība attīsta nodarbības ar īpašiem drifta kartingiem, lai bērni jau no pirmās klases vecuma drošā un kontrolētā vidē varētu apgūt sānslīdes pamatprincipus. Šādas nodarbības palīdz bērniem izprast kustību, līdzsvaru, trajektoriju, ātruma kontroli un atbildīgu rīcību pie stūres, vienlaikus attīstot koncentrēšanos, pašdisciplīnu un pārliecību par savām spējām."
+      },
+      {
+        "title": "Veselīga videospēļu un simulatoru izmantošana",
+        "text": "Biedrības darbībā būtiska loma ir arī veselīgai un mērķtiecīgai videospēļu un simulatoru izmantošanai. Mēs ticam, ka bērni un jaunieši, izmantojot simulatorus, var iegūt praktiskas iemaņas, kas vēlāk palīdz izprast braukšanas pamatus, drošību, kustību un tehnikas darbību reālā vidē."
+      },
+      {
+        "title": "Droši drifta treniņi Kurzemē",
+        "text": "Viens no būtiskiem biedrības mērķiem ir arī organizēt drifta treniņus Kurzemes reģionā ar automašīnām drošā, kontrolētā un slēgtā vidē, ievērojot visus Latvijas Automobiļu federācijas Drifta komisijas noteikumus. Līdz biedrības izveidei Kurzemes reģionā šādas iespējas bija ļoti ierobežotas vai praktiski nepieejamas, tāpēc biedrība vēlas radīt legālu un sakārtotu vidi, kur jaunieši un autosporta entuziasti var trenēties atbildīgi."
+      },
+      {
+        "title": "No ielām uz drošu vidi",
+        "text": "Šāda pieeja palīdz novirzīt interesi par ātrumu, automašīnām un sānslīdi no ielām uz tam paredzētu vietu. Tā vietā, lai riskētu satiksmē, jauniešiem un interesentiem tiek dota iespēja mācīties drošībā, pieredzējušu cilvēku uzraudzībā un pēc skaidriem noteikumiem. Tas veicina atbildīgāku attieksmi pret braukšanu, samazina vēlmi izpausties uz koplietošanas ceļiem un palīdz veidot veselīgāku autosporta kultūru reģionā."
+      },
+      {
+        "title": "Iekļaujoša sabiedrība",
+        "text": "Savās aktivitātēs mēs īpaši domājam arī par bērniem, jauniešiem un cilvēkiem ar invaliditāti, tai skaitā cilvēkiem ar kustību, redzes vai dzirdes traucējumiem. Sports, kustība un tehnika var būt ne tikai aizraujoša brīvā laika nodarbe, bet arī veids, kā attīstīt pašapziņu, drosmi, sadarbību un interesi par tehnisko domāšanu."
+      },
+      {
+        "title": "Pieejamība ikvienam",
+        "text": "Biedrības darbības pamatā ir ideja par iekļaujošu sabiedrību, kur ikvienam ir iespēja piedalīties, izmēģināt jaunas aktivitātes un justies piederīgam. Mēs vēlamies veicināt tādu aktivitāšu, infrastruktūras un tehnikas pieejamību, kas dod iespēju sportā un aktīvā atpūtā iesaistīties arī tiem cilvēkiem, kuriem ikdienā šādas iespējas bieži ir ierobežotas."
+      },
+      {
+        "title": "Tehnika, kustība un veselīgs dzīvesveids",
+        "text": "Īpašu uzmanību pievēršam motoru sporta un tehnisko aktivitāšu popularizēšanai drošā un kontrolētā vidē. Caur praktiskām nodarbībām, apmācībām, drifta simulatoriem, īpašiem drifta kartingiem, automašīnu treniņiem un citām pieredzes aktivitātēm mēs veicinām interesi par tehnikas un materiālu uzbūvi, kustību, drošību un veselīgu dzīvesveidu."
+      },
+      {
+        "title": "Mūsu mērķis",
+        "text": "Mūsu mērķis ir radīt vidi, kur drifts, sports, tehnika un aktīva atpūta kļūst pieejama plašākai sabiedrībai neatkarīgi no vecuma, pieredzes vai fiziskajām iespējām."
+      }
+    ],
+    "founder": {
+      "label": "Dibinātājs un idejas autors",
+      "name": "Klāvs Ašmanis",
+      "imagePlaceholder": "Klāva Ašmaņa foto",
+      "image": "/about-klavs.jpg",
+      "paragraphs": [
+        "Biedrības “Iespēju Sabiedrība” dibinātājs un idejas autors ir Klāvs Ašmanis.",
+        "Klāvs ir Liepājas uzņēmējs, autosporta entuziasts un cilvēks, kurš ilgstoši ir strādājis pie idejas radīt vidi, kur drifts, kustība un tehnika ir pieejama ne tikai profesionāliem sportistiem, bet arī bērniem, jauniešiem un cilvēkiem, kuriem līdz šim šādas iespējas bijušas ierobežotas.",
+        "Klāvs ir arī “Wolftrike” drifta kartingu ražotājs. Strādājot pie šī produkta attīstības, viņš ātri saprata, ka drifta kartingi var būt piemēroti ne tikai izklaidei un treniņiem, bet arī cilvēkiem ratiņkrēslos. Šodien “Drift Arena” pieredze ir attīstījusies tik tālu, ka cilvēki ratiņkrēslos var pilnvērtīgi piedalīties braucienos kopā ar pārējiem dalībniekiem, nejūtoties nodalīti vai ierobežoti.",
+        "Klāva redzējums ir šo iespēju attīstīt vēl tālāk ar biedrības palīdzību, sākot no pirmajām sānslīdes nodarbībām bērniem un cilvēkiem ar dažādām spējām līdz pat reālai autosporta videi. Pasaulē jau ir piemēri, kur cilvēki ar ļoti smagiem fiziskiem ierobežojumiem, tai skaitā braucēji bez rokām, spēj piedalīties autosportā, ja tiek radīta piemērota tehnika, droša vide un pareiza atbalsta sistēma.",
+        "Tieši tāpēc “Iespēju Sabiedrība” nav tikai biedrība par driftu vai motoru sportu. Tā ir iniciatīva par iespējām, drosmi un iekļaušanu. Par pārliecību, ka kustība, tehnika un adrenalīns var būt pieejams daudz plašākam cilvēku lokam, ja ir cilvēki, kuri gatavi pielāgot vidi, domāt plašāk un noticēt, ka “neiespējami” bieži vien nozīmē tikai to, ka risinājums vēl nav atrasts.",
+        "Klāvs šajā ceļā nav viens. Kopā ar viņu ir sadarbības partneri, biedrība “Latvia Drift”, uzņēmumu “Wolftrike” un “Drift Arena” komandas, kā arī draugi un domubiedri, kuri tic, ka autosports var būt pieejams, drošs un iedvesmojošs daudz plašākai sabiedrības daļai."
+      ]
+    }
+  },
+  "members": {
+    "sectionTitle": "Komanda & Biedri",
+    "intro": "Biedrību “Iespēju Sabiedrība” veido valdes loceklis, balstiesīgie biedri un atbalsta biedri. Biedrības darbība tiek organizēta saskaņā ar tās statūtos noteiktajiem mērķiem un uzdevumiem.",
+    "board": {
+      "title": "Valdes loceklis",
+      "member": {
+        "name": "Klāvs Ašmanis",
+        "role": "Valdes loceklis",
+        "description": "Biedrības dibinātājs un idejas autors. Atbild par biedrības stratēģisko virzienu, projektu attīstību un sadarbību ar partneriem.",
+        "photo": "/biedri-klavs.jpg"
+      }
+    },
+    "voting": {
+      "title": "Balstiesīgie biedri",
+      "members": [
+        {
+          "name": "Klāvs Ašmanis",
+          "role": "Loma: Dibinātājs, projektu attīstība un autosporta virziens.",
+          "photo": "/biedri-klavs.jpg"
+        },
+        {
+          "name": "Kristaps Andrejevs",
+          "role": "Loma: Biedrības biedrs, projektu un aktivitāšu atbalsts.",
+          "photo": "/biedri-kristaps.jpg"
+        },
+        {
+          "name": "Roberts Trumars",
+          "role": "Loma: Biedrības biedrs, tehnisko un organizatorisko aktivitāšu atbalsts.",
+          "photo": "/biedri-roberts.jpg"
+        },
+        {
+          "name": "Margarita Henzele",
+          "role": "Loma: Biedrības biedre, administratīvo un organizatorisko procesu atbalsts.",
+          "photo": "/biedri-margarita.jpg"
+        }
+      ]
+    },
+    "supporters": {
+      "title": "Atbalsta biedri",
+      "note": "Atbalsta biedru saraksts tiks papildināts."
+    },
+    "membershipFee": 10,
+    "countLabel": "Kopā jau esam {count} biedri",
+    "ctaLabel": "Kļūt par biedru",
+    "moreLabel": "Iepazīt vairāk"
+  },
+  "musuDraugi": {
+    "sectionTitle": "Mūsu draugi",
+    "intro": "Biedrības “Iespēju Sabiedrība” darbību palīdz īstenot sadarbības partneri, atbalstītāji un domubiedri, kuri tic mūsu mērķiem un palīdz veidot drošu, iekļaujošu un izglītojošu vidi.",
+    "partners": [
+      {
+        "name": "Wolftrike",
+        "logo": "/wolftrike-logo-white.png",
+        "url": "https://www.wolftrike.eu",
+        "dark": true
+      },
+      {
+        "name": "Drift Arena",
+        "logo": "/drift-arena-logo.png",
+        "url": "https://www.driftarena.com"
+      },
+      {
+        "name": "Latvia Drift",
+        "logo": "/drift-latvia-logo.png",
+        "url": "https://www.driftlatvia.com"
+      },
+      {
+        "name": "Latvijas Automobiļu Federācija (LAF)",
+        "logo": "/laf-logo.png",
+        "url": "https://laf.lv/sports/drifta-un-dragreisa-komisija/"
+      },
+      {
+        "name": "Liepājas Ras",
+        "logo": "/liepajas-ras-logo.png",
+        "url": "https://liepajasras.lv/"
       }
     ]
   },
@@ -62,10 +224,22 @@
       "title": "Ko mēs vēlamies dot",
       "text": "Driftošana un autosports nav tikai par braukšanu. Tas ir par attīstību, pašatklāšanu un iespēju gūšanu. Mēs cenšamies dot mūsu dalībniekiem:",
       "items": [
-        { "bold": "Pārliecību par sevi", "text": "— katrs dalībnieks ir vērtīgs un spējīgs" },
-        { "bold": "Disciplīnu un atbildību", "text": "— pamatīgas un nepieciešamas rīcības prasmes" },
-        { "bold": "Koordināciju un prasmes", "text": "— reālas, nozīmīgas tehniskās iemaņas" },
-        { "bold": "Prieku un motivāciju", "text": "— to, kas padara dzīvi jēgpilnu" }
+        {
+          "bold": "Pārliecību par sevi",
+          "text": "— katrs dalībnieks ir vērtīgs un spējīgs"
+        },
+        {
+          "bold": "Disciplīnu un atbildību",
+          "text": "— pamatīgas un nepieciešamas rīcības prasmes"
+        },
+        {
+          "bold": "Koordināciju un prasmes",
+          "text": "— reālas, nozīmīgas tehniskās iemaņas"
+        },
+        {
+          "bold": "Prieku un motivāciju",
+          "text": "— to, kas padara dzīvi jēgpilnu"
+        }
       ]
     },
     "whyDrift": {
@@ -87,21 +261,53 @@
     "values": {
       "title": "Vērtības",
       "text": "Principi, kas vieno mūsu kopienu un vada mūsu lēmumus:",
-      "items": ["Iespējas", "Iekļaušana", "Drošība", "Attīstība", "Motivācija", "Tehniskā izglītība", "Kustība un veselīgs dzīvesveids"]
+      "items": [
+        "Iespējas",
+        "Iekļaušana",
+        "Drošība",
+        "Attīstība",
+        "Motivācija",
+        "Tehniskā izglītība",
+        "Kustība un veselīgs dzīvesveids"
+      ]
     },
     "bottomText": "Mūsu biedrība ir veidota uz spēcīgu vērtību pamata, kuru mēs dzīvojam katru dienu. Katrs dalībnieks ir svarīgs, un mēs uzņemamies pienākumu nodrošināt drošu, iekļaujošu un motivējošu vidi izaugsmei un attīstībai."
   },
   "activities": {
     "sectionTitle": "Ko mēs darām",
     "items": [
-      { "title": "Drifta apmācība bērniem un jauniešiem", "description": "Mācām driftu saprotamā, aizraujošā un drošā veidā. Bērni var sākt apgūt drifta pamatus jau no 1. klases vecuma posma — soli pa solim, ar individuālu pieeju un profesionālu vadību." },
-      { "title": "Drifta tricikli — pirmie soļi", "description": "Drifta tricikli ir ideāls veids, kā bērniem iepazīt sānu slidināšanas sajūtu. Tie attīsta līdzsvaru, koordināciju un sajūsmu par kustību — viss notiek drošā un kontrolētā vidē." },
-      { "title": "Drifta simulators", "description": "Mūsu simulators ir izveidots kā īsta automašīna — ar stūri, pedāļiem un reālistisku vizuālo pieredzi. Tas palīdz saprast trajektorijas, reakciju un auto kontroli pirms izkāpšanas reālā trasē." },
-      { "title": "Teorētiskās nodarbības", "description": "Sniedzam teorētiskās zināšanas par drifta tehniku, transportlīdzekļa kontroli, drošību, trajektorijām un mehānismu izpratni. Teorija un prakse iet roku rokā." },
-      { "title": "Jauniešu motivēšana", "description": "Iedvesmojam jauniešus sasniegt vairāk — gan autosportā, gan dzīvē. Attīstām disciplīnu, mērķtiecību, pašpārliecinātību un komandas garu." },
-      { "title": "Pieejamība cilvēkiem ratiņkrēslos", "description": "Esam radījuši iespēju driftēt arī cilvēkiem ar kustību ierobežojumiem. Ikvienam ir tiesības piedzīvot autosporta emocijas un adrenaīnu." },
-      { "title": "Pasākumi un demonstrācijas", "description": "Organizējam publiskus pasākumus, demonstrācijas braucienus un iepazīšanās nodarbības, lai autosporta prieku varētu piedzīvot ikviens." },
-      { "title": "Droša vide", "description": "Drošība ir mūsu prioritāte. Visas aktivitātes notiek kontrolētā vidē ar profesionālu aprīkojumu un pieredzējušu instruktoru vadībā." }
+      {
+        "title": "Drifta apmācība bērniem un jauniešiem",
+        "description": "Mācām driftu saprotamā, aizraujošā un drošā veidā. Bērni var sākt apgūt drifta pamatus jau no 1. klases vecuma posma — soli pa solim, ar individuālu pieeju un profesionālu vadību."
+      },
+      {
+        "title": "Drifta tricikli — pirmie soļi",
+        "description": "Drifta tricikli ir ideāls veids, kā bērniem iepazīt sānu slidināšanas sajūtu. Tie attīsta līdzsvaru, koordināciju un sajūsmu par kustību — viss notiek drošā un kontrolētā vidē."
+      },
+      {
+        "title": "Drifta simulators",
+        "description": "Mūsu simulators ir izveidots kā īsta automašīna — ar stūri, pedāļiem un reālistisku vizuālo pieredzi. Tas palīdz saprast trajektorijas, reakciju un auto kontroli pirms izkāpšanas reālā trasē."
+      },
+      {
+        "title": "Teorētiskās nodarbības",
+        "description": "Sniedzam teorētiskās zināšanas par drifta tehniku, transportlīdzekļa kontroli, drošību, trajektorijām un mehānismu izpratni. Teorija un prakse iet roku rokā."
+      },
+      {
+        "title": "Jauniešu motivēšana",
+        "description": "Iedvesmojam jauniešus sasniegt vairāk — gan autosportā, gan dzīvē. Attīstām disciplīnu, mērķtiecību, pašpārliecinātību un komandas garu."
+      },
+      {
+        "title": "Pieejamība cilvēkiem ratiņkrēslos",
+        "description": "Esam radījuši iespēju driftēt arī cilvēkiem ar kustību ierobežojumiem. Ikvienam ir tiesības piedzīvot autosporta emocijas un adrenaīnu."
+      },
+      {
+        "title": "Pasākumi un demonstrācijas",
+        "description": "Organizējam publiskus pasākumus, demonstrācijas braucienus un iepazīšanās nodarbības, lai autosporta prieku varētu piedzīvot ikviens."
+      },
+      {
+        "title": "Droša vide",
+        "description": "Drošība ir mūsu prioritāte. Visas aktivitātes notiek kontrolētā vidē ar profesionālu aprīkojumu un pieredzējušu instruktoru vadībā."
+      }
     ]
   },
   "whyMatters": {
@@ -129,24 +335,54 @@
     "sectionTitle": "Nodarbības bērniem un jauniešiem",
     "subtitle": "Speciāli izstrādāta programma, kas iedvesmo un attīsta jaunas paaudzes drifta entuziastus",
     "contentBlocks": [
-      { "title": "No kāda vecuma", "description": "Drifta pamatus var sākt apgūt jau no 1. klases vecuma posma (~7 gadi). Katram bērnam tiek nodrošināta individuāla pieeja atbilstoši viņa vecumam un prasmju līmenim." },
-      { "title": "Ko apgūst", "description": "Drifta pamattehniku, transportlīdzekļa kontroli, trajektoriju izpratni, drošības principus un tehnisko domāšanu." },
-      { "title": "Kādas prasmes attīsta", "description": "Koordināciju, reakcijas ātrumu, disciplīnu, mērķtiecību, pašpārliecinātību, komandas darbu un tehnisko izpratni." }
+      {
+        "title": "No kāda vecuma",
+        "description": "Drifta pamatus var sākt apgūt jau no 1. klases vecuma posma (~7 gadi). Katram bērnam tiek nodrošināta individuāla pieeja atbilstoši viņa vecumam un prasmju līmenim."
+      },
+      {
+        "title": "Ko apgūst",
+        "description": "Drifta pamattehniku, transportlīdzekļa kontroli, trajektoriju izpratni, drošības principus un tehnisko domāšanu."
+      },
+      {
+        "title": "Kādas prasmes attīsta",
+        "description": "Koordināciju, reakcijas ātrumu, disciplīnu, mērķtiecību, pašpārliecinātību, komandas darbu un tehnisko izpratni."
+      }
     ],
     "additionalBlocks": [
-      { "title": "Kā notiek soli pa solim", "description": "Sākam ar teoriju un simulatoru, turpinām ar drifta tricikliem un pakāpeniski pārejam uz reālu drifta pieredzi. Katrs solis ir pārdomāts un drošs." },
-      { "title": "Teorija + prakse", "description": "Teorētiskās zināšanas par fiziku, mehāniku un kustību tiek savienotas ar praktisku pieredzi — tā radot dziļāku izpratni un patiesu interesi." },
-      { "title": "Motivācija un raksturs", "description": "Drifta apguve māca nepadoties, pieņemt izaicinājumus un ticēt saviem spēkiem — tās ir vērtības, kas noderēs visā dzīvē." }
+      {
+        "title": "Kā notiek soli pa solim",
+        "description": "Sākam ar teoriju un simulatoru, turpinām ar drifta tricikliem un pakāpeniski pārejam uz reālu drifta pieredzi. Katrs solis ir pārdomāts un drošs."
+      },
+      {
+        "title": "Teorija + prakse",
+        "description": "Teorētiskās zināšanas par fiziku, mehāniku un kustību tiek savienotas ar praktisku pieredzi — tā radot dziļāku izpratni un patiesu interesi."
+      },
+      {
+        "title": "Motivācija un raksturs",
+        "description": "Drifta apguve māca nepadoties, pieņemt izaicinājumus un ticēt saviem spēkiem — tās ir vērtības, kas noderēs visā dzīvē."
+      }
     ]
   },
   "simulator": {
     "sectionTitle": "Drifta simulators",
     "subtitle": "Reālistiska pieredze, kurā sākas jaunas paaudzes drifta talanti",
     "features": [
-      { "title": "Reālistiska aprīkojuma", "description": "Sporta stūris, pedāļi, ātrumkārba un vizuālā pieredze, kas maksimāli pietuvināta reālai braukšanai" },
-      { "title": "Dinamikas izpratne", "description": "Apgūt pareizas trajektorijas, trenēt reakciju un izjust auto kontroli drošos apstākļos" },
-      { "title": "Ideāls sākumam", "description": "Tiek atvēdīta drifta pasaule gan pieredzējušiem, gan pilnīgiem iesācējiem — mācīties no kļūdām bez jebkāda riska" },
-      { "title": "Vieta sapņiem sākt", "description": "Piemērots mācībām, iepazīšanai un aizrautībai — simulators ir vieta, kur sākas sapņi par driftu" }
+      {
+        "title": "Reālistiska aprīkojuma",
+        "description": "Sporta stūris, pedāļi, ātrumkārba un vizuālā pieredze, kas maksimāli pietuvināta reālai braukšanai"
+      },
+      {
+        "title": "Dinamikas izpratne",
+        "description": "Apgūt pareizas trajektorijas, trenēt reakciju un izjust auto kontroli drošos apstākļos"
+      },
+      {
+        "title": "Ideāls sākumam",
+        "description": "Tiek atvēdīta drifta pasaule gan pieredzējušiem, gan pilnīgiem iesācējiem — mācīties no kļūdām bez jebkāda riska"
+      },
+      {
+        "title": "Vieta sapņiem sākt",
+        "description": "Piemērots mācībām, iepazīšanai un aizrautībai — simulators ir vieta, kur sākas sapņi par driftu"
+      }
     ],
     "bottomText": "Mūsu drifta simulators ir izveidots kā īsta automašīna — ar sporta stūri, pedāļiem, ātrumkārbu un reālistisku vizuālo pieredzi, kas maksimāli pietuvināta reālai braukšanai. Tas ir ideāls veids, kā ieiet drifta pasaulē drošos apstākļos un veidot pamatu turpmākajai izaugsmei."
   },
@@ -155,10 +391,22 @@
     "subtitle": "Pirmais solis driftā — aizraujošs, drošs un pilns prieka",
     "introText": "Drifta tricikli ir aizraujošs un saprotams veils, kā bērniem pirmo reizi iepazīt drifta sajūtu. Tie ir speciāli izstrādāti, lai aizmugurējie riteņi ļautu viegli uzsākt sānu slidināšanu. Tricikli palīdz attīstīt izpratni par transportlīdzekļa uzvedību un ir ideāla sākumpunkta drifta skolas programmā.",
     "highlights": [
-      { "title": "Aizraujoša iepazīšanās", "description": "Speciāli izstrādāti drifta tricikli, kas ļauj bērniem pirmo reizi izjust drifta sajūtu drošos un kontrollētos apstākļos" },
-      { "title": "Drošums un kontrole", "description": "Tricikli ir droši, viegli vadāmi un piemēroti pat vismazākajiem — tie palīdz attīstīt līdzsvara sajūtu un kustību koordināciju" },
-      { "title": "Prieks un motivācija", "description": "Braukšana ar drifta tricikliem rada milzīgu entuziasmu — tā ir motivācija turpināt, mācīties un sasniegt vairāk drifta pasaulē" },
-      { "title": "Pamats turpmākai izaugsmei", "description": "Šī ir ideāla pirmā pieredze, kas veido pamatu turpmākajai izaugsmei un sekmīgai pārejai uz sarežģītākiem drifta līmeņiem" }
+      {
+        "title": "Aizraujoša iepazīšanās",
+        "description": "Speciāli izstrādāti drifta tricikli, kas ļauj bērniem pirmo reizi izjust drifta sajūtu drošos un kontrollētos apstākļos"
+      },
+      {
+        "title": "Drošums un kontrole",
+        "description": "Tricikli ir droši, viegli vadāmi un piemēroti pat vismazākajiem — tie palīdz attīstīt līdzsvara sajūtu un kustību koordināciju"
+      },
+      {
+        "title": "Prieks un motivācija",
+        "description": "Braukšana ar drifta tricikliem rada milzīgu entuziasmu — tā ir motivācija turpināt, mācīties un sasniegt vairāk drifta pasaulē"
+      },
+      {
+        "title": "Pamats turpmākai izaugsmei",
+        "description": "Šī ir ideāla pirmā pieredze, kas veido pamatu turpmākajai izaugsmei un sekmīgai pārejai uz sarežģītākiem drifta līmeņiem"
+      }
     ],
     "bottomHeading": "Drifta tricikli — iesākums lielu sapņu driftā",
     "bottomText": "Izvēlieties pieredzi, kas iedvesmo un motivēs jūsu bērnu. Drifta tricikli ir sākumpunkts tam, lai iepazītu kustības dinamiku, izjautu kontroli un gūtu pārliecību transportlīdzekļa vadības mākstniecībā."
@@ -167,17 +415,604 @@
     "heading": "Esi daļa no mūsu stāsta",
     "subheading": "Iesaisties, atbalsti vai sadarbojies ar mums",
     "cards": [
-      { "title": "Pieteikt bērnus un jauniešus", "description": "Ja tev vai tavam bērnam interesē drifts, simulatori un autosports — sazinies ar mums. Mēs palīdzēsim atrast piemērotāko programmu un sākuma punktu." },
-      { "title": "Atbalstīt biedrības iniciatīvas", "description": "Ikviens atbalsts — gan finansiāls, gan materiāls — palīdz mums turpināt darbu, attīstīt infrastruktūru un nodrošināt pieejamību arvien plašākam cilvēku lokam." },
-      { "title": "Sadarboties", "description": "Aicinām skolas, pašvaldības, uzņēmumus un organizācijas sadarboties kopīgu projektu veidošanā. Kopā mēs varam vairāk." }
+      {
+        "title": "Pieteikt bērnus un jauniešus",
+        "description": "Ja tev vai tavam bērnam interesē drifts, simulatori un autosports — sazinies ar mums. Mēs palīdzēsim atrast piemērotāko programmu un sākuma punktu."
+      },
+      {
+        "title": "Atbalstīt biedrības iniciatīvas",
+        "description": "Ikviens atbalsts — gan finansiāls, gan materiāls — palīdz mums turpināt darbu, attīstīt infrastruktūru un nodrošināt pieejamību arvien plašākam cilvēku lokam."
+      },
+      {
+        "title": "Sadarboties",
+        "description": "Aicinām skolas, pašvaldības, uzņēmumus un organizācijas sadarboties kopīgu projektu veidošanā. Kopā mēs varam vairāk."
+      }
     ]
   },
   "contact": {
     "heading": "Sazinies ar mums",
     "orgName": "Biedrība \"Iespēju Sabiedrība\"",
     "regNumber": "40008341122",
+    "publicBenefitStatus": "Spēkā esošs, 03.03.2025.",
     "address": "Ganību iela 197/205\nLiepāja, LV-3407",
-    "email": "info@driftaskola.lv",
-    "description": "Mēs aktīvi palīdzam jauniešiem atrast savu ceļu, attīstīt prasmes un iespējas autosporta un drifta pasaulē. Jūsu jautājumi un ierosinājumi ir svarīgi mums."
+    "email": "biedriba@driftaskola.lv",
+    "bankAccount": "LV57UNLA0055004918525",
+    "logo": "/iespeju-sabiedriba-logo.png"
+  },
+  "trainingSignup": {
+    "heading": "Pieteikties drifta treniņam",
+    "intro": "Izvēlies, vai piedalies ar savu automašīnu vai nāc kā līdzbraucējs. Aizpildi pieteikumu un apmaksā dalību.",
+    "withCar": {
+      "title": "Drifta treniņš",
+      "subtitle": "Automašīna + vadītājs",
+      "memberPrice": 50,
+      "nonMemberPrice": 70,
+      "addVisitorPrice": 5,
+      "memberNote": "Biedra statuss tiek pārbaudīts automātiski pēc vārda, uzvārda, e-pasta un telefona. Ja dati nesakritīs ar biedru reģistru, pieteikumu ar biedra cenu nevarēs iesniegt."
+    },
+    "asVisitor": {
+      "title": "Līdzbraucējs",
+      "subtitle": "Dalībnieka līdzbraucējs — ģimene, draugi, mehāniķis",
+      "price": 5
+    },
+    "rules": [
+      "Obligāti jālieto ķivere, tai jābūt arī aizsprādzētai.",
+      "Braukšanas laikā obligāti jālieto drošības jostas — arī pasažieriem.",
+      "Sānslīdi var veikt tikai norādītajā zonā.",
+      "Citur teritorijā maksimālais braukšanas ātrums nedrīkst pārsniegt 15 km/h.",
+      "Pārvietošanās tikai pa norādītajiem ceļiem un maršrutiem — aizliegts iebraukt poligona darba zonās un atrasties ārpus saskaņotā laukuma.",
+      "Skatītāji un līdzbraucēji drīkst atrasties tikai norādītajās drošības zonās.",
+      "Automašīnas servisa zonā zem auto būtu vēlams plastikāta baneris.",
+      "Aizliegts aiztikt vai bojāt poligona tehniku, iekārtas un materiālus.",
+      "Teritorijā aizliegts smēķēt jebkāda veida elektroniskās cigaretes un tabakas izstrādājumus.",
+      "Aizliegta atklāta uguns; degviela un eļļas uzglabājamas tikai droši noslēgtās tvertnēs.",
+      "Aizliegts izliet degvielu, eļļas vai citus tehniskos šķidrumus; visi radītie atkritumi jāsavāc.",
+      "Teritorijā aizliegts lietot alkoholu un apreibinošas vielas; aizliegts vadīt transportlīdzekli to ietekmē.",
+      "Jāievēro Latvijas Automobiļu federācijas drifta komisijas drošības nosacījumi un poligona personāla norādījumi.",
+      "Par jebkuru negadījumu vai bojājumu nekavējoties jāinformē organizators.",
+      "Katrs vadītājs ir atbildīgs par saviem līdzbraucējiem — līdzbraucēju pārkāpumu dēļ organizators patur tiesības izraidīt arī vadītāju vai atteikt reģistrāciju citos pasākumos.",
+      "Atkarībā no pārkāpuma biedrības personālam ir tiesības pieņemt lēmumu izraidīt no teritorijas un turpmāk liegt piedalīties pasākumos."
+    ],
+    "consentRules": "Piekrītu noteikumiem.",
+    "consentData": "Piekrītu datu apstrādei un tam, ka teritorijā var tikt filmēts un publicēts.",
+    "privacyUrl": "/privatuma-politika"
+  },
+  "ui": {
+    "nav": {
+      "home": "Sākums",
+      "programs": "Programmas",
+      "about": "Par biedrību",
+      "members": "Biedri",
+      "friends": "Mūsu draugi",
+      "contacts": "Kontakti",
+      "openMenu": "Atvērt izvēlni",
+      "language": "Valoda",
+      "donate": "Ziedot",
+      "calendarBtn": "Kalendārs & Treniņi"
+    },
+    "footer": {
+      "tagline": "Biedrība «Iespēju Sabiedrība» — drifts kā attīstības, iedvesmas un iespēju platforma.",
+      "navHeading": "Navigācija",
+      "legalHeading": "Juridiskā informācija",
+      "infoHeading": "Informācija",
+      "orgName": "Biedrība «Iespēju Sabiedrība»",
+      "regLabel": "Reģ. Nr.",
+      "addressLabel": "Adrese",
+      "emailLabel": "E-pasts",
+      "copyright": "© 2024–{year} Biedrība «Iespēju Sabiedrība» | Reģ. Nr. 40008341122 | Ganību iela 197/205, Liepāja, LV-3407",
+      "legalLinks": {
+        "norekinuKartiba": "Norēķinu kārtība",
+        "atteikumaTiesibas": "Atteikuma tiesības un atmaksa",
+        "lietosanasNoteikumi": "Lietošanas noteikumi",
+        "privatumaPolitika": "Privātuma politika"
+      }
+    },
+    "hero": {
+      "scrollDown": "Ritini zemāk"
+    },
+    "home": {
+      "ctaTitle": "Pieteikties drifta treniņam",
+      "ctaText": "Kā dalībniekam (ar savu auto) vai kā līdzbraucējam — aizpildi pieteikumu un piesakies treniņam.",
+      "ctaButton": "Pieteikties",
+      "cardCta": "Skatīt",
+      "cards": [
+        {
+          "href": "/par-biedribu",
+          "title": "Par biedrību",
+          "desc": "Mūsu mērķi, vērtības un dibinātāja stāsts."
+        },
+        {
+          "href": "/programmas",
+          "title": "Programmas",
+          "desc": "Treniņi ar kartingiem un automašīnu, drifta simulators un mehāniķu nodarbības."
+        },
+        {
+          "href": "/biedri",
+          "title": "Komanda & Biedri",
+          "desc": "Biedrības sastāvs un kā kļūt par biedru."
+        },
+        {
+          "href": "/musu-draugi",
+          "title": "Mūsu draugi",
+          "desc": "Sadarbības partneri un atbalstītāji."
+        },
+        {
+          "href": "/kontakti",
+          "title": "Kontakti",
+          "desc": "Sazinies ar mums."
+        },
+        {
+          "href": "/ziedot",
+          "title": "Ziedot",
+          "desc": "Atbalsti mūsu darbu ar ziedojumu un palīdzi veidot iekļaujošu vidi."
+        }
+      ]
+    },
+    "programs": {
+      "audienceTitle": "Kam paredzēts",
+      "imageSoon": "Attēls drīzumā",
+      "audience": {
+        "children": "Bērni",
+        "youth": "Jaunieši",
+        "adults": "Pieaugušie",
+        "wheelchair": "Cilvēki ratiņkrēslos"
+      }
+    },
+    "contact": {
+      "regLabel": "Reģistrācijas numurs",
+      "publicBenefitLabel": "Sabiedriskā labuma organizācijas statuss",
+      "addressLabel": "Juridiskā adrese",
+      "emailLabel": "E-pasts",
+      "bankLabel": "Bankas konts"
+    },
+    "membersModal": {
+      "ariaLabel": "Biedra pieteikuma anketa",
+      "close": "Aizvērt",
+      "title": "Kļūt par biedru",
+      "subtitle": "Pieteikšanās dalībai biedrībā «Iespēju Sabiedrība»",
+      "successText": "Paldies! Jūsu pieteikums ir saņemts. Mēs ar Jums sazināsimies.",
+      "typeLegend": "Pieteikuma veids",
+      "typeFiziska": "Fiziska persona",
+      "typeJuridiska": "Juridiska persona",
+      "vards": "Vārds",
+      "uzvards": "Uzvārds",
+      "deklaretaAdrese": "Deklarētā adrese",
+      "personasKods": "Personas kods",
+      "epasts": "E-pasts",
+      "telefons": "Telefona numurs",
+      "organizacija": "Organizācijas / uzņēmuma nosaukums",
+      "regNumurs": "Reģistrācijas numurs",
+      "juridiskaAdrese": "Juridiskā adrese",
+      "parstavjaVards": "Pārstāvja vārds",
+      "parstavjaUzvards": "Pārstāvja uzvārds",
+      "parstavjaPersonasKods": "Pārstāvja personas kods",
+      "publicityLegend": "Publiskošana sadaļā «Komanda & Biedri»",
+      "publicityPublicet": "Lai mans vārds un uzvārds ir publisks sadaļā «Biedri»",
+      "publicityCenzet": "Cenzēt manu vārdu un uzvārdu sadaļā «Biedri»",
+      "publicityPublicetOrg": "Lai mūsu nosaukums ir publisks sadaļā «Biedri»",
+      "publicityCenzetOrg": "Cenzēt mūsu nosaukumu sadaļā «Biedri»",
+      "consent": "Apliecinu, ka sniegtā informācija ir patiesa un piekrītu, ka biedrība «Iespēju Sabiedrība» apstrādā manus datus biedra pieteikuma izvērtēšanai un saziņai.",
+      "epastsApstiprinat": "Apstipriniet e-pastu",
+      "emailMismatch": "E-pasta adreses nesakrīt. Pārbaudiet abus laukus.",
+      "feeLabel": "Biedra nauda par tekošo kalendāro gadu",
+      "submit": "Apmaksāt & Iestāties par biedru",
+      "submitPay": "Apmaksāt & Iestāties par biedru",
+      "submitting": "Nosūta…",
+      "payNote": "Drošu apmaksu nodrošina SEB. Pēc apmaksas Jūsu pieteikums tiks reģistrēts.",
+      "payRedirectNote": "*Aizpildot anketu, nākamajā solī uzreiz tiksiet novirzīts uz biedru naudas apmaksu.",
+      "error": "Neizdevās nosūtīt pieteikumu. Mēģiniet vēlreiz.",
+      "back": "Atpakaļ uz «Biedri»"
+    },
+    "legalConsent": {
+      "pre": "Piekrītu",
+      "terms": "Lietošanas noteikumiem",
+      "privacy": "Privātuma politikai",
+      "billing": "Norēķinu kārtībai",
+      "and": "un"
+    },
+    "training": {
+      "chooseCarTitle": "Ar automašīnu",
+      "chooseCarText": "Drifta treniņš — automašīna + vadītājs. Biedram {member} €, citiem {nonMember} €.",
+      "chooseVisitorTitle": "Kā līdzbraucējam",
+      "chooseVisitorText": "Dalībnieka līdzbraucējs — {price} € par personu.",
+      "backToChoice": "Atpakaļ uz izvēli",
+      "memberTag": "Biedram:",
+      "nonMemberTag": "Citiem:",
+      "becomeMember": "Kļūt par biedru",
+      "memberToggle": "Esmu biedrs (cena {member} € vietā {nonMember} €)",
+      "driverName": "Vārds, uzvārds",
+      "carModel": "Auto marka un modelis",
+      "email": "E-pasts",
+      "emailConfirm": "Apstiprini e-pastu",
+      "emailMismatch": "E-pasta adreses nesakrīt. Pārbaudi abus laukus.",
+      "phone": "Telefons",
+      "visitorsHeadingCar": "Līdzbraucēji (kopā ar Tevi)",
+      "visitorsHeading": "Līdzbraucēji",
+      "addVisitor": "Pievienot līdzbraucēju",
+      "visitorField": "Līdzbraucējs {n} — vārds, uzvārds",
+      "removeVisitor": "Noņemt līdzbraucēju",
+      "dateLegend": "Treniņa datums",
+      "datesSoon": "Nākošais treniņš tiks izziņots drīzumā.",
+      "priceLabel": "Cena:",
+      "perPerson": "/ personai",
+      "rulesTitle": "Svarīgi noteikumi",
+      "total": "Kopā",
+      "privacyLinkText": "Privātuma politika",
+      "submitting": "Nosūta…",
+      "submitDefault": "Iesniegt pieteikumu — {total} €",
+      "submitPay": "Apmaksāt — {total} €",
+      "payNoteDefault": "Pēc pieteikuma sazināsimies par apmaksu. Tiešsaistes apmaksa (SEB) būs pieejama drīzumā.",
+      "payNotePay": "Drošu apmaksu nodrošina SEB. Pēc apmaksas saņemsi apstiprinājumu.",
+      "error": "Neizdevās nosūtīt pieteikumu. Mēģini vēlreiz.",
+      "submittedTitle": "Pieteikums saņemts! (summa: {total} €)",
+      "submittedText": "Paldies! Esam saņēmuši tavu pieteikumu. Mēs ar tevi sazināsimies par apmaksu un dalības apstiprināšanu. Tiešsaistes apmaksa caur SEB tiks aktivizēta drīzumā.",
+      "ticketTitle": "Tava biļete",
+      "ticketHint": "Saglabā šo QR kodu — to uzrādīsi pasākumā ieejā.",
+      "ticketQrAlt": "Biļetes QR kods",
+      "openTicket": "Atvērt biļeti",
+      "ticketValidNote": "Biļete kļūs derīga pēc apmaksas.",
+      "companionOfLabel": "Dalībnieka vārds, uzvārds, kam esi līdzbraucējs",
+      "calUpcoming": "Treniņa diena — klikšķini, lai izvēlētos",
+      "calPast": "Notika treniņš",
+      "yourName": "Tavs vārds, uzvārds",
+      "moreCompanions": "Vēl līdzbraucēji (ja piesakies arī par citiem)",
+      "calEventName": "Drifta treniņš",
+      "backToCalendar": "Atpakaļ uz kalendāru",
+      "choosePrompt": "Kā piedalīsies?",
+      "programTitle": "Dienas programma",
+      "programArrival": "Ierašanās un sagatavošanās",
+      "programPause": "Pauze",
+      "programDrive": "Braucieni",
+      "calLoading": "Ielādē kalendāru"
+    },
+    "meta": {
+      "home": {
+        "title": "Drifta skola Liepājā — DriftaSkola.lv",
+        "description": "Iekļaujoša drifta skola Liepājā bērniem, jauniešiem, pieaugušajiem un cilvēkiem ar invaliditāti. Uzzini, kā pieteikties."
+      },
+      "programmas": {
+        "title": "Drifta programmas Liepājā — DriftaSkola.lv",
+        "description": "Wolftrike treniņi, drifta simulators, mehāniķu nodarbības un drifta treniņi ar savu auto Kurzemē. Apskati programmas."
+      },
+      "parBiedribu": {
+        "title": "Iekļaujošs autosports — DriftaSkola.lv",
+        "description": "Biedrība «Iespēju Sabiedrība» veido pieejamu drifta un autosporta vidi Liepājā. Iepazīsti misiju, vērtības un stāstu."
+      },
+      "biedri": {
+        "title": "Komanda un biedri — DriftaSkola.lv",
+        "description": "Iepazīsti biedrības «Iespēju Sabiedrība» valdi, biedrus un atbalstītājus. Uzzini, kā pievienoties kopienai."
+      },
+      "klutParBiedru": {
+        "title": "Kļūt par biedru — DriftaSkola.lv",
+        "description": "Pievienojies biedrībai «Iespēju Sabiedrība» kā biedrs vai atbalsta biedrs un palīdzi attīstīt iekļaujošu drifta skolu."
+      },
+      "musuDraugi": {
+        "title": "Drifta skolas partneri — DriftaSkola.lv",
+        "description": "Iepazīsti partnerus un domubiedrus, kas palīdz biedrībai «Iespēju Sabiedrība» veidot drošu, pieejamu drifta vidi."
+      },
+      "kontakti": {
+        "title": "Kontakti Liepājā — DriftaSkola.lv",
+        "description": "Sazinies ar biedrību «Iespēju Sabiedrība» Liepājā. Adrese: Ganību iela 197/205, e-pasts biedriba@driftaskola.lv."
+      },
+      "pieteiktiesTreninam": {
+        "title": "Pieteikties drifta treniņam — DriftaSkola.lv",
+        "description": "Piesakies drifta treniņam ar savu automašīnu vai kā līdzbraucējs Liepājā. Aizpildi pieteikumu, un mēs sazināsimies."
+      },
+      "norekinuKartiba": {
+        "title": "Norēķinu kārtība — DriftaSkola.lv",
+        "description": "Uzzini biedrības «Iespēju Sabiedrība» norēķinu kārtību dalībai, pieteikumiem un pakalpojumiem. Informācija biedriem."
+      },
+      "atteikumaTiesibas": {
+        "title": "Atteikuma tiesības — DriftaSkola.lv",
+        "description": "Iepazīsties ar atteikuma tiesībām un atmaksas kārtību biedrībā «Iespēju Sabiedrība». Pārskatāma informācija lietotājiem."
+      },
+      "lietosanasNoteikumi": {
+        "title": "Lietošanas noteikumi — DriftaSkola.lv",
+        "description": "Izlasi DriftaSkola.lv lietošanas noteikumus, vietnes izmantošanas kārtību un lietotāja atbildību pirms pieteikuma veikšanas."
+      },
+      "privatumaPolitika": {
+        "title": "Privātuma politika — DriftaSkola.lv",
+        "description": "Uzzini, kā biedrība «Iespēju Sabiedrība» apstrādā personas datus DriftaSkola.lv vietnē, pieteikumos un saziņā."
+      },
+      "ziedot": {
+        "title": "Ziedot — DriftaSkola.lv",
+        "description": "Atbalsti biedrību «Iespēju Sabiedrība» ar ziedojumu. Palīdzi veidot iekļaujošu drifta un autosporta vidi Liepājā."
+      }
+    },
+    "legal": {
+      "norekinuKartiba": {
+        "title": "Norēķinu kārtība",
+        "effectiveDate": "Spēkā no 2026. gada 3. jūnija",
+        "sections": [
+          {
+            "heading": "1. Pakalpojuma sniedzējs",
+            "paragraphs": [
+              "Pakalpojuma sniedzējs ir biedrība **«Iespēju Sabiedrība»**, reģistrācijas numurs 40008341122, juridiskā adrese Ganību iela 197/205, Liepāja, LV-3407, e-pasts [biedriba@driftaskola.lv](mailto:biedriba@driftaskola.lv)."
+            ]
+          },
+          {
+            "heading": "2. Cenas",
+            "paragraphs": [
+              "Visas cenas mājaslapā ir norādītas eiro (EUR). Aktuālā dalības maksa tiek parādīta pieteikuma formā un apstiprināta pirms apmaksas."
+            ],
+            "list": [
+              "Drifta treniņš ar automašīnu (biedram) — 30,00 EUR;",
+              "Drifta treniņš ar automašīnu (ne biedram) — 50,00 EUR;",
+              "Papildu līdzbraucējs — 5,00 EUR;",
+              "Līdzbraucējs — 5,00 EUR."
+            ]
+          },
+          {
+            "heading": "3. Apmaksas veidi",
+            "paragraphs": [
+              "Dalības maksu var apmaksāt tiešsaistē ar maksājumu karti (Visa, Mastercard). Maksājumus drošā vidē ar 3D Secure autentifikāciju apstrādā SEB e-komercijas maksājumu vārteja (tehnisko risinājumu nodrošina EveryPay AS)."
+            ]
+          },
+          {
+            "heading": "4. Apmaksas brīdis un apstiprinājums",
+            "paragraphs": [
+              "Maksājums tiek veikts pieteikuma iesniegšanas brīdī. Pēc veiksmīgas apmaksas dalībnieks saņem apstiprinājumu uz pieteikumā norādīto e-pastu. Dalība pasākumā tiek apstiprināta pēc maksājuma saņemšanas."
+            ]
+          },
+          {
+            "heading": "5. Maksājumu drošība",
+            "paragraphs": [
+              "Biedrība neuzglabā un nepiekļūst maksājumu kartes datiem. Tos drošā vidē apstrādā maksājumu pakalpojumu sniedzējs. Datu pārsūtīšana notiek šifrētā savienojumā."
+            ]
+          },
+          {
+            "heading": "6. Atmaksa un atteikums",
+            "paragraphs": [
+              "Dalības atcelšanas, atteikuma un dalības maksas atmaksas kārtība ir aprakstīta sadaļā [«Atteikuma tiesības un atmaksa»](/atteikuma-tiesibas)."
+            ]
+          },
+          {
+            "heading": "7. Jautājumi",
+            "paragraphs": [
+              "Ja rodas jautājumi par norēķiniem, raksti uz [biedriba@driftaskola.lv](mailto:biedriba@driftaskola.lv)."
+            ]
+          }
+        ]
+      },
+      "atteikumaTiesibas": {
+        "title": "Atteikuma tiesības un atmaksa",
+        "effectiveDate": "Spēkā no 2026. gada 3. jūnija",
+        "sections": [
+          {
+            "heading": "1. Vispārīgi",
+            "paragraphs": [
+              "Šie noteikumi apraksta atteikuma tiesības un dalības maksas atmaksas kārtību, piesakoties biedrības **«Iespēju Sabiedrība»** rīkotajiem drifta treniņiem un pasākumiem."
+            ]
+          },
+          {
+            "heading": "2. Atteikuma tiesības",
+            "paragraphs": [
+              "Patērētājam saskaņā ar Patērētāju tiesību aizsardzības likumu parasti ir tiesības 14 dienu laikā atteikties no distancē noslēgta līguma, neminot iemeslu. Šīs tiesības ir pakļautas turpmāk minētajam izņēmumam."
+            ]
+          },
+          {
+            "heading": "3. Izņēmums — pasākumi ar konkrētu norises datumu",
+            "paragraphs": [
+              "Atteikuma tiesības neattiecas uz līgumiem par brīvā laika pavadīšanas pakalpojumiem, ja pakalpojums tiek sniegts noteiktā datumā vai noteiktā laika periodā. Drifta treniņi un apmeklējumi notiek konkrētā, iepriekš norādītā datumā un laikā, tāpēc uz dalības pieteikumu 14 dienu atteikuma tiesības parasti neattiecas."
+            ]
+          },
+          {
+            "heading": "4. Neatmaksājamie maksājumi",
+            "paragraphs": [
+              "Ņemot vērā iepriekš minēto, ja dalībnieks atsakās no dalības, neierodas uz pasākumu vai maina savu lēmumu, jau veiktie maksājumi netiek atmaksāti. Tas attiecas uz:"
+            ],
+            "list": [
+              "Biedru naudu (iestāšanās maksa un biedra maksa);",
+              "Dalības maksu par drifta treniņu (dalība ar automašīnu);",
+              "Līdzbraucēju biļetēm."
+            ],
+            "paragraphsAfter": [
+              "Izņēmums ir gadījums, kad pasākumu atceļ organizators (skatīt 7. punktu)."
+            ]
+          },
+          {
+            "heading": "5. Dalības pārcelšana",
+            "paragraphs": [
+              "Ja nevari ierasties uz pieteikto pasākumu, lūdzam pēc iespējas ātrāk informēt mūs uz [biedriba@driftaskola.lv](mailto:biedriba@driftaskola.lv). Pēc savstarpējas vienošanās dalību var pārcelt uz citu pieejamo datumu; jau veiktā dalības maksa šādā gadījumā netiek atmaksāta, bet tiek ieskaitīta dalībai jaunajā datumā."
+            ]
+          },
+          {
+            "heading": "6. Biedra statusa nosacījums",
+            "paragraphs": [
+              "Biedra statuss tiek pārbaudīts manuāli. Ja persona, kas pieteikusies ar biedra cenu, nav biedra statusā, dalība netiek reģistrēta, un samaksātie 30 EUR netiek atgriezti, bet tiek paturēti kā administrēšanas maksa."
+            ]
+          },
+          {
+            "heading": "7. Pasākuma atcelšana no organizatora puses",
+            "paragraphs": [
+              "Ja biedrība atceļ pasākumu, dalībnieks var izvēlēties pārcelt dalību uz citu pieejamo datumu vai saņemt pilnu dalības maksas atmaksu."
+            ]
+          },
+          {
+            "heading": "8. Atmaksas kārtība",
+            "paragraphs": [
+              "Ja atmaksa pienākas (piemēram, ja pasākumu atceļ organizators), apstiprinātā atmaksa tiek veikta uz to pašu maksāšanas līdzekli, ar kuru tika veikts sākotnējais maksājums, ne vēlāk kā 14 dienu laikā no atmaksas apstiprināšanas. Atmaksa neietver maksājumu pakalpojumu sniedzēja komisijas, ja tādas piemērojamas."
+            ]
+          },
+          {
+            "heading": "9. Kontakti",
+            "paragraphs": [
+              "Atmaksas vai atcelšanas pieprasījumus sūti uz [biedriba@driftaskola.lv](mailto:biedriba@driftaskola.lv), norādot pieteikuma datus (vārdu, e-pastu un pasākuma datumu)."
+            ]
+          }
+        ]
+      },
+      "lietosanasNoteikumi": {
+        "title": "Lietošanas noteikumi",
+        "effectiveDate": "Spēkā no 2026. gada 3. jūnija",
+        "sections": [
+          {
+            "heading": "1. Vispārīgi",
+            "paragraphs": [
+              "Šie lietošanas noteikumi attiecas uz biedrības **«Iespēju Sabiedrība»** (reģ. nr. 40008341122) mājaslapā driftaskola.lv piedāvātajiem pakalpojumiem un dalību biedrības rīkotajos pasākumos."
+            ]
+          },
+          {
+            "heading": "2. Pakalpojums",
+            "paragraphs": [
+              "Biedrība organizē drifta treniņus un pasākumus, kuros var piedalīties ar savu automašīnu (vadītājs) vai kā dalībnieka līdzbraucējs."
+            ]
+          },
+          {
+            "heading": "3. Pieteikšanās un dalība",
+            "paragraphs": [
+              "Dalību piesaka, aizpildot pieteikuma formu mājaslapā un veicot dalības maksas apmaksu. Dalība tiek apstiprināta pēc apmaksas saņemšanas. Norēķinu kārtība ir aprakstīta sadaļā [«Norēķinu kārtība»](/norekinu-kartiba)."
+            ]
+          },
+          {
+            "heading": "4. Drošības un kārtības noteikumi",
+            "paragraphs": [
+              "Piedaloties pasākumā, dalībnieks apņemas ievērot drošības un kārtības noteikumus:"
+            ],
+            "list": [
+              "Obligāti jālieto ķivere, tai jābūt arī aizsprādzētai.",
+              "Sānslīdi var veikt tikai norādītajā zonā.",
+              "Citur teritorijā maksimālais braukšanas ātrums nedrīkst pārsniegt 15 km/h.",
+              "Automašīnas servisa zonā zem auto jābūt plastikāta baneram.",
+              "Teritorijā aizliegts smēķēt jebkāda veida elektroniskās cigaretes un tabakas izstrādājumus.",
+              "Atkarībā no pārkāpuma biedrības personālam ir tiesības pieņemt lēmumu izraidīt no teritorijas un turpmāk liegt piedalīties pasākumos."
+            ]
+          },
+          {
+            "heading": "5. Atbildība",
+            "paragraphs": [
+              "Dalība pasākumā notiek uz paša dalībnieka atbildību. Dalībnieks ir atbildīgs par sava transportlīdzekļa tehnisko stāvokli un atbilstoša aizsargaprīkojuma (tostarp ķiveres) lietošanu. Atkarībā no pārkāpuma biedrības personālam ir tiesības izraidīt dalībnieku no teritorijas un turpmāk liegt piedalīties pasākumos, neatmaksājot dalības maksu."
+            ]
+          },
+          {
+            "heading": "6. Nepilngadīgie",
+            "paragraphs": [
+              "Nepilngadīgie var piedalīties pasākumos tikai ar vecāku vai aizbildņa piekrišanu un uzraudzību."
+            ]
+          },
+          {
+            "heading": "7. Personas datu apstrāde",
+            "paragraphs": [
+              "Personas datu apstrādi regulē biedrības [privātuma politika](/privatuma-politika)."
+            ]
+          },
+          {
+            "heading": "8. Noteikumu izmaiņas",
+            "paragraphs": [
+              "Biedrība var laiku pa laikam atjaunot šos noteikumus. Aktuālā versija vienmēr ir pieejama šajā lapā."
+            ]
+          },
+          {
+            "heading": "9. Kontakti",
+            "paragraphs": [
+              "Jautājumus sūti uz [biedriba@driftaskola.lv](mailto:biedriba@driftaskola.lv)."
+            ]
+          }
+        ]
+      },
+      "privatumaPolitika": {
+        "title": "Privātuma politika",
+        "sections": [
+          {
+            "heading": "1. Pārzinis",
+            "paragraphs": [
+              "Personas datu pārzinis ir biedrība **«Iespēju Sabiedrība»**, reģistrācijas numurs 40008341122, juridiskā adrese Ganību iela 197/205, Liepāja, LV-3407.",
+              "Saziņai par personas datu jautājumiem: [biedriba@driftaskola.lv](mailto:biedriba@driftaskola.lv)."
+            ]
+          },
+          {
+            "heading": "2. Kādus datus mēs apstrādājam",
+            "paragraphs": [
+              "Atkarībā no Jūsu pieteikuma mēs varam apstrādāt šādus datus:"
+            ],
+            "list": [
+              "Vārds un uzvārds;",
+              "E-pasta adrese un tālruņa numurs;",
+              "Automašīnas marka un modelis (piesakoties treniņam ar automašīnu);",
+              "Līdzbraucēju vārdi un uzvārdi;",
+              "Informācija par pieteikto pasākumu un dalības maksu;",
+              "Maksājumu informācija, ko apstrādā maksājumu pakalpojuma sniedzējs;",
+              "Foto un video materiāli, kas uzņemti pasākuma teritorijā."
+            ]
+          },
+          {
+            "heading": "3. Apstrādes nolūki un tiesiskais pamats",
+            "list": [
+              "Pieteikumu pieņemšana un dalības organizēšana treniņos un pasākumos — līguma izpilde un Jūsu sniegtā piekrišana;",
+              "Dalības maksas un maksājumu administrēšana, grāmatvedības un nodokļu prasību izpilde — līguma izpilde un juridisks pienākums;",
+              "Saziņa par pieteikumu un pasākuma norisi — leģitīmas intereses;",
+              "Foto un video uzņemšana un publicēšana pasākuma atspoguļošanai un biedrības darbības popularizēšanai — Jūsu sniegtā piekrišana."
+            ]
+          },
+          {
+            "heading": "4. Foto un video",
+            "paragraphs": [
+              "Pasākuma teritorija var tikt filmēta un fotografēta. Uzņemtie materiāli var tikt publicēti biedrības mājaslapā un sociālo tīklu kontos. Ja nevēlaties, lai Jūsu attēls tiktu publicēts, lūdzam par to informēt pasākuma personālu vai rakstīt uz [biedriba@driftaskola.lv](mailto:biedriba@driftaskola.lv)."
+            ]
+          },
+          {
+            "heading": "5. Datu saņēmēji",
+            "paragraphs": [
+              "Jūsu datus apstrādā biedrības pilnvarots personāls. Maksājumu izpildei dati tiek nodoti maksājumu pakalpojuma sniedzējam SEB (tehnisko risinājumu nodrošina EveryPay AS). Datus varam nodot arī grāmatvedības pakalpojumu sniedzējiem un valsts iestādēm, ja to nosaka normatīvie akti. Dati netiek nodoti ārpus Eiropas Savienības un Eiropas Ekonomikas zonas."
+            ]
+          },
+          {
+            "heading": "6. Glabāšanas termiņš",
+            "paragraphs": [
+              "Personas datus glabājam tik ilgi, cik nepieciešams pieteikuma izpildei un normatīvajos aktos noteikto pienākumu (tostarp grāmatvedības) izpildei. Grāmatvedības attaisnojuma dokumentus glabājam likumā noteikto termiņu. Datus, kas apstrādāti uz piekrišanas pamata, glabājam līdz piekrišanas atsaukšanai."
+            ]
+          },
+          {
+            "heading": "7. Jūsu tiesības",
+            "paragraphs": [
+              "Saskaņā ar datu aizsardzības regulējumu Jums ir tiesības:"
+            ],
+            "list": [
+              "Piekļūt saviem datiem un saņemt to kopiju;",
+              "Pieprasīt datu labošanu vai dzēšanu;",
+              "Pieprasīt apstrādes ierobežošanu vai iebilst pret apstrādi;",
+              "Atsaukt sniegto piekrišanu jebkurā laikā;",
+              "Iesniegt sūdzību uzraudzības iestādei."
+            ],
+            "paragraphsAfter": [
+              "Uzraudzības iestāde Latvijā ir Datu valsts inspekcija ([www.dvi.gov.lv](https://www.dvi.gov.lv))."
+            ]
+          },
+          {
+            "heading": "8. Izmaiņas politikā",
+            "paragraphs": [
+              "Mēs varam laiku pa laikam atjaunot šo privātuma politiku. Aktuālā versija vienmēr ir pieejama šajā lapā."
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "ziedot": {
+    "heading": "Ziedot",
+    "p1": "Biedrība “Iespēju Sabiedrība” ir Latvijas Republikas apstiprināta sabiedriskā labuma organizācija, kas ar pateicību pieņem ziedojumus un atbalstu mūsu mērķu īstenošanai.",
+    "p2": "Ar Jūsu atbalstu mēs varam veidot iekļaujošāku, atbildīgāku un cilvēcīgāku sabiedrību caur driftu un autosportu, palīdzot cilvēkiem attīstīties, iesaistīties un saskatīt iespējas tur, kur citi redz šķēršļus.",
+    "amountLabel": "Ziedojuma summa (EUR)",
+    "emailLabel": "E-pasts (uz to nosūtīsim ziedojuma kvīti)",
+    "nameLabel": "Vārds (neobligāti)",
+    "messageLabel": "Ziņa, mērķis vai novēlējums (neobligāti)",
+    "messagePlaceholder": "Piem., kam novēli savu atbalstu…",
+    "button": "Ziedot",
+    "privacyPre": "Veicot ziedojumu, piekrīti ",
+    "privacyLink": "privātuma politikai",
+    "privacyPost": ".",
+    "thanksTitle": "Paldies par ziedojumu!",
+    "thanksText": "Tavs ziedojums ir saņemts. Ziedojuma kvīti nosūtīsim uz norādīto e-pastu. Tavs atbalsts palīdz mums veidot iekļaujošāku vidi caur driftu un autosportu.",
+    "errAmount": "Norādi ziedojuma summu (vismaz 1 €).",
+    "errEmail": "Norādi derīgu e-pastu.",
+    "errGeneric": "Neizdevās. Mēģini vēlreiz vai sazinies ar mums.",
+    "presets": [
+      10,
+      20,
+      50,
+      100,
+      500
+    ],
+    "amountPlaceholder": "Ievadi summu, ko vēlies ziedot"
   }
 }

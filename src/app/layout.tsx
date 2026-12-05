@@ -1,10 +1,15 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
+import { headers } from "next/headers";
 import "./globals.css";
+import { JsonLd } from "@/components/JsonLd";
+import { isLocale, defaultLocale } from "@/i18n/config";
+import { OG_IMAGE, SITE_URL } from "@/lib/seoRoutes";
 
 export const metadata: Metadata = {
-  title: "DriftaSkola.lv — Biedrība «Iespēju Sabiedrība» | Drifta apmācība bērniem, jauniešiem un ikvienam",
+  metadataBase: new URL(SITE_URL),
+  title: "Drifta skola Liepājā — DriftaSkola.lv",
   description:
-    "Biedrība «Iespēju Sabiedrība» piedāvā drifta apmācību bērniem, jauniešiem un cilvēkiem ar invaliditāti. Drifta simulators, tricikli, teorētiskās nodarbības un iekļaujoša vide Liepājā. Drifts kā attīstības, iedvesmas un iespēju platforma.",
+    "Iekļaujoša drifta skola Liepājā bērniem, jauniešiem, pieaugušajiem un cilvēkiem ar invaliditāti. Uzzini, kā pieteikties.",
   keywords: [
     "drifts",
     "drifta skola",
@@ -24,19 +29,28 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Biedrība «Iespēju Sabiedrība»" }],
   openGraph: {
-    title: "DriftaSkola.lv — Drifta apmācība bērniem, jauniešiem un ikvienam",
+    title: "Drifta skola Liepājā — DriftaSkola.lv",
     description:
-      "Apgūsti drifta mākslu drošā un iedvesmojošā vidē — neatkarīgi no vecuma vai iespējām. Biedrība «Iespēju Sabiedrība», Liepāja.",
-    url: "https://www.driftaskola.lv",
+      "Iekļaujoša drifta skola Liepājā bērniem, jauniešiem, pieaugušajiem un cilvēkiem ar invaliditāti.",
+    url: SITE_URL,
     siteName: "DriftaSkola.lv",
     locale: "lv_LV",
     type: "website",
+    images: [
+      {
+        url: OG_IMAGE,
+        width: 1200,
+        height: 630,
+        alt: "DriftaSkola.lv — iekļaujoša drifta skola Liepājā",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "DriftaSkola.lv — Drifta apmācība bērniem, jauniešiem un ikvienam",
+    title: "Drifta skola Liepājā — DriftaSkola.lv",
     description:
-      "Apgūsti drifta mākslu drošā un iedvesmojošā vidē. Biedrība «Iespēju Sabiedrība», Liepāja.",
+      "Iekļaujoša drifta skola Liepājā bērniem, jauniešiem, pieaugušajiem un cilvēkiem ar invaliditāti.",
+    images: [OG_IMAGE],
   },
   robots: {
     index: true,
@@ -44,13 +58,28 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({
+export const viewport: Viewport = {
+  themeColor: "#ff6b00",
+};
+
+// LV is served at the root; EN/LT/ET are URL-prefixed. The active locale comes
+// from the request pathname (exposed by middleware as x-pathname) so each
+// language page declares the correct <html lang>.
+function langFromPath(pathname: string) {
+  const seg = pathname.split("/")[1];
+  return isLocale(seg) && seg !== defaultLocale ? seg : defaultLocale;
+}
+
+export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const headerList = await headers();
+  const lang = langFromPath(headerList.get("x-pathname") || "/");
+
   return (
-    <html lang="lv" className="scroll-smooth">
+    <html lang={lang} className="scroll-smooth">
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
@@ -59,7 +88,10 @@ export default function RootLayout({
           rel="stylesheet"
         />
       </head>
-      <body className="antialiased">{children}</body>
+      <body className="antialiased">
+        <JsonLd type="sitewide" />
+        {children}
+      </body>
     </html>
   );
 }

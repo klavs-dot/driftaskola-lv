@@ -1,0 +1,1018 @@
+{
+  "hero": {
+    "heading": "Drifting. Growth. Opportunities.",
+    "subheading": "A safe and inclusive environment where you can learn drifting, technique and movement regardless of age or ability.",
+    "description": "The association “Iespēju Sabiedrība” develops drifting, active recreation and motorsport for children, youth, adults and people with disabilities. We organise sessions with “Wolftrike” drift karts, drift simulators and real cars in a safe, closed environment, so that an interest in speed and technique turns into skills, discipline and confidence.",
+    "ctaPrimary": "Learn more",
+    "ctaSecondary": "Get in touch"
+  },
+  "programs": {
+    "sectionTitle": "Public benefit activities",
+    "subtitle": "Safe, inclusive and educational activities — from the first touch of drifting to technical skills.",
+    "items": [
+      {
+        "title": "Free training sessions with “Wolftrike” drift karts",
+        "image": "/programmas-kartingi.jpg",
+        "paragraphs": [
+          "In cooperation with “Wolftrike” and “Drift Arena”, the association organises free training sessions and inclusive events with specially adapted drift karts.",
+          "The activities are designed for children, youth, adults and people in wheelchairs, giving them the chance to learn the basics of sliding in a safe environment and to develop their reactions, coordination and confidence in their own abilities."
+        ],
+        "audience": [
+          "children",
+          "youth",
+          "adults",
+          "wheelchair"
+        ]
+      },
+      {
+        "title": "Drift training with a real car in Kurzeme",
+        "image": "/programmas-drifts.jpg",
+        "paragraphs": [
+          "The association organises drift training with real cars in a closed and safe environment in Kurzeme, following the safety principles and rules of motorsport.",
+          "The aim of this training is to give participants the chance to learn slide control, racing lines, a feel for speed and responsible driving in a legal environment, redirecting interest in speed away from the streets and onto a safe training ground."
+        ],
+        "audience": [
+          "children",
+          "youth",
+          "adults",
+          "wheelchair"
+        ]
+      },
+      {
+        "title": "Drift simulator built on a real car base",
+        "image": "/programmas-simulators.jpg",
+        "paragraphs": [
+          "The association offers educational sessions with a drift simulator built on a real car base.",
+          "The simulator lets children and youth safely take their first steps in drifting, training their reactions, focus, and steering and pedal control, while also showing that video games and simulators can be a healthy and useful way to develop skills."
+        ],
+        "audience": [
+          "children",
+          "youth",
+          "adults",
+          "wheelchair"
+        ]
+      },
+      {
+        "title": "Mechanics classes for children and youth",
+        "image": "/programmas-mehanika.jpg",
+        "paragraphs": [
+          "The association organises educational mechanics classes where children and youth can get to know how cars, engines, brakes, suspension and other technical systems work.",
+          "These classes develop practical thinking, patience and an interest in technology, mechanics, engineering and motorsport, helping them understand not only how to drive, but also what happens beneath the bodywork."
+        ],
+        "audience": [
+          "children",
+          "youth",
+          "adults",
+          "wheelchair"
+        ]
+      }
+    ]
+  },
+  "parBiedribu": {
+    "sectionTitle": "About the association",
+    "intro": "The association “Iespēju Sabiedrība” was created with the goal of developing, supporting and promoting active recreation, sport and motorsport as an accessible, educational and inclusive environment for various groups in society.",
+    "cards": [
+      {
+        "title": "Drifting for all age groups",
+        "text": "Our main priority is to promote drifting for all age groups, especially starting with children and youth. We want to show that drifting is not only a motorsport discipline, but also a way to develop coordination, reactions, spatial thinking, discipline and an understanding of technology."
+      },
+      {
+        "title": "The basics of sliding from childhood",
+        "text": "In cooperation with “Wolftrike” and “Drift Arena”, the association develops sessions with special drift karts, so that children from as early as first-grade age can learn the basic principles of sliding in a safe and controlled environment. Such sessions help children understand movement, balance, racing lines, speed control and responsible behaviour behind the wheel, while developing focus, self-discipline and confidence in their own abilities."
+      },
+      {
+        "title": "Healthy use of video games and simulators",
+        "text": "Healthy and purposeful use of video games and simulators also plays an important role in the association's work. We believe that, by using simulators, children and youth can gain practical skills that later help them understand the basics of driving, safety, movement and how technology works in a real environment."
+      },
+      {
+        "title": "Safe drift training in Kurzeme",
+        "text": "One of the association's key goals is also to organise drift training in the Kurzeme region with cars in a safe, controlled and closed environment, observing all the rules of the Drift Commission of the Latvian Automobile Federation. Until the association was founded, such opportunities in the Kurzeme region were very limited or practically unavailable, so the association wants to create a legal and well-organised environment where young people and motorsport enthusiasts can train responsibly."
+      },
+      {
+        "title": "From the streets to a safe environment",
+        "text": "This approach helps redirect interest in speed, cars and sliding away from the streets and toward a place intended for it. Instead of taking risks in traffic, young people and those interested are given the chance to learn safely, under the supervision of experienced people and according to clear rules. This fosters a more responsible attitude toward driving, reduces the urge to show off on public roads and helps build a healthier motorsport culture in the region."
+      },
+      {
+        "title": "An inclusive society",
+        "text": "In our activities we pay special attention to children, youth and people with disabilities, including people with mobility, visual or hearing impairments. Sport, movement and technology can be not only an exciting leisure activity, but also a way to develop self-confidence, courage, cooperation and an interest in technical thinking."
+      },
+      {
+        "title": "Accessibility for everyone",
+        "text": "The association's work is based on the idea of an inclusive society, where everyone has the chance to take part, try new activities and feel a sense of belonging. We want to promote the availability of activities, infrastructure and equipment that give people whose everyday opportunities are often limited the chance to take part in sport and active recreation."
+      },
+      {
+        "title": "Technology, movement and a healthy lifestyle",
+        "text": "We pay special attention to promoting motorsport and technical activities in a safe and controlled environment. Through practical sessions, training, drift simulators, special drift karts, car training and other hands-on activities, we foster an interest in how technology and materials are built, as well as in movement, safety and a healthy lifestyle."
+      },
+      {
+        "title": "Our goal",
+        "text": "Our goal is to create an environment where drifting, sport, technology and active recreation become accessible to the wider public, regardless of age, experience or physical ability."
+      }
+    ],
+    "founder": {
+      "label": "Founder and originator of the idea",
+      "name": "Klāvs Ašmanis",
+      "imagePlaceholder": "Klāvs Ašmanis photo",
+      "image": "/about-klavs.jpg",
+      "paragraphs": [
+        "The founder and originator of the idea behind the association “Iespēju Sabiedrība” is Klāvs Ašmanis.",
+        "Klāvs is a Liepāja entrepreneur, motorsport enthusiast and a person who has long worked on the idea of creating an environment where drifting, movement and technology are accessible not only to professional athletes, but also to children, youth and people who have so far had limited opportunities of this kind.",
+        "Klāvs is also the manufacturer of “Wolftrike” drift karts. While working on the development of this product, he quickly realised that drift karts can be suitable not only for entertainment and training, but also for people in wheelchairs. Today the “Drift Arena” experience has developed so far that people in wheelchairs can fully take part in rides alongside the other participants, without feeling separated or limited.",
+        "Klāvs's vision is to develop this opportunity even further with the help of the association, from the first sliding sessions for children and people with various abilities all the way to a real motorsport environment. There are already examples around the world where people with very severe physical limitations, including drivers without arms, are able to take part in motorsport when suitable equipment, a safe environment and the right support system are created.",
+        "That is precisely why “Iespēju Sabiedrība” is not just an association about drifting or motorsport. It is an initiative about opportunities, courage and inclusion. About the belief that movement, technology and adrenaline can be accessible to a much wider circle of people, if there are people willing to adapt the environment, think bigger and believe that “impossible” often only means that the solution has not yet been found.",
+        "Klāvs is not alone on this path. With him are cooperation partners, the association “Latvia Drift”, the teams of the companies “Wolftrike” and “Drift Arena”, as well as friends and like-minded people who believe that motorsport can be accessible, safe and inspiring for a much wider part of society."
+      ]
+    }
+  },
+  "members": {
+    "sectionTitle": "Team & Members",
+    "intro": "The association “Iespēju Sabiedrība” is made up of a board member, voting members and supporting members. The association's work is organised in accordance with the goals and tasks set out in its statutes.",
+    "board": {
+      "title": "Board member",
+      "member": {
+        "name": "Klāvs Ašmanis",
+        "role": "Board member",
+        "description": "Founder and originator of the association's idea. Responsible for the association's strategic direction, project development and cooperation with partners.",
+        "photo": "/biedri-klavs.jpg"
+      }
+    },
+    "voting": {
+      "title": "Voting members",
+      "members": [
+        {
+          "name": "Klāvs Ašmanis",
+          "role": "Role: Founder, project development and the motorsport direction.",
+          "photo": "/biedri-klavs.jpg"
+        },
+        {
+          "name": "Kristaps Andrejevs",
+          "role": "Role: Member of the association, support for projects and activities.",
+          "photo": "/biedri-kristaps.jpg"
+        },
+        {
+          "name": "Roberts Trumars",
+          "role": "Role: Member of the association, support for technical and organisational activities.",
+          "photo": "/biedri-roberts.jpg"
+        },
+        {
+          "name": "Margarita Henzele",
+          "role": "Role: Member of the association, support for administrative and organisational processes.",
+          "photo": "/biedri-margarita.jpg"
+        }
+      ]
+    },
+    "supporters": {
+      "title": "Supporting members",
+      "note": "The list of supporting members will be expanded."
+    },
+    "membershipFee": 10,
+    "countLabel": "Together we are already {count} members",
+    "ctaLabel": "Become a member",
+    "moreLabel": "Learn more"
+  },
+  "musuDraugi": {
+    "sectionTitle": "Our friends",
+    "intro": "The work of the association “Iespēju Sabiedrība” is supported by cooperation partners, supporters and like-minded people who believe in our goals and help build a safe, inclusive and educational environment.",
+    "partners": [
+      {
+        "name": "Wolftrike",
+        "logo": "/wolftrike-logo-white.png",
+        "url": "https://www.wolftrike.eu",
+        "dark": true
+      },
+      {
+        "name": "Drift Arena",
+        "logo": "/drift-arena-logo.png",
+        "url": "https://www.driftarena.com"
+      },
+      {
+        "name": "Latvia Drift",
+        "logo": "/drift-latvia-logo.png",
+        "url": "https://www.driftlatvia.com"
+      },
+      {
+        "name": "Latvijas Automobiļu Federācija (LAF)",
+        "logo": "/laf-logo.png",
+        "url": "https://laf.lv/sports/drifta-un-dragreisa-komisija/"
+      },
+      {
+        "name": "Liepājas Ras",
+        "logo": "/liepajas-ras-logo.png",
+        "url": "https://liepajasras.lv/"
+      }
+    ]
+  },
+  "about": {
+    "sectionTitle": "About the association «Iespēju Sabiedrība»",
+    "whoWeAre": {
+      "title": "Who we are",
+      "text1": "We are an association dedicated to promoting active recreation, sport and technical thinking. Our goal is to encourage youth involvement and personal growth in the direction of motorsport and drifting. Through innovative training programmes and practice with real simulators, we open the door to a world that combines simple fundamental principles with high technical skill.",
+      "text2": "A dedicated team organises and carries out all of our projects, ensuring a safe, valuable and inspiring environment for every participant. We believe that motorsport can change lives and shape the leaders of the future."
+    },
+    "whyCreated": {
+      "title": "Why we were created",
+      "text": "The association «Iespēju Sabiedrība» was founded with a clear goal — to give children, youth and people with disabilities the chance to experience the world of motorsport on equal terms. We believe that talent and beauty do not depend on age or physical ability.",
+      "audienceTitle": "Who we work for:",
+      "audiences": [
+        "Children from the first grade",
+        "Youth and young adults",
+        "People in wheelchairs and with disabilities",
+        "Everyone interested who is looking for new challenges"
+      ]
+    },
+    "whatWeGive": {
+      "title": "What we want to give",
+      "text": "Drifting and motorsport are not only about driving. They are about growth, self-discovery and seizing opportunities. We strive to give our participants:",
+      "items": [
+        {
+          "bold": "Self-confidence",
+          "text": "— every participant is valuable and capable"
+        },
+        {
+          "bold": "Discipline and responsibility",
+          "text": "— essential and necessary skills for action"
+        },
+        {
+          "bold": "Coordination and skills",
+          "text": "— real, meaningful technical abilities"
+        },
+        {
+          "bold": "Joy and motivation",
+          "text": "— the things that make life meaningful"
+        }
+      ]
+    },
+    "whyDrift": {
+      "title": "Why drifting",
+      "text1": "Drifting and motorsport simulation are not only an appealing challenge — they are a purposeful tool for personal and intellectual growth. The simulator provides a safe, controlled environment where everyone can learn without risk, experiment without fear and develop with every session.",
+      "text2": "Through technical demands, strategic decision-making skills and disciplined exercises, drifting becomes a school for life. It teaches harmony between the mind, the body and the equipment — principles that carry over into every aspect of life."
+    }
+  },
+  "mission": {
+    "sectionTitle": "Our mission, vision and values",
+    "mission": {
+      "title": "Mission",
+      "text": "To give everyone — regardless of age, physical ability or experience — the chance to discover the world of motorsport, learn drifting skills and develop in a safe, motivating and educational environment."
+    },
+    "vision": {
+      "title": "Vision",
+      "text": "To become the leading inclusive motorsport education platform in Latvia, where drifting is a tool for the development, motivation and social integration of young people."
+    },
+    "values": {
+      "title": "Values",
+      "text": "The principles that unite our community and guide our decisions:",
+      "items": [
+        "Opportunities",
+        "Inclusion",
+        "Safety",
+        "Growth",
+        "Motivation",
+        "Technical education",
+        "Movement and a healthy lifestyle"
+      ]
+    },
+    "bottomText": "Our association is built on a foundation of strong values that we live by every day. Every participant matters, and we take on the responsibility of providing a safe, inclusive and motivating environment for growth and development."
+  },
+  "activities": {
+    "sectionTitle": "What we do",
+    "items": [
+      {
+        "title": "Drift training for children and youth",
+        "description": "We teach drifting in an understandable, exciting and safe way. Children can start learning the basics of drifting from as early as first-grade age — step by step, with an individual approach and professional guidance."
+      },
+      {
+        "title": "Drift trikes — the first steps",
+        "description": "Drift trikes are an ideal way for children to get to know the feeling of sliding sideways. They develop balance, coordination and a love of movement — all in a safe and controlled environment."
+      },
+      {
+        "title": "Drift simulator",
+        "description": "Our simulator is built like a real car — with a steering wheel, pedals and a realistic visual experience. It helps you understand racing lines, reactions and car control before stepping onto a real track."
+      },
+      {
+        "title": "Theory classes",
+        "description": "We provide theoretical knowledge about drifting technique, vehicle control, safety, racing lines and understanding mechanisms. Theory and practice go hand in hand."
+      },
+      {
+        "title": "Motivating young people",
+        "description": "We inspire young people to achieve more — both in motorsport and in life. We develop discipline, determination, self-confidence and team spirit."
+      },
+      {
+        "title": "Accessibility for people in wheelchairs",
+        "description": "We have created the opportunity to drift for people with mobility limitations too. Everyone has the right to experience the emotions and adrenaline of motorsport."
+      },
+      {
+        "title": "Events and demonstrations",
+        "description": "We organise public events, demonstration rides and introductory sessions so that everyone can experience the joy of motorsport."
+      },
+      {
+        "title": "A safe environment",
+        "description": "Safety is our priority. All activities take place in a controlled environment with professional equipment and under the guidance of experienced instructors."
+      }
+    ]
+  },
+  "whyMatters": {
+    "sectionTitle": "Why it matters",
+    "points": [
+      "Children and youth need exciting and meaningful activities that spark interest, motivation and a sense of belonging. Drifting is exactly that kind of activity — dynamic, exciting and developmental.",
+      "Drifting in the right environment develops discipline, coordination, reactions, technical thinking and self-confidence. These are skills that will be useful in any area of life.",
+      "Simulators and technology spark an interest in engineering, physics and movement — they are a bridge between passion and education.",
+      "Accessibility for people with mobility limitations creates truly valuable opportunities — the chance to be part of something bigger, the chance to overcome obstacles and feel freedom.",
+      "Motorsport can be not only entertainment, but also education, motivation and social integration. We believe that everyone has the right to these opportunities."
+    ]
+  },
+  "inclusive": {
+    "heading": "Drifting is accessible to everyone",
+    "subheading": "Inclusion and accessibility are our core values",
+    "paragraphs": [
+      "The association \"Iespēju Sabiedrība\" has created the opportunity to experience the emotions of drifting for people in wheelchairs too. This is not just a dream — it is a reality that we create every day.",
+      "We believe that physical barriers must not deny anyone the chance to feel speed, adrenaline and the joy of motorsport. Every person deserves such an experience, regardless of what their body is like or what it can do.",
+      "With adapted equipment and an individual approach, we ensure that everyone can become part of the world of drifting. Our team works to help each person find their own path into this extraordinary field of sport.",
+      "It is not only about driving — it is about freedom, courage, self-confidence and belonging. It is about the feeling of \"I can\" and \"I am part of something bigger\".",
+      "We are building an environment where every person is valued and supported. Here you don't only drift — you are welcome, you matter, you are part of our team."
+    ]
+  },
+  "youth": {
+    "sectionTitle": "Classes for children and youth",
+    "subtitle": "A specially designed programme that inspires and develops new generations of drift enthusiasts",
+    "contentBlocks": [
+      {
+        "title": "From what age",
+        "description": "The basics of drifting can be learned from as early as first-grade age (~7 years). Each child is provided with an individual approach according to their age and skill level."
+      },
+      {
+        "title": "What you learn",
+        "description": "The basic technique of drifting, vehicle control, understanding racing lines, safety principles and technical thinking."
+      },
+      {
+        "title": "What skills it develops",
+        "description": "Coordination, reaction speed, discipline, determination, self-confidence, teamwork and technical understanding."
+      }
+    ],
+    "additionalBlocks": [
+      {
+        "title": "How it happens step by step",
+        "description": "We start with theory and the simulator, continue with drift trikes and gradually move on to real drifting experience. Every step is well thought out and safe."
+      },
+      {
+        "title": "Theory + practice",
+        "description": "Theoretical knowledge of physics, mechanics and movement is combined with hands-on experience — creating deeper understanding and genuine interest."
+      },
+      {
+        "title": "Motivation and character",
+        "description": "Learning to drift teaches you not to give up, to accept challenges and to believe in your own abilities — values that will be useful throughout life."
+      }
+    ]
+  },
+  "simulator": {
+    "sectionTitle": "Drift simulator",
+    "subtitle": "A realistic experience where new generations of drift talents begin",
+    "features": [
+      {
+        "title": "Realistic equipment",
+        "description": "A sports steering wheel, pedals, gearbox and a visual experience as close as possible to real driving"
+      },
+      {
+        "title": "Understanding dynamics",
+        "description": "Learn the correct racing lines, train your reactions and feel car control in safe conditions"
+      },
+      {
+        "title": "Ideal for getting started",
+        "description": "The world of drifting opens up to both experienced drivers and complete beginners — learning from mistakes without any risk"
+      },
+      {
+        "title": "A place where dreams begin",
+        "description": "Suitable for learning, getting to know drifting and pure enthusiasm — the simulator is the place where dreams of drifting begin"
+      }
+    ],
+    "bottomText": "Our drift simulator is built like a real car — with a sports steering wheel, pedals, a gearbox and a realistic visual experience as close as possible to real driving. It is an ideal way to enter the world of drifting in safe conditions and to build a foundation for further growth."
+  },
+  "tricycles": {
+    "sectionTitle": "Drift trikes",
+    "subtitle": "The first step into drifting — exciting, safe and full of joy",
+    "introText": "Drift trikes are an exciting and easy-to-understand way for children to experience the feeling of drifting for the first time. They are specially designed so that the rear wheels make it easy to start sliding sideways. The trikes help develop an understanding of how a vehicle behaves and are an ideal starting point in the drift school programme.",
+    "highlights": [
+      {
+        "title": "An exciting introduction",
+        "description": "Specially designed drift trikes that let children feel the sensation of drifting for the first time in safe and controlled conditions"
+      },
+      {
+        "title": "Safety and control",
+        "description": "The trikes are safe, easy to handle and suitable even for the youngest — they help develop a sense of balance and movement coordination"
+      },
+      {
+        "title": "Joy and motivation",
+        "description": "Riding drift trikes creates enormous enthusiasm — it is the motivation to keep going, to learn and to achieve more in the world of drifting"
+      },
+      {
+        "title": "A foundation for further growth",
+        "description": "This is the ideal first experience, which builds a foundation for further growth and a smooth transition to more advanced levels of drifting"
+      }
+    ],
+    "bottomHeading": "Drift trikes — the beginning of big dreams in drifting",
+    "bottomText": "Choose an experience that will inspire and motivate your child. Drift trikes are the starting point for getting to know the dynamics of movement, feeling control and gaining confidence in the art of vehicle handling."
+  },
+  "callToAction": {
+    "heading": "Be part of our story",
+    "subheading": "Get involved, support us or partner with us",
+    "cards": [
+      {
+        "title": "Sign up children and youth",
+        "description": "If you or your child are interested in drifting, simulators and motorsport — get in touch. We will help you find the most suitable programme and starting point."
+      },
+      {
+        "title": "Support the association's initiatives",
+        "description": "Any support — whether financial or material — helps us continue our work, develop our infrastructure and ensure accessibility for an ever-wider circle of people."
+      },
+      {
+        "title": "Partner with us",
+        "description": "We invite schools, municipalities, companies and organisations to cooperate in creating joint projects. Together we can do more."
+      }
+    ]
+  },
+  "contact": {
+    "heading": "Get in touch",
+    "orgName": "Association \"Iespēju Sabiedrība\"",
+    "regNumber": "40008341122",
+    "publicBenefitStatus": "Valid, 03.03.2025.",
+    "address": "Ganību iela 197/205\nLiepāja, LV-3407",
+    "email": "biedriba@driftaskola.lv",
+    "bankAccount": "LV57UNLA0055004918525",
+    "logo": "/iespeju-sabiedriba-logo.png"
+  },
+  "trainingSignup": {
+    "heading": "Sign up for drift training",
+    "intro": "Choose whether you are taking part with your own car or coming as a companion. Fill in the application and pay for your participation.",
+    "withCar": {
+      "title": "Drift training",
+      "subtitle": "Car + driver",
+      "memberPrice": 50,
+      "nonMemberPrice": 70,
+      "addVisitorPrice": 5,
+      "memberNote": "Member status is verified automatically by name, surname, e-mail and phone. If the details do not match our member register, the application cannot be submitted at the member price."
+    },
+    "asVisitor": {
+      "title": "Companion",
+      "subtitle": "A participant's companion — family, friends, mechanic",
+      "price": 5
+    },
+    "rules": [
+      "A helmet is mandatory and must also be fastened.",
+      "Seat belts must be worn while driving — including by passengers.",
+      "Sliding may only be performed in the designated zone.",
+      "Elsewhere on the premises, the maximum driving speed must not exceed 15 km/h.",
+      "Driving is allowed only on the marked roads and routes — entering the site's work zones or leaving the agreed area is prohibited.",
+      "Spectators and companions may only stay in the designated safety zones.",
+      "In the car service zone, a plastic banner under the vehicle is recommended.",
+      "Touching or damaging the site's machinery, equipment and materials is prohibited.",
+      "Smoking electronic cigarettes of any kind and tobacco products is prohibited on the premises.",
+      "Open fire is prohibited; fuel and oils may be stored only in securely closed containers.",
+      "Spilling fuel, oils or other technical fluids is prohibited; all waste must be collected.",
+      "Alcohol and intoxicating substances are prohibited on the premises; driving under their influence is prohibited.",
+      "The safety requirements of the Latvian Automobile Federation drift commission and the instructions of the site staff must be observed.",
+      "Any accident or damage must be reported to the organiser immediately.",
+      "Every driver is responsible for their companions — due to violations by companions, the organiser reserves the right to also remove the driver or to refuse registration for future events.",
+      "Depending on the violation, the association's staff has the right to decide to remove a person from the premises and to bar them from taking part in future events."
+    ],
+    "consentRules": "I agree to the rules.",
+    "consentData": "I agree to the processing of data and to the fact that the premises may be filmed and published.",
+    "privacyUrl": "/privatuma-politika"
+  },
+  "ui": {
+    "nav": {
+      "home": "Home",
+      "programs": "Programmes",
+      "about": "About the association",
+      "members": "Members",
+      "friends": "Our friends",
+      "contacts": "Contacts",
+      "openMenu": "Open menu",
+      "language": "Language",
+      "donate": "Donate",
+      "calendarBtn": "Calendar & Trainings"
+    },
+    "footer": {
+      "tagline": "Association «Iespēju Sabiedrība» — drifting as a platform for growth, inspiration and opportunities.",
+      "navHeading": "Navigation",
+      "legalHeading": "Legal information",
+      "infoHeading": "Information",
+      "orgName": "Association «Iespēju Sabiedrība»",
+      "regLabel": "Reg. No.",
+      "addressLabel": "Address",
+      "emailLabel": "Email",
+      "copyright": "© 2024–{year} Association «Iespēju Sabiedrība» | Reg. No. 40008341122 | Ganību iela 197/205, Liepāja, LV-3407",
+      "legalLinks": {
+        "norekinuKartiba": "Payment terms",
+        "atteikumaTiesibas": "Right of withdrawal and refunds",
+        "lietosanasNoteikumi": "Terms of use",
+        "privatumaPolitika": "Privacy policy"
+      }
+    },
+    "hero": {
+      "scrollDown": "Scroll down"
+    },
+    "home": {
+      "ctaTitle": "Sign up for drift training",
+      "ctaText": "As a participant (with your own car) or as a companion — fill in the application and sign up for training.",
+      "ctaButton": "Sign up",
+      "cardCta": "View",
+      "cards": [
+        {
+          "href": "/par-biedribu",
+          "title": "About the association",
+          "desc": "Our goals, values and the founder's story."
+        },
+        {
+          "href": "/programmas",
+          "title": "Programmes",
+          "desc": "Training with karts and a car, a drift simulator and mechanics classes."
+        },
+        {
+          "href": "/biedri",
+          "title": "Team & Members",
+          "desc": "The association's members and how to become one."
+        },
+        {
+          "href": "/musu-draugi",
+          "title": "Our friends",
+          "desc": "Cooperation partners and supporters."
+        },
+        {
+          "href": "/kontakti",
+          "title": "Contacts",
+          "desc": "Get in touch with us."
+        },
+        {
+          "href": "/ziedot",
+          "title": "Donate",
+          "desc": "Support our work with a donation and help build an inclusive environment."
+        }
+      ]
+    },
+    "programs": {
+      "audienceTitle": "Who it's for",
+      "imageSoon": "Image coming soon",
+      "audience": {
+        "children": "Children",
+        "youth": "Youth",
+        "adults": "Adults",
+        "wheelchair": "People in wheelchairs"
+      }
+    },
+    "contact": {
+      "regLabel": "Registration number",
+      "publicBenefitLabel": "Public benefit organisation status",
+      "addressLabel": "Registered address",
+      "emailLabel": "Email",
+      "bankLabel": "Bank account"
+    },
+    "membersModal": {
+      "ariaLabel": "Membership application form",
+      "close": "Close",
+      "title": "Become a member",
+      "subtitle": "Application for membership in the association «Iespēju Sabiedrība»",
+      "successText": "Thank you! Your application has been received. We will get in touch with you.",
+      "typeLegend": "Application type",
+      "typeFiziska": "Individual",
+      "typeJuridiska": "Legal entity",
+      "vards": "First name",
+      "uzvards": "Last name",
+      "deklaretaAdrese": "Declared address",
+      "personasKods": "Personal identity number",
+      "epasts": "Email",
+      "telefons": "Phone number",
+      "organizacija": "Organisation / company name",
+      "regNumurs": "Registration number",
+      "juridiskaAdrese": "Registered address",
+      "parstavjaVards": "Representative's first name",
+      "parstavjaUzvards": "Representative's last name",
+      "parstavjaPersonasKods": "Representative's personal identity number",
+      "publicityLegend": "Publication in the «Team & Members» section",
+      "publicityPublicet": "Show my name publicly in the «Members» section",
+      "publicityCenzet": "Censor my name in the «Members» section",
+      "publicityPublicetOrg": "Show our organisation name publicly in the «Members» section",
+      "publicityCenzetOrg": "Censor our organisation name in the «Members» section",
+      "consent": "I confirm that the information provided is true and I agree that the association «Iespēju Sabiedrība» processes my data for evaluating my membership application and for communication.",
+      "epastsApstiprinat": "Confirm email",
+      "feeLabel": "Membership fee for the current calendar year",
+      "submit": "Pay & become a member",
+      "submitPay": "Pay & become a member",
+      "submitting": "Sending…",
+      "payNote": "Secure payment is provided by SEB. After payment your application will be registered.",
+      "payRedirectNote": "*After submitting the form, the next step takes you straight to the membership-fee payment.",
+      "emailMismatch": "The e-mail addresses do not match. Please check both fields.",
+      "error": "Could not send the application. Please try again.",
+      "back": "Back to «Members»"
+    },
+    "legalConsent": {
+      "pre": "I agree to the",
+      "terms": "Terms of Use",
+      "privacy": "Privacy Policy",
+      "billing": "Payment Terms",
+      "and": "and"
+    },
+    "training": {
+      "chooseCarTitle": "With a car",
+      "chooseCarText": "Drift training — car + driver. For members {member} €, for others {nonMember} €.",
+      "chooseVisitorTitle": "As a companion",
+      "chooseVisitorText": "A participant's companion — {price} € per person.",
+      "backToChoice": "Back to selection",
+      "memberTag": "For members:",
+      "nonMemberTag": "For others:",
+      "becomeMember": "Become a member",
+      "memberToggle": "I am a member (price {member} € instead of {nonMember} €)",
+      "driverName": "Full name",
+      "carModel": "Car make and model",
+      "email": "Email",
+      "emailConfirm": "Confirm email",
+      "emailMismatch": "The e-mail addresses do not match. Please check both fields.",
+      "phone": "Phone",
+      "visitorsHeadingCar": "Companions (with you)",
+      "visitorsHeading": "Companions",
+      "addVisitor": "Add companion",
+      "visitorField": "Companion {n} — full name",
+      "removeVisitor": "Remove companion",
+      "dateLegend": "Training date",
+      "datesSoon": "The next training will be announced soon.",
+      "priceLabel": "Price:",
+      "perPerson": "/ per person",
+      "rulesTitle": "Important rules",
+      "total": "Total",
+      "privacyLinkText": "Privacy policy",
+      "submitting": "Sending…",
+      "submitDefault": "Submit application — {total} €",
+      "submitPay": "Pay — {total} €",
+      "payNoteDefault": "After your application we will contact you about payment. Online payment (SEB) will be available soon.",
+      "payNotePay": "Secure payment is provided by SEB. After payment you will receive a confirmation.",
+      "error": "Failed to send the application. Please try again.",
+      "submittedTitle": "Application received! (amount: {total} €)",
+      "submittedText": "Thank you! We have received your application. We will get in touch with you about payment and confirming your participation. Online payment via SEB will be activated soon.",
+      "ticketTitle": "Your ticket",
+      "ticketHint": "Save this QR code — you will show it at the entrance to the event.",
+      "ticketQrAlt": "Ticket QR code",
+      "openTicket": "Open ticket",
+      "ticketValidNote": "The ticket will become valid after payment.",
+      "companionOfLabel": "The participant you are accompanying — first and last name",
+      "calUpcoming": "Training day — click to select",
+      "calPast": "Past training",
+      "yourName": "Your first and last name",
+      "moreCompanions": "More companions (if signing up for others too)",
+      "calEventName": "Drift training",
+      "backToCalendar": "Back to calendar",
+      "choosePrompt": "How will you take part?",
+      "programTitle": "Day schedule",
+      "programArrival": "Arrival and preparation",
+      "programPause": "Break",
+      "programDrive": "Driving sessions",
+      "calLoading": "Loading calendar"
+    },
+    "meta": {
+      "home": {
+        "title": "Drift school in Liepaja — DriftaSkola.lv",
+        "description": "Inclusive drift school in Liepaja for children, youth, adults and people with disabilities. Explore training and apply to join."
+      },
+      "programmas": {
+        "title": "Drift programmes Liepaja — DriftaSkola.lv",
+        "description": "Wolftrike drift training, a real-car simulator, mechanics classes and real-car drift training in Kurzeme. Explore the programmes."
+      },
+      "parBiedribu": {
+        "title": "Inclusive motorsport — DriftaSkola.lv",
+        "description": "Association «Iespēju Sabiedrība» builds accessible drift and motorsport in Liepaja. Learn about the mission, values and story."
+      },
+      "biedri": {
+        "title": "Team and members — DriftaSkola.lv",
+        "description": "Meet the board, members and supporters of Association «Iespēju Sabiedrība». See how to become part of the community."
+      },
+      "klutParBiedru": {
+        "title": "Become a member — DriftaSkola.lv",
+        "description": "Join Association «Iespēju Sabiedrība» as a member or supporting member and help grow an inclusive drift school in Liepaja."
+      },
+      "musuDraugi": {
+        "title": "Drift school partners — DriftaSkola.lv",
+        "description": "Meet the partners and supporters helping Association «Iespēju Sabiedrība» build a safe, accessible drift environment."
+      },
+      "kontakti": {
+        "title": "Contacts in Liepaja — DriftaSkola.lv",
+        "description": "Contact Association «Iespēju Sabiedrība» in Liepaja. Address: Ganību iela 197/205, email biedriba@driftaskola.lv."
+      },
+      "pieteiktiesTreninam": {
+        "title": "Sign up for drift training — DriftaSkola.lv",
+        "description": "Apply for drift training with your own car or as a companion in Liepaja. Fill in the form and we will contact you."
+      },
+      "norekinuKartiba": {
+        "title": "Payment terms — DriftaSkola.lv",
+        "description": "Read the payment terms of Association «Iespēju Sabiedrība» for membership, applications and services. Clear information for users."
+      },
+      "atteikumaTiesibas": {
+        "title": "Withdrawal and refunds — DriftaSkola.lv",
+        "description": "Read the withdrawal rights and refund terms of Association «Iespēju Sabiedrība». Clear information for DriftaSkola.lv users."
+      },
+      "lietosanasNoteikumi": {
+        "title": "Terms of use — DriftaSkola.lv",
+        "description": "Read the DriftaSkola.lv terms of use, website rules and user responsibilities before submitting an application or request."
+      },
+      "privatumaPolitika": {
+        "title": "Privacy policy — DriftaSkola.lv",
+        "description": "Learn how Association «Iespēju Sabiedrība» processes personal data on DriftaSkola.lv, in applications and communication."
+      },
+      "ziedot": {
+        "title": "Donate — DriftaSkola.lv",
+        "description": "Support the association «Iespēju Sabiedrība» with a donation. Help build an inclusive drift and motorsport environment in Liepāja."
+      }
+    },
+    "legal": {
+      "norekinuKartiba": {
+        "title": "Payment terms",
+        "effectiveDate": "In effect from 3 June 2026",
+        "sections": [
+          {
+            "heading": "1. Service provider",
+            "paragraphs": [
+              "The service provider is the association **«Iespēju Sabiedrība»**, registration number 40008341122, registered address Ganību iela 197/205, Liepāja, LV-3407, email [biedriba@driftaskola.lv](mailto:biedriba@driftaskola.lv)."
+            ]
+          },
+          {
+            "heading": "2. Prices",
+            "paragraphs": [
+              "All prices on the website are stated in euros (EUR). The current participation fee is shown in the application form and confirmed before payment."
+            ],
+            "list": [
+              "Drift training with a car (for members) — 30,00 EUR;",
+              "Drift training with a car (for non-members) — 50,00 EUR;",
+              "Additional companion — 5,00 EUR;",
+              "Companion — 5,00 EUR."
+            ]
+          },
+          {
+            "heading": "3. Payment methods",
+            "paragraphs": [
+              "The participation fee can be paid online by payment card (Visa, Mastercard). Payments are processed securely with 3D Secure authentication by the SEB e-commerce payment gateway (technical solution provided by EveryPay AS)."
+            ]
+          },
+          {
+            "heading": "4. Time of payment and confirmation",
+            "paragraphs": [
+              "Payment is made at the time the application is submitted. After successful payment, the participant receives a confirmation to the email address provided in the application. Participation in the event is confirmed once the payment has been received."
+            ]
+          },
+          {
+            "heading": "5. Payment security",
+            "paragraphs": [
+              "The association does not store or have access to payment card data. It is processed in a secure environment by the payment service provider. Data is transmitted over an encrypted connection."
+            ]
+          },
+          {
+            "heading": "6. Refunds and withdrawal",
+            "paragraphs": [
+              "The procedure for cancelling participation, withdrawal and refunding the participation fee is described in the section [«Right of withdrawal and refunds»](/atteikuma-tiesibas)."
+            ]
+          },
+          {
+            "heading": "7. Questions",
+            "paragraphs": [
+              "If you have questions about payments, write to [biedriba@driftaskola.lv](mailto:biedriba@driftaskola.lv)."
+            ]
+          }
+        ]
+      },
+      "atteikumaTiesibas": {
+        "title": "Right of withdrawal and refunds",
+        "effectiveDate": "In effect from 3 June 2026",
+        "sections": [
+          {
+            "heading": "1. General",
+            "paragraphs": [
+              "These terms describe the right of withdrawal and the procedure for refunding the participation fee when signing up for drift training and events organised by the association **«Iespēju Sabiedrība»**."
+            ]
+          },
+          {
+            "heading": "2. Right of withdrawal",
+            "paragraphs": [
+              "Under the Consumer Rights Protection Law, a consumer generally has the right to withdraw from a distance contract within 14 days without giving a reason. This right is subject to the exception described below."
+            ]
+          },
+          {
+            "heading": "3. Exception — events with a specific date",
+            "paragraphs": [
+              "The right of withdrawal does not apply to contracts for leisure services if the service is provided on a specific date or within a specific period. Drift training sessions and visits take place on a specific, previously announced date and time, so the 14-day right of withdrawal generally does not apply to a participation application."
+            ]
+          },
+          {
+            "heading": "4. Non-refundable payments",
+            "paragraphs": [
+              "In view of the above, if a participant withdraws from participation, does not show up for the event or changes their decision, payments already made are not refunded. This applies to:"
+            ],
+            "list": [
+              "Membership fees (the joining fee and the membership fee);",
+              "The participation fee for drift training (participation with a car);",
+              "Companion tickets."
+            ],
+            "paragraphsAfter": [
+              "The exception is the case where the event is cancelled by the organiser (see point 7)."
+            ]
+          },
+          {
+            "heading": "5. Transferring participation",
+            "paragraphs": [
+              "If you cannot attend the event you signed up for, please inform us as soon as possible at [biedriba@driftaskola.lv](mailto:biedriba@driftaskola.lv). By mutual agreement, participation can be transferred to another available date; in such a case the participation fee already paid is not refunded but is credited toward participation on the new date."
+            ]
+          },
+          {
+            "heading": "6. Member status condition",
+            "paragraphs": [
+              "Member status is verified manually. If a person who applied at the member price does not hold member status, the participation will not be registered, and the 30 EUR paid will not be refunded but will be kept as an administration fee."
+            ]
+          },
+          {
+            "heading": "7. Cancellation of the event by the organiser",
+            "paragraphs": [
+              "If the association cancels an event, the participant may choose to transfer their participation to another available date or receive a full refund of the participation fee."
+            ]
+          },
+          {
+            "heading": "8. Refund procedure",
+            "paragraphs": [
+              "If a refund is due (for example, if the event is cancelled by the organiser), the approved refund is made to the same payment method used for the original payment, no later than 14 days from the approval of the refund. The refund does not include the payment service provider's commissions, if any apply."
+            ]
+          },
+          {
+            "heading": "9. Contacts",
+            "paragraphs": [
+              "Send refund or cancellation requests to [biedriba@driftaskola.lv](mailto:biedriba@driftaskola.lv), stating your application details (name, email and the event date)."
+            ]
+          }
+        ]
+      },
+      "lietosanasNoteikumi": {
+        "title": "Terms of use",
+        "effectiveDate": "In effect from 3 June 2026",
+        "sections": [
+          {
+            "heading": "1. General",
+            "paragraphs": [
+              "These terms of use apply to the services offered on the website driftaskola.lv of the association **«Iespēju Sabiedrība»** (reg. no. 40008341122) and to participation in events organised by the association."
+            ]
+          },
+          {
+            "heading": "2. The service",
+            "paragraphs": [
+              "The association organises drift training and events in which you can take part with your own car (as a driver) or as a participant's companion."
+            ]
+          },
+          {
+            "heading": "3. Registration and participation",
+            "paragraphs": [
+              "Participation is registered by filling in the application form on the website and paying the participation fee. Participation is confirmed once the payment has been received. The payment procedure is described in the section [«Payment terms»](/norekinu-kartiba)."
+            ]
+          },
+          {
+            "heading": "4. Safety and conduct rules",
+            "paragraphs": [
+              "By taking part in an event, the participant undertakes to observe the safety and conduct rules:"
+            ],
+            "list": [
+              "A helmet is mandatory and must also be fastened.",
+              "Sliding may only be performed in the designated zone.",
+              "Elsewhere on the premises, the maximum driving speed must not exceed 15 km/h.",
+              "In the car service zone there must be a plastic banner under the vehicle.",
+              "Smoking electronic cigarettes of any kind and tobacco products is prohibited on the premises.",
+              "Depending on the violation, the association's staff has the right to decide to remove a person from the premises and to bar them from taking part in future events."
+            ]
+          },
+          {
+            "heading": "5. Liability",
+            "paragraphs": [
+              "Participation in an event is at the participant's own risk. The participant is responsible for the technical condition of their vehicle and for the use of appropriate protective equipment (including a helmet). Depending on the violation, the association's staff has the right to remove a participant from the premises and to bar them from taking part in future events, without refunding the participation fee."
+            ]
+          },
+          {
+            "heading": "6. Minors",
+            "paragraphs": [
+              "Minors may take part in events only with the consent and supervision of a parent or guardian."
+            ]
+          },
+          {
+            "heading": "7. Personal data processing",
+            "paragraphs": [
+              "The processing of personal data is governed by the association's [privacy policy](/privatuma-politika)."
+            ]
+          },
+          {
+            "heading": "8. Changes to the terms",
+            "paragraphs": [
+              "The association may update these terms from time to time. The current version is always available on this page."
+            ]
+          },
+          {
+            "heading": "9. Contacts",
+            "paragraphs": [
+              "Send questions to [biedriba@driftaskola.lv](mailto:biedriba@driftaskola.lv)."
+            ]
+          }
+        ]
+      },
+      "privatumaPolitika": {
+        "title": "Privacy policy",
+        "sections": [
+          {
+            "heading": "1. Controller",
+            "paragraphs": [
+              "The personal data controller is the association **«Iespēju Sabiedrība»**, registration number 40008341122, registered address Ganību iela 197/205, Liepāja, LV-3407.",
+              "For communication on personal data matters: [biedriba@driftaskola.lv](mailto:biedriba@driftaskola.lv)."
+            ]
+          },
+          {
+            "heading": "2. What data we process",
+            "paragraphs": [
+              "Depending on your application, we may process the following data:"
+            ],
+            "list": [
+              "First and last name;",
+              "Email address and phone number;",
+              "Car make and model (when signing up for training with a car);",
+              "The first and last names of companions;",
+              "Information about the event applied for and the participation fee;",
+              "Payment information, which is processed by the payment service provider;",
+              "Photo and video materials taken on the event premises."
+            ]
+          },
+          {
+            "heading": "3. Purposes of processing and legal basis",
+            "list": [
+              "Accepting applications and organising participation in training sessions and events — performance of a contract and the consent you have given;",
+              "Administering the participation fee and payments, fulfilling accounting and tax requirements — performance of a contract and a legal obligation;",
+              "Communication about the application and the conduct of the event — legitimate interests;",
+              "Taking and publishing photos and video to document the event and promote the association's work — the consent you have given."
+            ]
+          },
+          {
+            "heading": "4. Photos and video",
+            "paragraphs": [
+              "The event premises may be filmed and photographed. The materials taken may be published on the association's website and social media accounts. If you do not want your image to be published, please inform the event staff or write to [biedriba@driftaskola.lv](mailto:biedriba@driftaskola.lv)."
+            ]
+          },
+          {
+            "heading": "5. Data recipients",
+            "paragraphs": [
+              "Your data is processed by authorised staff of the association. For the execution of payments, data is transferred to the payment service provider SEB (technical solution provided by EveryPay AS). We may also transfer data to accounting service providers and state authorities if required by regulatory acts. Data is not transferred outside the European Union and the European Economic Area."
+            ]
+          },
+          {
+            "heading": "6. Retention period",
+            "paragraphs": [
+              "We store personal data for as long as necessary to fulfil the application and the obligations set out in regulatory acts (including accounting). We store accounting supporting documents for the period required by law. Data processed on the basis of consent is stored until the consent is withdrawn."
+            ]
+          },
+          {
+            "heading": "7. Your rights",
+            "paragraphs": [
+              "Under data protection regulation, you have the right to:"
+            ],
+            "list": [
+              "Access your data and receive a copy of it;",
+              "Request the correction or deletion of data;",
+              "Request the restriction of processing or object to processing;",
+              "Withdraw the consent given at any time;",
+              "Lodge a complaint with the supervisory authority."
+            ],
+            "paragraphsAfter": [
+              "The supervisory authority in Latvia is the Data State Inspectorate ([www.dvi.gov.lv](https://www.dvi.gov.lv))."
+            ]
+          },
+          {
+            "heading": "8. Changes to the policy",
+            "paragraphs": [
+              "We may update this privacy policy from time to time. The current version is always available on this page."
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "ziedot": {
+    "heading": "Donate",
+    "p1": "The association «Iespēju Sabiedrība» is a public-benefit organisation approved by the Republic of Latvia that gratefully accepts donations and support to help us achieve our goals.",
+    "p2": "With your support we can build a more inclusive, responsible and humane society through drifting and motorsport — helping people grow, get involved and see opportunities where others see obstacles.",
+    "amountLabel": "Donation amount (EUR)",
+    "emailLabel": "Email (we'll send the donation receipt here)",
+    "nameLabel": "Name (optional)",
+    "messageLabel": "Message, purpose or wish (optional)",
+    "messagePlaceholder": "E.g. who you dedicate your support to…",
+    "button": "Donate",
+    "privacyPre": "By donating, you agree to the ",
+    "privacyLink": "privacy policy",
+    "privacyPost": ".",
+    "thanksTitle": "Thank you for your donation!",
+    "thanksText": "Your donation has been received. We'll send the donation receipt to the email you provided. Your support helps us build a more inclusive environment through drifting and motorsport.",
+    "errAmount": "Enter a donation amount (at least €1).",
+    "errEmail": "Enter a valid email.",
+    "errGeneric": "Something went wrong. Please try again or contact us.",
+    "presets": [
+      10,
+      20,
+      50,
+      100,
+      500
+    ],
+    "amountPlaceholder": "Enter the amount you would like to donate"
+  }
+}

@@ -15,9 +15,8 @@ Thumbs.db
 
 # Environment
 .env
-.env.local
-.env.production.local
-.env.development.local
+.env.*
+!.env.example
 
 # Vercel
 .vercel
@@ -25,3 +24,12 @@ Thumbs.db
 # IDE
 .vscode/
 .idea/
+
+# Logs and test output
+npm-debug.log*
+coverage/
+test-results/
+playwright-report/
+
+# Local AI tool settings
+.claude/settings.local.json
